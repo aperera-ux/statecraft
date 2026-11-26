@@ -4,6 +4,8 @@ export const fmtMetric = (k: MetricKey, v: number) => {
   const u = METRIC_INFO[k].unit;
   return u === '%' || u === '% GDP' ? `${v.toFixed(1)}%` : v.toFixed(0);
 };
+/** Total rule re-labels political capital as elite loyalty. */
+export const metricLabel = (k: MetricKey, total?: boolean) => (total && k === 'politicalCapital' ? 'Elite loyalty' : METRIC_INFO[k].label);
 export const signed = (v: number, digits = 1) => { const a = Math.abs(v).toFixed(digits); return Number(a) === 0 ? '0' : `${v > 0 ? '+' : '−'}${a}`; };
 /** Is a change good for the ruler? 1 good, -1 bad, 0 none. */
 export const goodness = (k: MetricKey, delta: number) => (Math.abs(delta) < 1e-9 ? 0 : (METRIC_INFO[k].good === 'up' ? delta : -delta) > 0 ? 1 : -1);

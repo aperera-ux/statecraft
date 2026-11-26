@@ -29,3 +29,9 @@ Dossiers: Germany $0.25 (54 sources), Argentina $0.43 (105), Iran $0.38 (95). Al
 - Cuba dossier via `claude -p` (Sonnet + WebSearch): 2m20s, 127 sources. Economy estimates filled GDP growth -10.3%, inflation 25%, and flagged debt/fiscal figures as stale 2017 estimates. Correct office-holder.
 - Major move (farm reform) judged by Opus on the plan: about 3 min. Cited Decree 143, Law 185 and Constitution Art. 23; split decree-able price changes from the land-ownership bill (July 2027 session).
 - Researched question: 48s. Would have cost about $0.43 at API prices for the dossier.
+
+## Quick + Total rule modes (2026-11-26)
+Added because Live mode felt slow and constrained ("not fun").
+- Iran, total rule + quick, using the saved briefing: started instantly. First move (dissolve the Guardian Council and Assembly of Experts, replace the IRGC chief, lift the hijab law, call constituent elections) took **51 s** (Live mode was about 3 min). The orders went out, but the IRGC deputies stalled ("needs verification"), the Artesh stayed loyal but passive, and approval rose 11 while elite loyalty fell 34. Ouster risk 58%. The pressing issue was a veiled IRGC ultimatum with three real options.
+- Follow-up via an issue option (live TV defiance), about 40 s: consistent with the previous move, ranks wavered, risk fell to 43%, and a new issue followed.
+- Germany, constitutional + quick, a question: about 40 s, using the dossier seat math and IMF numbers without searching.

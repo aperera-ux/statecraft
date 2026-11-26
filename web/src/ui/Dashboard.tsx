@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { api } from '../api.ts';
 import { METRICS, METRIC_INFO, type Game, type MetricKey } from '../../../shared/types.ts';
-import { fmtDate, fmtMetric, goodness, relationColor, signed } from '../format.ts';
+import { fmtDate, fmtMetric, goodness, relationColor, signed, metricLabel } from '../format.ts';
 import { Spark } from './Spark.tsx';
 
 export function Dashboard({ game, pick, names, onClearPick, onAddress }: { game: Game; pick: string | null; names: Record<string, string>; onClearPick: () => void; onAddress: (text: string) => void }) {
@@ -19,7 +19,7 @@ export function Dashboard({ game, pick, names, onClearPick, onAddress }: { game:
         <div className="ruler-name">{game.countryName}</div>
         <div className="muted small">In place of {d.playerRole.currentHolder} ({d.playerRole.party}) · since {fmtDate(game.startDate)}</div>
         <div className="ruler-meta">
-          <span>Next election: <b>{d.nextElection.date}</b></span>
+          {game.settings?.rule === 'total' ? <span>Rule by decree</span> : <span>Next election: <b>{d.nextElection.date}</b></span>}
           {risk != null && <span className={risk >= 0.25 ? 'bad' : risk >= 0.1 ? 'warn' : 'good'} title="Judge's estimated probability of losing power within 90 days if nothing changes">Ouster risk 90d: <b>{Math.round(risk * 100)}%</b></span>}
         </div>
       </div>
@@ -134,7 +134,7 @@ function Tile({ k, game }: { k: MetricKey; game: Game }) {
   const series = game.history.map((h) => h.metrics[k]);
   return (
     <div className="tile" title={`${METRIC_INFO[k].help}\nStart: ${fmtMetric(k, start)}`}>
-      <div className="tile-label">{METRIC_INFO[k].label}</div>
+      <div className="tile-label">{metricLabel(k, game.settings?.rule === 'total')}</div>
       <div className="tile-val">{fmtMetric(k, v)}</div>
       <div className={`tile-delta ${g > 0 ? 'good' : g < 0 ? 'bad' : 'muted'}`}>{Math.abs(delta) < 0.05 ? 'no change' : `${signed(delta)} since start`}</div>
       <Spark values={series} color={g > 0 ? 'var(--good)' : g < 0 ? 'var(--bad)' : 'var(--muted)'} />

@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { METRIC_INFO, type Game, type MetricKey, type Turn } from '../../../shared/types.ts';
 import { api } from '../api.ts';
-import { fmtDate, goodness, signed } from '../format.ts';
+import { fmtDate, goodness, metricLabel, signed } from '../format.ts';
 import { Markdown } from './Markdown.tsx';
 
 const PHASE: Record<string, string> = {
@@ -16,6 +16,11 @@ const SUGGESTIONS = [
   'What can I do on my own authority, without parliament?',
   'Wait 30 days and report.',
 ];
+const SUGGESTIONS_TOTAL = [
+  'Who could overthrow me, and how loyal are they?',
+  'What should my first decrees be?',
+  'Wait 30 days and report.',
+];
 
 export function Chat({ game, prefill, onSent, onUndo }: { game: Game; prefill: { text: string; n: number } | null; onSent: () => void; onUndo: () => void }) {
   const [text, setText] = useState('');
@@ -26,6 +31,10 @@ export function Chat({ game, prefill, onSent, onUndo }: { game: Game; prefill: {
   useEffect(() => { if (prefill) { setText(prefill.text); setTimeout(() => { inputRef.current?.focus(); inputRef.current?.setSelectionRange(prefill.text.length, prefill.text.length); }, 0); } }, [prefill]);
   const busy = !!game.job;
   const ended = game.status === 'removed';
+  const total = game.settings?.rule === 'total';
+  const quick = game.settings?.context === 'quick';
+  const lastTurn = game.turns[game.turns.length - 1];
+  const issue = !busy && !ended && lastTurn?.kind === 'action' ? lastTurn.result?.pressingIssue : undefined;
 
   useEffect(() => { endRef.current?.scrollIntoView({ behavior: 'smooth' }); }, [game.turns.length, busy]);
   useEffect(() => { if (!busy) return; const t = setInterval(() => setNow(Date.now()), 1000); return () => clearInterval(t); }, [busy]);
@@ -43,14 +52,25 @@ export function Chat({ game, prefill, onSent, onUndo }: { game: Game; prefill: {
       <div className="chat-log">
         {game.turns.length === 0 && (
           <div className="welcome">
-            <h2>You are now {game.dossier!.playerRole.title} of {game.countryName}.</h2>
-            <p>Type what you want to do: give orders, propose laws, call foreign leaders, set budgets, move troops, make speeches. Or ask your advisers a question (no time passes). Each action advances the clock by as long as it realistically takes to play out.</p>
-            <p className="muted small">Outcomes are judged by Claude against your real constitutional powers, the parliament's arithmetic, live news and IMF/World Bank data. Major moves (war, treaties, sanctions, emergency powers) go to Claude Opus with live research.</p>
+            <h2>{total ? `You are now the absolute ruler of ${game.countryName}.` : `You are now ${game.dossier!.playerRole.title} of ${game.countryName}.`}</h2>
+            <p>{total ? 'Your word is law: no parliament, court or election can stop an order. But generals, security chiefs, oligarchs, the street, markets and foreign powers can, and the ones you push too hard will try to remove you.' : 'Type what you want to do: give orders, propose laws, call foreign leaders, set budgets, move troops, make speeches.'} Ask your advisers a question and no time passes. Each order advances the clock by as long as it realistically takes.</p>
+            <p className="muted small">{quick ? `Fixed scenario: the world as of ${fmtDate(game.startDate)} from the country briefing, IMF/World Bank data and that day's headlines. No web searching during play.` : `Outcomes are judged by Claude against ${total ? 'the loyalties and capacities of your regime' : 'your real constitutional powers, the parliament\'s arithmetic'}, live news and IMF/World Bank data. Major moves go to Claude Opus with live research.`}</p>
             {game.dossier!.keyIssues.length > 0 && (<><h4>What you inherit</h4><ul className="small">{game.dossier!.keyIssues.slice(0, 7).map((x) => <li key={x}>{x}</li>)}</ul></>)}
-            <div className="suggestions">{SUGGESTIONS.map((s) => <button key={s} onClick={() => send(s)}>{s}</button>)}</div>
+            <div className="suggestions">{(total ? SUGGESTIONS_TOTAL : SUGGESTIONS).map((s) => <button key={s} onClick={() => send(s)}>{s}</button>)}</div>
           </div>
         )}
-        {game.turns.map((t) => <TurnView key={t.id} t={t} />)}
+        {game.turns.map((t) => <TurnView key={t.id} t={t} total={total} />)}
+        {issue && issue.title && (
+          <div className="issue">
+            <div className="issue-tag">On your desk</div>
+            <h4>{issue.title}</h4>
+            <p className="small">{issue.situation}</p>
+            <div className="issue-options">
+              {issue.options.map((o) => <button key={o} onClick={() => send(o)}>{o}</button>)}
+              <button className="ghost" onClick={() => inputRef.current?.focus()}>Something else…</button>
+            </div>
+          </div>
+        )}
         {busy && (
           <>
             <div className="msg me">{game.job!.text}</div>
@@ -87,7 +107,7 @@ const FEAS: Record<string, [string, string]> = {
   unconstitutional: ['Unconstitutional', 'bad'],
 };
 
-function TurnView({ t }: { t: Turn }) {
+function TurnView({ t, total }: { t: Turn; total: boolean }) {
   const [open, setOpen] = useState(false);
   if (t.kind === 'question') {
     return (
@@ -102,7 +122,7 @@ function TurnView({ t }: { t: Turn }) {
     );
   }
   const r = t.result!;
-  const [feasLabel, feasCls] = FEAS[r.legalPath.feasibility] ?? ['', ''];
+  const [feasLabel, feasCls] = total && r.legalPath.feasibility === 'within_powers' ? ['By decree', 'good'] : FEAS[r.legalPath.feasibility] ?? ['', ''];
   const drift = Object.entries(t.drift ?? {}) as [MetricKey, number][];
   return (
     <>
@@ -119,7 +139,7 @@ function TurnView({ t }: { t: Turn }) {
             const g = goodness(c.metric, c.delta);
             return (
               <span key={c.metric} className={`chip ${g > 0 ? 'good' : g < 0 ? 'bad' : ''}`} title={`${c.reason}\nRange ${signed(c.low)} to ${signed(c.high)} · ${c.confidence} confidence`}>
-                {METRIC_INFO[c.metric].label} {signed(c.delta)}<i> ({signed(c.low)}…{signed(c.high)})</i>
+                {metricLabel(c.metric, total)} {signed(c.delta)}<i> ({signed(c.low)}…{signed(c.high)})</i>
               </span>
             );
           })}
@@ -130,11 +150,11 @@ function TurnView({ t }: { t: Turn }) {
         <button className="ghost small" onClick={() => setOpen(!open)}>{open ? 'Hide details' : `Details: legal path, ${r.reactions.length} reactions, ${r.worldEvents.length} world events`}</button>
         {open && (
           <div className="details">
-            <h4>How it works legally</h4>
+            <h4>{total ? 'How it gets done' : 'How it works legally'}</h4>
             <p className="small"><b>{r.legalPath.authority.replace(/[.\s]+$/, '')}.</b> {r.legalPath.explanation}{r.legalPath.needsApprovalFrom.length ? ` Needs: ${r.legalPath.needsApprovalFrom.join(', ')}.` : ''}</p>
             <h4>Effects</h4>
             <ul className="small">
-              {r.metricChanges.map((c) => <li key={c.metric}><b>{METRIC_INFO[c.metric].label} {signed(c.delta)}</b> (range {signed(c.low)} to {signed(c.high)}, {c.confidence} confidence): {c.reason}</li>)}
+              {r.metricChanges.map((c) => <li key={c.metric}><b>{metricLabel(c.metric, total)} {signed(c.delta)}</b> (range {signed(c.low)} to {signed(c.high)}, {c.confidence} confidence): {c.reason}</li>)}
               {drift.length > 0 && <li className="muted">Baseline drift over the period (IMF WEO path, applied automatically): {drift.map(([k, v]) => `${METRIC_INFO[k].label} ${signed(v)}`).join(', ')}</li>}
               {r.factionChanges.map((f) => <li key={f.faction}>{f.faction}: support {signed(f.supportDelta, 0)}. {f.reason}</li>)}
               {r.relationChanges.map((x) => <li key={x.iso3}>Relations with {x.iso3}: {signed(x.delta, 0)}. {x.reason}</li>)}

@@ -1,12 +1,12 @@
 import Fastify from 'fastify';
-import type { Game, Status } from '../shared/types.ts';
+import { DEFAULT_SETTINGS, type Game, type GameSettings, type Status } from '../shared/types.ts';
 import { BudgetError, PlanLimitError, RefusalError, backend, dailyCapUsd, ready, todayPlanUsd, todayUsd } from './claude.ts';
 import { country, playable, snapshot, summaries } from './data.ts';
-import { buildDossier } from './dossier.ts';
+import { buildDossier, cachedDossier } from './dossier.ts';
 import { initFromDossier, newGame } from './engine.ts';
 import { headlinesForCountry, newsStats, startNews } from './news.ts';
 import { getGame, listGames, loadAll, saveGame } from './store.ts';
-import { runTurn } from './turn.ts';
+import { runTurn, startHeadlines } from './turn.ts';
 
 const PORT = Number(process.env.PORT ?? 8797);
 const app = Fastify({ logger: false });
@@ -23,11 +23,15 @@ const errMsg = (e: unknown) => {
 };
 
 /** Light game listing for the start screen. */
-const brief = (g: Game) => ({ id: g.id, iso3: g.iso3, countryName: g.countryName, date: g.date, startDate: g.startDate, status: g.status, turns: g.turns.length, createdAt: g.createdAt, role: g.dossier?.playerRole.title });
+const brief = (g: Game) => ({ settings: g.settings ?? DEFAULT_SETTINGS, id: g.id, iso3: g.iso3, countryName: g.countryName, date: g.date, startDate: g.startDate, status: g.status, turns: g.turns.length, createdAt: g.createdAt, role: g.dossier?.playerRole.title });
 
 app.get('/api/status', async (): Promise<Status> => ({ hasKey: ready(), backend: backend(), todayPlanUsd: todayPlanUsd(), todayUsd: todayUsd(), dailyCapUsd: dailyCapUsd(), news: newsStats(), dataAsOf: snapshot().fetchedAt }));
 app.get('/api/countries', async () => summaries());
-app.get<{ Params: { iso3: string } }>('/api/countries/:iso3', async (req, reply) => country(req.params.iso3) ?? reply.code(404).send({ error: 'unknown country' }));
+app.get<{ Params: { iso3: string } }>('/api/countries/:iso3', async (req, reply) => {
+  const c = country(req.params.iso3);
+  if (!c) return reply.code(404).send({ error: 'unknown country' });
+  return { ...c, briefingAsOf: cachedDossier(c.iso3, Infinity)?.asOf ?? null };
+});
 app.get('/api/games', async () => listGames().filter((g) => g.status !== 'error').map(brief));
 app.get<{ Params: { id: string } }>('/api/games/:id', async (req, reply) => getGame(req.params.id) ?? reply.code(404).send({ error: 'no such game' }));
 
@@ -38,16 +42,24 @@ app.get<{ Params: { id: string } }>('/api/games/:id/news', async (req, reply) =>
   return headlinesForCountry(g.countryName, terms, 40, 0);
 });
 
-app.post<{ Body: { iso3: string } }>('/api/games', async (req, reply) => {
+app.post<{ Body: { iso3: string; settings?: Partial<GameSettings> } }>('/api/games', async (req, reply) => {
   const iso3 = String(req.body?.iso3 ?? '').toUpperCase();
   if (!playable(iso3)) return reply.code(400).send({ error: 'That territory has no government of its own to lead. Pick a country.' });
   if (!ready()) return reply.code(400).send({ error: backend() === 'cli' ? 'Claude Code CLI not found' : 'No ANTHROPIC_API_KEY in .env' });
+  const s = req.body?.settings ?? {};
+  const settings: GameSettings = { rule: s.rule === 'total' ? 'total' : 'constitutional', context: s.context === 'quick' ? 'quick' : DEFAULT_SETTINGS.context };
   const g = newGame(iso3, realToday());
+  g.settings = settings;
   saveGame(g);
-  log(`new game ${g.id}: ${g.countryName}`);
+  log(`new game ${g.id}: ${g.countryName} (${settings.rule}, ${settings.context})`);
   void (async () => {
     try {
-      const d = await buildDossier(iso3, realToday(), log);
+      const d = await buildDossier(iso3, realToday(), log, settings.context === 'quick' ? Infinity : undefined);
+      if (settings.context === 'quick') {
+        // A fixed scenario: the game starts on the briefing's date, with the headlines of that moment.
+        g.startDate = g.date = d.asOf.slice(0, 10);
+        g.startHeadlines = await startHeadlines(g, d);
+      }
       initFromDossier(g, d);
       g.costUsd += d.costUsd;
     } catch (e) {

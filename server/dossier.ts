@@ -64,15 +64,16 @@ Field rules:
 
 const path = (iso3: string) => `data/dossiers/${iso3}.json`;
 
-export function cachedDossier(iso3: string): Dossier | null {
+export function cachedDossier(iso3: string, maxAgeMs = TTL_MS): Dossier | null {
   try {
     const d = JSON.parse(readFileSync(path(iso3), 'utf8')) as Dossier;
-    return Date.now() - Date.parse(d.asOf) < TTL_MS ? d : null;
+    return Date.now() - Date.parse(d.asOf) < maxAgeMs ? d : null;
   } catch { return null; }
 }
 
-export async function buildDossier(iso3: string, today: string, log = console.log): Promise<Dossier> {
-  const cached = cachedDossier(iso3);
+/** maxAgeMs = Infinity reuses any saved briefing (quick mode treats it as a fixed scenario). */
+export async function buildDossier(iso3: string, today: string, log = console.log, maxAgeMs = TTL_MS): Promise<Dossier> {
+  const cached = cachedDossier(iso3, maxAgeMs);
   if (cached) return cached;
   const c = country(iso3);
   if (!c) throw new Error(`Unknown country ${iso3}`);

@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { addDays, applyTurn, baselineDrift, newGame } from '../server/engine.ts';
 import { imfTrend } from '../server/data.ts';
-import { sanitize } from '../server/turn.ts';
+import { judgeSystem, looksLikeQuestion, sanitize } from '../server/turn.ts';
 import type { TurnResult } from '../shared/types.ts';
 
 const base: TurnResult = {
@@ -82,5 +82,29 @@ describe('sanitize', () => {
     const r = sanitize({ ...base, metricChanges: [{ metric: 'inflation', delta: 1, low: 2, high: 0.5, reason: '', confidence: 'low' }], removal: { removed: false, how: '', riskNext90Days: 30 } });
     expect(r.metricChanges[0]).toMatchObject({ low: 0.5, high: 2 });
     expect(r.removal.riskNext90Days).toBeCloseTo(0.3);
+  });
+});
+
+describe('game modes', () => {
+  it('total rule swaps the power and removal rules', () => {
+    const t = judgeSystem({ rule: 'total', context: 'live' });
+    expect(t).toContain('TOTAL RULE MODE');
+    expect(t).not.toContain('POWER AND PROCESS');
+    expect(t).toContain('no scheduled elections or impeachments');
+    expect(t).not.toContain('lost election, impeachment completed');
+    expect(t).toContain('WRITING');
+    expect(t).toContain('pressingIssue');
+  });
+  it('constitutional mode keeps the original rules', () => {
+    const t = judgeSystem({ rule: 'constitutional', context: 'quick' });
+    expect(t).toContain('POWER AND PROCESS');
+    expect(t).toContain('FIXED-CONTEXT MODE');
+    expect(t).toContain('1-3 short, punchy paragraphs');
+  });
+  it('guesses questions locally in quick mode', () => {
+    expect(looksLikeQuestion('What are my options on inflation?')).toBe(true);
+    expect(looksLikeQuestion('Should I devalue')).toBe(true);
+    expect(looksLikeQuestion('Nationalise the banks.')).toBe(false);
+    expect(looksLikeQuestion('Wait 30 days, then what?')).toBe(false);
   });
 });

@@ -10,8 +10,10 @@ export function TopBar({ status, game, onExit }: { status: Status | null; game: 
         <div className="topbar-game">
           <span className="flag-dot" />
           <strong>{game.countryName}</strong>
-          <span className="muted">{game.dossier.playerRole.title}</span>
+          <span className="muted">{game.settings?.rule === 'total' ? 'Absolute ruler' : game.dossier.playerRole.title}</span>
           <span className="date-pill">{fmtDate(game.date)}</span>
+          {game.settings?.rule === 'total' && <span className="pill crown" title="Total rule: your orders are law">Total rule</span>}
+          {game.settings?.context === 'quick' && <span className="pill muted" title={`Fixed scenario as of ${game.startDate}; no web searching during play`}>Quick</span>}
           {game.status === 'removed' && <span className="pill bad">Out of power</span>}
         </div>
       )}

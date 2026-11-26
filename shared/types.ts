@@ -84,6 +84,8 @@ export interface TurnResult {
   risks: string[];
   removal: { removed: boolean; how: string; riskNext90Days: number };
   advisorNote: string;
+  /** The next decision on the leader's desk, with clickable options. Empty title = none. */
+  pressingIssue?: { title: string; situation: string; options: string[] };
 }
 
 export interface Turn {
@@ -123,6 +125,17 @@ export interface Game {
   processes: Process[];
   turns: Turn[];
   costUsd: number;
+  settings?: GameSettings;
+  /** Quick mode: headlines frozen at game start, so every turn sees the same fixed context. */
+  startHeadlines?: string;
 }
+
+/**
+ * rule: 'constitutional' = the real office with its real checks; 'total' = absolute ruler (orders are law; only
+ * physical, economic, elite, popular and foreign reactions constrain you).
+ * context: 'quick' = one fixed briefing, no per-turn web research, one model call per move; 'live' = per-turn research.
+ */
+export interface GameSettings { rule: 'constitutional' | 'total'; context: 'quick' | 'live' }
+export const DEFAULT_SETTINGS: GameSettings = { rule: 'constitutional', context: 'live' };
 
 export interface Status { hasKey: boolean; backend: 'cli' | 'api'; todayPlanUsd: number; todayUsd: number; dailyCapUsd: number; news: { articles: number; newest: string | null; fetchedAt: string | null }; dataAsOf: string }

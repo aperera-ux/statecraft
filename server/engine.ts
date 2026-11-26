@@ -41,7 +41,8 @@ export function initFromDossier(g: Game, d: Dossier) {
     debtGdp: v('debtGdp', 60),
     fiscalBalanceGdp: v('fiscalBalanceGdp', -3),
     stability: v('wgiStability', 50),
-    politicalCapital: r1(clamp(0.5 * (50 + (share - 0.5) * 100) + 0.5 * (50 + factionSupport / 2), 5, 95)),
+    // Total rule: no parliament to count, so this becomes elite loyalty (influence-weighted faction support).
+    politicalCapital: r1(clamp(g.settings?.rule === 'total' ? 50 + factionSupport / 2 : 0.5 * (50 + (share - 0.5) * 100) + 0.5 * (50 + factionSupport / 2), 5, 95)),
     internationalStanding: r1(clamp(50 + relAvg / 3 + (v('wgiVoice', 50) - 50) / 10, 5, 95)),
   };
   for (const k of METRICS) m[k] = r1(m[k]);

@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
-import type { CountrySummary, Game, Status } from '../../shared/types.ts';
+import type { GameSettings, CountrySummary, Game, Status } from '../../shared/types.ts';
 import { api, type GameBrief } from './api.ts';
 import { Globe } from './map/Globe.tsx';
 import { relationColor } from './format.ts';
@@ -106,8 +106,8 @@ export function App() {
     return names[iso3] ?? name;
   };
 
-  const start = async (iso3: string) => {
-    const g = await api.newGame(iso3);
+  const start = async (iso3: string, settings: GameSettings) => {
+    const g = await api.newGame(iso3, settings);
     setGames((gs) => [g, ...gs]);
     setGameId(g.id);
   };

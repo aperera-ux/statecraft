@@ -9,6 +9,18 @@ npm run data                            # refresh the World Bank / IMF / WGI sna
 npm test                                # engine unit tests
 ```
 
+## Game modes (picked when you start)
+
+**Power**
+- *Constitutional*: the real office. Parliament's arithmetic, courts, coalition partners and elections can block you or remove you.
+- *Total rule*: you are the absolute ruler. Orders are law at once, with no votes or rulings and no elections unless you call them. What still stops you: state capacity, money, time, the loyalty of the generals, security services and elites (shown as **Elite loyalty**), the public, markets and foreign powers. You fall by coup, revolt or invasion.
+
+**Context**
+- *Quick* (default): the country is researched once, and that **briefing** is saved and reused as a fixed scenario dated to when it was researched. Each move is a single Sonnet call with no web searching and that day's headlines frozen, so it takes about 40–60 s on the Claude plan backend. A country with a saved briefing starts instantly. Pre-build some with `npm run briefings` (or `npm run briefings -- JPN BRA`, `--refresh` to re-research).
+- *Live research*: the original pipeline. A classifier, live web research for fact-dependent moves, and Opus for major moves; 1–4 minutes a move.
+
+After every move the judge puts a **pressing issue** on your desk (an ultimatum, crisis or opportunity that follows from what just happened), with 2–3 one-click orders, or you can write your own.
+
 ## How a game works
 
 1. **Pick a country** on the globe or in the list. Indicators come from the data snapshot (World Bank WDI + WGI, IMF World Economic Outlook incl. projections), each with its source and year.
