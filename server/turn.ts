@@ -54,6 +54,7 @@ export const TurnSchema = z.object({
   reactions: z.array(z.object({ actor: z.string(), stance: z.enum(STANCE), response: z.string() })),
   processesStarted: z.array(z.object({ title: z.string(), description: z.string(), daysToResolve: z.number().int(), owner: z.string() })),
   processesResolved: z.array(z.object({ id: z.string(), outcome: z.string() })),
+  processesDelayed: z.array(z.object({ id: z.string(), newDaysToResolve: z.number().int(), reason: z.string() })),
   worldEvents: z.array(z.object({ title: z.string(), description: z.string(), countries: z.array(z.string()) })),
   risks: z.array(z.string()),
   removal: z.object({ removed: z.boolean(), how: z.string(), riskNext90Days: z.number() }),
@@ -75,7 +76,7 @@ POWER AND PROCESS
 TIME
 - Decide daysElapsed: how long until the action's first meaningful consequences are clear. Examples: a speech 1-3 days; an executive order 3-14; a budget or major bill 30-180; trade negotiations 60-365; a military operation from days to months. "Wait"/"advance time" means the time stated, or 30 days.
 - The rest of the world moves during that time. Using the headlines and situations you are given, report in worldEvents the developments abroad and at home that would plausibly happen in that window. Past the last real headline date you are forecasting: keep to what is plausible and consistent with scheduled events (elections, summits, court dates), and avoid inventing huge shocks without cause.
-- Resolve any pending process whose due date falls on or before the new date (processesResolved with its id and outcome), or if events overtake it. Simulate any scheduled election that falls inside the period; losing it means removal.
+- Every pending process whose due date falls on or before the new date must either be resolved (processesResolved with its id and outcome) or, if it realistically slipped, be listed in processesDelayed with the number of days from the new date until it should resolve and why. Resolve processes early if events overtake them. Simulate any scheduled election that falls inside the period; losing it means removal.
 
 NUMBERS
 The tracked metrics:
@@ -105,7 +106,7 @@ function stateBlock(g: Game): string {
   const fac = g.factions.map((f) => `- ${f.name} [${f.kind}] influence ${f.influence}, support ${f.support}: ${f.notes}`).join('\n');
   const rel = Object.values(g.relations).sort((a, b) => Math.abs(b.score) - Math.abs(a.score)).slice(0, 30)
     .map((r) => `- ${briefStats(r.iso3)}: ${r.score}. ${r.note}`).join('\n');
-  const proc = g.processes.length ? g.processes.map((p) => `- [${p.id}] ${p.title} (owner: ${p.owner}; started ${p.startedOn}; due ${p.dueOn}): ${p.description}`).join('\n') : '(none)';
+  const proc = g.processes.length ? g.processes.map((p) => `- [${p.id}] ${p.title} (owner: ${p.owner}; started ${p.startedOn}; due ${p.dueOn}${p.dueOn <= g.date ? ' — OVERDUE' : ''}): ${p.description}`).join('\n') : '(none)';
   const acts = g.turns.filter((t) => t.kind === 'action');
   const older = acts.slice(0, -8).map((t) => `- ${t.dateBefore}: ${JSON.stringify(t.text.slice(0, 120))} -> ${t.result?.headline}`).join('\n');
   const recent = acts.slice(-8).map((t) => {
@@ -124,13 +125,24 @@ ${fac}
 FOREIGN RELATIONS (score -100..100):
 ${rel}
 
-PENDING PROCESSES:
+${electionNote(g)}PENDING PROCESSES:
 ${proc}
 
 EARLIER ACTIONS:
 ${older || '(none)'}
 RECENT ACTIONS:
 ${recent || '(none yet: this is the first action)'}`;
+}
+
+function electionNote(g: Game): string {
+  const e = g.dossier?.nextElection;
+  if (!e) return '';
+  const m = e.date.match(/^(\d{4})(?:-(\d{2})-(\d{2}))?/);
+  if (!m) return `NEXT SCHEDULED ELECTION: ${e.kind}, ${e.date}.\n\n`;
+  const due = m[2] ? e.date.slice(0, 10) : `${m[1]}-12-31`;
+  const held = g.turns.some((t) => t.result && /election/i.test(t.result.headline + ' ' + t.result.processesResolved.map((p) => p.outcome).join(' ')) && t.dateAfter >= (m[2] ? due : `${m[1]}-01-01`));
+  if (g.date >= due && !held) return `NEXT SCHEDULED ELECTION: ${e.kind}, ${e.date}. THIS DATE HAS PASSED and no turn has simulated it: simulate the election in this turn (a postponement must have a legal basis and has consequences).\n\n`;
+  return `NEXT SCHEDULED ELECTION: ${e.kind}, ${e.date}${m[2] ? '' : ' (exact date unknown; use the constitutional/typical timing)'}. If the elapsed period reaches it, simulate it.\n\n`;
 }
 
 function dossierBlock(g: Game): string {

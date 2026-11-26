@@ -63,8 +63,12 @@ describe('applyTurn', () => {
     expect(g.processes).toHaveLength(1);
     const id = g.processes[0].id;
     expect(g.processes[0].dueOn).toBe(addDays(g.date, 60));
+    applyTurn(g, 'w', { ...base, daysElapsed: 5, processesDelayed: [{ id, newDaysToResolve: 20, reason: 'recess' }] }, { model: 'm', researched: false, costUsd: 0 });
+    expect(g.processes[0].dueOn).toBe(addDays(g.date, 20));
     applyTurn(g, 'y', { ...base, processesResolved: [{ id, outcome: 'passed' }] }, { model: 'm', researched: false, costUsd: 0 });
     expect(g.processes).toHaveLength(0);
+    applyTurn(g, 'z', { ...base, processesStarted: [{ title: 'Next', description: '', daysToResolve: 9, owner: 'x' }] }, { model: 'm', researched: false, costUsd: 0 });
+    expect(g.processes[0].id).not.toBe(id);
   });
   it('ends the game on removal', () => {
     const g = game();

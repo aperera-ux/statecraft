@@ -78,6 +78,7 @@ export interface TurnResult {
   reactions: Reaction[];
   processesStarted: { title: string; description: string; daysToResolve: number; owner: string }[];
   processesResolved: { id: string; outcome: string }[];
+  processesDelayed?: { id: string; newDaysToResolve: number; reason: string }[];
   worldEvents: WorldEvent[];
   risks: string[];
   removal: { removed: boolean; how: string; riskNext90Days: number };

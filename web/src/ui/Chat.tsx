@@ -141,12 +141,13 @@ function TurnView({ t }: { t: Turn }) {
             </ul>
             <h4>Reactions</h4>
             <ul className="small reactions">{r.reactions.map((x, i) => <li key={i}><span className={`stance ${x.stance}`}>{x.stance}</span> <b>{x.actor}:</b> {x.response}</li>)}</ul>
-            {r.processesStarted.length + r.processesResolved.length > 0 && (
+            {r.processesStarted.length + r.processesResolved.length + (r.processesDelayed?.length ?? 0) > 0 && (
               <>
                 <h4>Processes</h4>
                 <ul className="small">
                   {r.processesStarted.map((p) => <li key={p.title}>Started: <b>{p.title}</b> (~{p.daysToResolve} days, {p.owner})</li>)}
                   {r.processesResolved.map((p) => <li key={p.id}>Resolved {p.id}: {p.outcome}</li>)}
+                  {(r.processesDelayed ?? []).map((p) => <li key={p.id}>Delayed {p.id} by ~{p.newDaysToResolve} days: {p.reason}</li>)}
                 </ul>
               </>
             )}

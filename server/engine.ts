@@ -94,7 +94,11 @@ export function applyTurn(g: Game, text: string, res: TurnResult, meta: { model:
   }
   const resolved = new Set(res.processesResolved.map((p) => p.id));
   g.processes = g.processes.filter((p) => !resolved.has(p.id));
-  let n = g.turns.length * 10;
+  for (const pd of res.processesDelayed ?? []) {
+    const p = g.processes.find((x) => x.id === pd.id);
+    if (p) { p.dueOn = addDays(after, clamp(pd.newDaysToResolve, 1, 1460)); p.description = `${p.description} [Delayed: ${pd.reason}]`; }
+  }
+  let n = g.processes.reduce((mx, p) => Math.max(mx, Number(p.id.slice(1)) || 0), g.turns.length * 10); // ids stay unique across the game
   for (const p of res.processesStarted) {
     g.processes.push({ id: `p${++n}`, title: p.title, description: p.description, owner: p.owner, startedOn: after, dueOn: addDays(after, clamp(p.daysToResolve, 1, 1460)) });
   }
