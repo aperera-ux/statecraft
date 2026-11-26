@@ -1,6 +1,6 @@
 import Fastify from 'fastify';
 import type { Game, Status } from '../shared/types.ts';
-import { BudgetError, RefusalError, dailyCapUsd, hasKey, todayUsd } from './claude.ts';
+import { BudgetError, PlanLimitError, RefusalError, backend, dailyCapUsd, ready, todayPlanUsd, todayUsd } from './claude.ts';
 import { country, playable, snapshot, summaries } from './data.ts';
 import { buildDossier } from './dossier.ts';
 import { initFromDossier, newGame } from './engine.ts';
@@ -14,7 +14,7 @@ const log = (...a: unknown[]) => console.log(new Date().toISOString().slice(11, 
 const realToday = () => new Date().toISOString().slice(0, 10);
 
 const errMsg = (e: unknown) => {
-  if (e instanceof BudgetError || e instanceof RefusalError) return e.message;
+  if (e instanceof BudgetError || e instanceof RefusalError || e instanceof PlanLimitError) return e.message;
   const m = String((e as Error)?.message ?? e);
   if (/credit balance is too low/i.test(m)) return 'Your Anthropic API credit balance is empty. Add credits at console.anthropic.com (Plans & Billing), then try again.';
   if (/authentication|invalid x-api-key|401/i.test(m)) return 'The Anthropic API key in .env was rejected. Check ANTHROPIC_API_KEY.';
@@ -25,7 +25,7 @@ const errMsg = (e: unknown) => {
 /** Light game listing for the start screen. */
 const brief = (g: Game) => ({ id: g.id, iso3: g.iso3, countryName: g.countryName, date: g.date, startDate: g.startDate, status: g.status, turns: g.turns.length, createdAt: g.createdAt, role: g.dossier?.playerRole.title });
 
-app.get('/api/status', async (): Promise<Status> => ({ hasKey: hasKey(), todayUsd: todayUsd(), dailyCapUsd: dailyCapUsd(), news: newsStats(), dataAsOf: snapshot().fetchedAt }));
+app.get('/api/status', async (): Promise<Status> => ({ hasKey: ready(), backend: backend(), todayPlanUsd: todayPlanUsd(), todayUsd: todayUsd(), dailyCapUsd: dailyCapUsd(), news: newsStats(), dataAsOf: snapshot().fetchedAt }));
 app.get('/api/countries', async () => summaries());
 app.get<{ Params: { iso3: string } }>('/api/countries/:iso3', async (req, reply) => country(req.params.iso3) ?? reply.code(404).send({ error: 'unknown country' }));
 app.get('/api/games', async () => listGames().filter((g) => g.status !== 'error').map(brief));
@@ -41,7 +41,7 @@ app.get<{ Params: { id: string } }>('/api/games/:id/news', async (req, reply) =>
 app.post<{ Body: { iso3: string } }>('/api/games', async (req, reply) => {
   const iso3 = String(req.body?.iso3 ?? '').toUpperCase();
   if (!playable(iso3)) return reply.code(400).send({ error: 'That territory has no government of its own to lead. Pick a country.' });
-  if (!hasKey()) return reply.code(400).send({ error: 'No ANTHROPIC_API_KEY in .env' });
+  if (!ready()) return reply.code(400).send({ error: backend() === 'cli' ? 'Claude Code CLI not found' : 'No ANTHROPIC_API_KEY in .env' });
   const g = newGame(iso3, realToday());
   saveGame(g);
   log(`new game ${g.id}: ${g.countryName}`);
@@ -110,4 +110,4 @@ app.addHook('preHandler', async (req) => {
 
 loadAll();
 startNews();
-app.listen({ port: PORT, host: '127.0.0.1' }).then(() => log(`statecraft server on :${PORT} (key: ${hasKey() ? 'yes' : 'NO'}, data ${snapshot().fetchedAt})`));
+app.listen({ port: PORT, host: '127.0.0.1' }).then(() => log(`statecraft server on :${PORT} (AI: ${backend() === 'cli' ? 'Claude plan via CLI' : 'API key'}${ready() ? '' : ' NOT READY'}, data ${snapshot().fetchedAt})`));

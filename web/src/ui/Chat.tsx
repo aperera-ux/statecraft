@@ -131,7 +131,7 @@ function TurnView({ t }: { t: Turn }) {
         {open && (
           <div className="details">
             <h4>How it works legally</h4>
-            <p className="small"><b>{r.legalPath.authority}.</b> {r.legalPath.explanation}{r.legalPath.needsApprovalFrom.length ? ` Needs: ${r.legalPath.needsApprovalFrom.join(', ')}.` : ''}</p>
+            <p className="small"><b>{r.legalPath.authority.replace(/[.\s]+$/, '')}.</b> {r.legalPath.explanation}{r.legalPath.needsApprovalFrom.length ? ` Needs: ${r.legalPath.needsApprovalFrom.join(', ')}.` : ''}</p>
             <h4>Effects</h4>
             <ul className="small">
               {r.metricChanges.map((c) => <li key={c.metric}><b>{METRIC_INFO[c.metric].label} {signed(c.delta)}</b> (range {signed(c.low)} to {signed(c.high)}, {c.confidence} confidence): {c.reason}</li>)}
@@ -153,7 +153,7 @@ function TurnView({ t }: { t: Turn }) {
             )}
             {r.worldEvents.length > 0 && (<><h4>Meanwhile</h4><ul className="small">{r.worldEvents.map((w, i) => <li key={i}><b>{w.title}.</b> {w.description}</li>)}</ul></>)}
             {r.risks.length > 0 && (<><h4>Risks</h4><ul className="small">{r.risks.map((x, i) => <li key={i}>{x}</li>)}</ul></>)}
-            <p className="small muted">Ouster risk next 90 days: {Math.round(r.removal.riskNext90Days * 100)}% · cost ${t.costUsd.toFixed(3)}</p>
+            <p className="small muted">Ouster risk next 90 days: {Math.round(r.removal.riskNext90Days * 100)}% · {t.costUsd > 0 ? `cost $${t.costUsd.toFixed(3)}` : 'on your Claude plan'}</p>
             {t.research && (<><h4>Live research</h4><Markdown text={t.research.notes} /><Sources sources={t.research.sources} /></>)}
           </div>
         )}

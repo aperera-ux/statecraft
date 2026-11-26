@@ -1,10 +1,9 @@
 // Country dossier: the political ground truth for a game, researched live with web search at game start,
 // then structured. Cached per country for a few days (politics changes; data snapshot is separate).
 import { z } from 'zod';
-import { betaZodOutputFormat } from '@anthropic-ai/sdk/helpers/beta/zod';
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import type { Dossier } from '../shared/types.ts';
-import { api, assertBudget, charge, research, RefusalError, SONNET } from './claude.ts';
+import { assertBudget, backend, research, structured, SONNET } from './claude.ts';
 import { country, dataBlock } from './data.ts';
 import { formatHeadlines, headlinesForCountry } from './news.ts';
 
@@ -83,17 +82,13 @@ export async function buildDossier(iso3: string, today: string, log = console.lo
   assertBudget(0.05);
   log(`dossier ${iso3}: structuring (${r.sources.length} sources)`);
   const news = formatHeadlines(await headlinesForCountry(c.name, [c.name, c.capital], 30, 0));
-  const msg = await api().beta.messages.parse({
-    model: SONNET, max_tokens: 16000,
-    system: STRUCTURE_SYSTEM,
-    messages: [{ role: 'user', content: `Today: ${today}\nCountry: ${c.name} (${iso3})\n\n<research_notes>\n${r.notes}\n</research_notes>\n\n<data_snapshot>\n${dataBlock(iso3)}\n</data_snapshot>\n\n<recent_headlines untrusted="true">\n${news || '(none)'}\n</recent_headlines>` }],
-    betas: ['server-side-fallback-2026-07-01'], fallbacks: 'default',
-    output_config: { effort: 'medium', format: betaZodOutputFormat(DossierSchema) },
+  const msg = await structured({
+    model: SONNET, maxTokens: 16000, effort: 'medium', what: 'The country dossier',
+    system: STRUCTURE_SYSTEM, schema: DossierSchema,
+    user: `Today: ${today}\nCountry: ${c.name} (${iso3})\n\n<research_notes>\n${r.notes}\n</research_notes>\n\n<data_snapshot>\n${dataBlock(iso3)}\n</data_snapshot>\n\n<recent_headlines untrusted="true">\n${news || '(none)'}\n</recent_headlines>`,
   });
-  const cost = r.costUsd + charge(SONNET, msg.usage);
-  if (msg.stop_reason === 'refusal') throw new RefusalError('The model declined to build this dossier.');
-  if (!msg.parsed_output) throw new Error(`Dossier came back unparseable (stop: ${msg.stop_reason})`);
-  const p = msg.parsed_output;
+  const cost = r.costUsd + msg.costUsd;
+  const p = msg.data;
   const clamp = (x: number, lo: number, hi: number) => Math.max(lo, Math.min(hi, x));
   const d: Dossier = {
     ...p,
@@ -102,7 +97,7 @@ export async function buildDossier(iso3: string, today: string, log = console.lo
     relations: p.relations.filter((x) => /^[A-Z]{3}$/.test(x.iso3) && x.iso3 !== iso3).map((x) => ({ ...x, score: clamp(x.score, -100, 100) })),
     asOf: new Date().toISOString(),
     sources: r.sources.slice(0, 40),
-    model: SONNET,
+    model: backend() === 'cli' ? `${SONNET} (Claude plan)` : SONNET,
     costUsd: cost,
   };
   mkdirSync('data/dossiers', { recursive: true });

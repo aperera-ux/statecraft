@@ -57,7 +57,7 @@ export function StartPanel({ countries, games, selected, status, onSelect, onSta
             try { await onStart(info.iso3); } catch (e) { setErr((e as Error).message); setBusy(false); }
           }}>{busy ? 'Starting…' : `Take power in ${info.name}`}</button>
           {err && <div className="error">{err}</div>}
-          <div className="muted tiny">Starting researches the current government with live web search (≈$0.25–0.45 of API use).</div></>}
+          <div className="muted tiny">{status?.backend === 'cli' ? 'Starting researches the current government with live web search (takes 1–3 minutes on your Claude plan).' : 'Starting researches the current government with live web search (≈$0.25–0.45 of API use).'}</div></>}
         </div>
       )}
       {games.length > 0 && (

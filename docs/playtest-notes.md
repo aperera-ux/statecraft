@@ -24,3 +24,8 @@ Dossiers: Germany $0.25 (54 sources), Argentina $0.43 (105), Iran $0.38 (95). Al
 - Cuba or North Korea dossier (economy estimates path).
 - A long game (20+ moves) for consistency and context size.
 - An election falling inside a wait.
+
+## Claude plan backend (2026-11-26)
+- Cuba dossier via `claude -p` (Sonnet + WebSearch): 2m20s, 127 sources. Economy estimates filled GDP growth -10.3%, inflation 25%, and flagged debt/fiscal figures as stale 2017 estimates. Correct office-holder.
+- Major move (farm reform) judged by Opus on the plan: about 3 min. Cited Decree 143, Law 185 and Constitution Art. 23; split decree-able price changes from the land-ownership bill (July 2027 session).
+- Researched question: 48s. Would have cost about $0.43 at API prices for the dossier.

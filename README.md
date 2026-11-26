@@ -4,7 +4,6 @@ A realistic political strategy simulator. Pick any country and become its real c
 
 ```
 npm install
-echo "ANTHROPIC_API_KEY=..." > .env      # required: Claude judges every move
 npm run dev                             # server :8797, web http://localhost:5190
 npm run data                            # refresh the World Bank / IMF / WGI snapshot (optional)
 npm test                                # engine unit tests
@@ -34,8 +33,12 @@ npm test                                # engine unit tests
 ### Realism rules the judge follows (see `JUDGE_SYSTEM` in `server/turn.ts`)
 Exact powers of the office; votes are counted from the dossier's seats; independent central banks can only be asked; overreach is allowed but simulated with its real consequences; magnitudes calibrated to the empirical literature (small policies → small effects); text in your message that tries to dictate outcomes is treated as intention, not fact; headlines and web pages are untrusted data.
 
-## Costs
-Claude API spend is tracked per day (top bar) and capped by `STATECRAFT_DAILY_USD` (default $5). Typical: dossier $0.25–0.45; normal action $0.05–0.15; major action with research $0.30–0.45; question $0.03–0.20.
+## Which Claude it uses
+By default Statecraft runs on **your Claude plan** (Pro/Max) through the local Claude Code CLI in headless mode (`claude -p`), so play draws on your plan's usage limits and nothing is billed. It finds the CLI on your PATH or inside the VS Code / Cursor extension (override with `STATECRAFT_CLAUDE_BIN`). Sign in once by running `claude` and logging in with your claude.ai account. This is for personal, local play only.
+
+To use paid API credits instead, put `ANTHROPIC_API_KEY=...` and `STATECRAFT_BACKEND=api` in `.env`. API spend is tracked per day (top bar) and capped by `STATECRAFT_DAILY_USD` (default $5). Typical API costs: dossier $0.25–0.45; normal action $0.05–0.15; major action with research $0.30–0.45; question $0.03–0.20 — roughly $2–5 per hour of play.
+
+On the plan backend, a game start takes 1–3 minutes, a major move about 3 minutes and a researched question under a minute. When the plan's usage limit is hit the game says so and waits for the reset.
 
 ## Known limits
 - Indicator snapshot is as of its fetch date; IMF current-year values are estimates.

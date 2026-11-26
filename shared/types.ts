@@ -125,4 +125,4 @@ export interface Game {
   costUsd: number;
 }
 
-export interface Status { hasKey: boolean; todayUsd: number; dailyCapUsd: number; news: { articles: number; newest: string | null; fetchedAt: string | null }; dataAsOf: string }
+export interface Status { hasKey: boolean; backend: 'cli' | 'api'; todayPlanUsd: number; todayUsd: number; dailyCapUsd: number; news: { articles: number; newest: string | null; fetchedAt: string | null }; dataAsOf: string }

@@ -90,7 +90,7 @@ export function Dashboard({ game, pick, names, onClearPick, onAddress }: { game:
 
       {tab === 'log' && (
         <div className="log">
-          <div className="muted tiny">Your term so far: {game.turns.filter((t) => t.kind === 'action').length} moves over {Math.round((Date.parse(game.date) - Date.parse(game.startDate)) / 86400_000)} days · API cost ${game.costUsd.toFixed(2)}</div>
+          <div className="muted tiny">Your term so far: {game.turns.filter((t) => t.kind === 'action').length} moves over {Math.round((Date.parse(game.date) - Date.parse(game.startDate)) / 86400_000)} days · {game.costUsd > 0 ? `API cost $${game.costUsd.toFixed(2)}` : 'on your Claude plan'}</div>
           {[...game.turns].filter((t) => t.kind === 'action').reverse().map((t) => (
             <div key={t.id} className="log-item">
               <div className="tiny muted">{fmtDate(t.dateBefore)} → {fmtDate(t.dateAfter)}</div>
@@ -119,7 +119,7 @@ export function Dashboard({ game, pick, names, onClearPick, onAddress }: { game:
           <h4>Approval at start</h4><p>{d.approval.value != null ? `${d.approval.value}%` : `no poll; estimated ${game.baseline.approval}% from the public's stance`} · {d.approval.source} {d.approval.date}</p>
           <h4>Sources ({d.sources.length})</h4>
           <ul className="sources">{d.sources.map((s) => <li key={s.url}><a href={s.url} target="_blank" rel="noreferrer">{s.title || s.url}</a></li>)}</ul>
-          <p className="muted tiny">Researched {fmtDate(d.asOf.slice(0, 10))} by {d.model} with live web search (${d.costUsd.toFixed(2)}).</p>
+          <p className="muted tiny">Researched {fmtDate(d.asOf.slice(0, 10))} by {d.model} with live web search{d.costUsd > 0 ? ` ($${d.costUsd.toFixed(2)})` : ''}.</p>
         </div>
       )}
     </aside>
