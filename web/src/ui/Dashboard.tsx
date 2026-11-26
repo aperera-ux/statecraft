@@ -4,9 +4,9 @@ import { METRICS, METRIC_INFO, type Game, type MetricKey } from '../../../shared
 import { fmtDate, fmtMetric, goodness, relationColor, signed } from '../format.ts';
 import { Spark } from './Spark.tsx';
 
-export function Dashboard({ game, pick, names, onClearPick }: { game: Game; pick: string | null; names: Record<string, string>; onClearPick: () => void }) {
+export function Dashboard({ game, pick, names, onClearPick, onAddress }: { game: Game; pick: string | null; names: Record<string, string>; onClearPick: () => void; onAddress: (text: string) => void }) {
   const d = game.dossier!;
-  const [tab, setTab] = useState<'state' | 'factions' | 'world' | 'news' | 'dossier'>('state');
+  const [tab, setTab] = useState<'state' | 'factions' | 'world' | 'news' | 'log' | 'dossier'>('state');
   const lastAction = [...game.turns].reverse().find((t) => t.kind === 'action');
   const risk = lastAction?.result?.removal.riskNext90Days;
   const rels = Object.values(game.relations).sort((a, b) => b.score - a.score);
@@ -32,12 +32,16 @@ export function Dashboard({ game, pick, names, onClearPick }: { game: Game; pick
               <div className="relbar"><div style={{ width: `${(picked.score + 100) / 2}%`, background: relationColor(picked.score) }} /></div>
               <div className="small">Relations {signed(picked.score, 0)}: {picked.note}</div>
             </>
-          ) : <div className="muted small">No tracked relationship. Mention them in an action to engage.</div>}
+          ) : <div className="muted small">No tracked relationship yet. Mention them in an action to engage.</div>}
+          <div className="pick-actions">
+            <button className="small" onClick={() => onAddress(`Toward ${names[pick] ?? pick}: `)}>Act toward {names[pick] ?? pick}</button>
+            <button className="small ghost" onClick={() => onAddress(`What is the state of our relationship with ${names[pick] ?? pick}, and what are my options?`)}>Ask advisers</button>
+          </div>
         </div>
       )}
 
       <nav className="tabs">
-        {(['state', 'factions', 'world', 'news', 'dossier'] as const).map((t) => <button key={t} className={tab === t ? 'on' : ''} onClick={() => setTab(t)}>{t === 'state' ? 'Scorecard' : t === 'factions' ? 'Factions' : t === 'world' ? 'Relations' : t === 'news' ? 'News' : 'Dossier'}</button>)}
+        {(['state', 'factions', 'world', 'news', 'log', 'dossier'] as const).map((t) => <button key={t} className={tab === t ? 'on' : ''} onClick={() => setTab(t)}>{({ state: 'Scorecard', factions: 'Factions', world: 'Relations', news: 'News', log: 'Log', dossier: 'Dossier' } as const)[t]}</button>)}
       </nav>
 
       {tab === 'state' && (
@@ -83,6 +87,19 @@ export function Dashboard({ game, pick, names, onClearPick }: { game: Game; pick
       )}
 
       {tab === 'news' && <News gameId={game.id} startDate={game.startDate} />}
+
+      {tab === 'log' && (
+        <div className="log">
+          <div className="muted tiny">Your term so far: {game.turns.filter((t) => t.kind === 'action').length} moves over {Math.round((Date.parse(game.date) - Date.parse(game.startDate)) / 86400_000)} days · API cost ${game.costUsd.toFixed(2)}</div>
+          {[...game.turns].filter((t) => t.kind === 'action').reverse().map((t) => (
+            <div key={t.id} className="log-item">
+              <div className="tiny muted">{fmtDate(t.dateBefore)} → {fmtDate(t.dateAfter)}</div>
+              <div className="small"><b>{t.result?.headline}</b></div>
+              <div className="tiny muted">{t.text.slice(0, 140)}{t.text.length > 140 ? '…' : ''}</div>
+            </div>
+          ))}
+        </div>
+      )}
 
       {tab === 'dossier' && (
         <div className="dossier small">

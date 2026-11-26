@@ -6,6 +6,7 @@ export interface GlobeProps {
   colors: Record<string, string>; // iso3 -> fill colour
   defaultColor: string;
   outline?: string | null; // iso3 drawn with a gold outline (the ruler)
+  touched?: string[]; // countries affected by the latest turn (dashed outline)
   selected?: string | null;
   flyTo?: { lon: number; lat: number; zoom?: number } | null;
   onSelect?: (iso3: string | null) => void;
@@ -43,6 +44,7 @@ export function Globe(p: GlobeProps) {
       map.addSource('countries', { type: 'geojson', data: '/countries.geojson', promoteId: 'iso3' });
       map.addLayer({ id: 'country-fill', type: 'fill', source: 'countries', paint: { 'fill-color': propsRef.current.defaultColor, 'fill-opacity': ['case', ['boolean', ['feature-state', 'hover'], false], 1, 0.88] } });
       map.addLayer({ id: 'country-line', type: 'line', source: 'countries', paint: { 'line-color': '#0b1626', 'line-width': 0.6 } });
+      map.addLayer({ id: 'country-touched', type: 'line', source: 'countries', filter: ['in', ['get', 'iso3'], ['literal', []]], paint: { 'line-color': '#ffd98a', 'line-width': 1.4, 'line-dasharray': [2, 1.5] } });
       map.addLayer({ id: 'country-selected', type: 'line', source: 'countries', filter: ['==', ['get', 'iso3'], ''], paint: { 'line-color': '#ffffff', 'line-width': 1.6 } });
       map.addLayer({ id: 'country-ruler', type: 'line', source: 'countries', filter: ['==', ['get', 'iso3'], ''], paint: { 'line-color': '#f2c14e', 'line-width': 2.2 } });
       setReady(true);
@@ -82,7 +84,8 @@ export function Globe(p: GlobeProps) {
     map.setPaintProperty('country-fill', 'fill-color', expr as never);
     map.setFilter('country-ruler', ['==', ['get', 'iso3'], p.outline ?? '']);
     map.setFilter('country-selected', ['==', ['get', 'iso3'], p.selected ?? '']);
-  }, [ready, p.colors, p.defaultColor, p.outline, p.selected]);
+    map.setFilter('country-touched', ['in', ['get', 'iso3'], ['literal', p.touched ?? []]]);
+  }, [ready, p.colors, p.defaultColor, p.outline, p.selected, p.touched]);
 
   useEffect(() => {
     if (p.flyTo && mapRef.current) mapRef.current.flyTo({ center: [p.flyTo.lon, p.flyTo.lat], zoom: p.flyTo.zoom ?? 2.6, speed: 1.2, essential: true });

@@ -17,11 +17,13 @@ const SUGGESTIONS = [
   'Wait 30 days and report.',
 ];
 
-export function Chat({ game, onSent, onUndo }: { game: Game; onSent: () => void; onUndo: () => void }) {
+export function Chat({ game, prefill, onSent, onUndo }: { game: Game; prefill: { text: string; n: number } | null; onSent: () => void; onUndo: () => void }) {
   const [text, setText] = useState('');
   const [err, setErr] = useState('');
   const [now, setNow] = useState(Date.now());
   const endRef = useRef<HTMLDivElement>(null);
+  const inputRef = useRef<HTMLTextAreaElement>(null);
+  useEffect(() => { if (prefill) { setText(prefill.text); setTimeout(() => { inputRef.current?.focus(); inputRef.current?.setSelectionRange(prefill.text.length, prefill.text.length); }, 0); } }, [prefill]);
   const busy = !!game.job;
   const ended = game.status === 'removed';
 
@@ -60,7 +62,7 @@ export function Chat({ game, onSent, onUndo }: { game: Game; onSent: () => void;
       </div>
       {err && <div className="error">{err}</div>}
       <div className="composer">
-        <textarea value={text} disabled={busy || ended} placeholder={ended ? 'Out of power' : 'Your orders, or a question for your advisers…'}
+        <textarea ref={inputRef} value={text} disabled={busy || ended} placeholder={ended ? 'Out of power' : 'Your orders, or a question for your advisers…'}
           onChange={(e) => setText(e.target.value)}
           onKeyDown={(e) => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); void send(); } }} />
         <div className="composer-row">

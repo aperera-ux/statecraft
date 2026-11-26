@@ -20,6 +20,7 @@ export function App() {
   const [gameId, setGameId] = useState<string | null>(() => new URLSearchParams(location.search).get('game'));
   const [fly, setFly] = useState<{ lon: number; lat: number; zoom?: number } | null>(null);
   const [mapPick, setMapPick] = useState<string | null>(null); // country clicked during a game
+  const [prefill, setPrefill] = useState<{ text: string; n: number } | null>(null);
 
   useEffect(() => {
     api.countries().then(setCountries).catch(() => {});
@@ -87,6 +88,15 @@ export function App() {
     }
   }, [game?.id, !!game?.dossier]);
 
+  const touched = useMemo(() => {
+    const last = game ? [...game.turns].reverse().find((t) => t.kind === 'action') : undefined;
+    if (!last?.result) return [];
+    const xs = new Set<string>(last.result.relationChanges.map((r) => r.iso3.toUpperCase()));
+    for (const w of last.result.worldEvents) for (const c of w.countries) xs.add(c.toUpperCase());
+    xs.delete(game!.iso3);
+    return [...xs].filter((x) => /^[A-Z]{3}$/.test(x));
+  }, [game?.turns.length]);
+
   const tooltip = (iso3: string, name: string) => {
     if (inGame && game) {
       if (iso3 === game.iso3) return `${name} (you)`;
@@ -108,6 +118,7 @@ export function App() {
         colors={colors}
         defaultColor={DEFAULT}
         outline={inGame ? game!.iso3 : selected}
+        touched={inGame ? touched : []}
         selected={inGame ? mapPick : null}
         flyTo={fly}
         tooltip={tooltip}
@@ -125,14 +136,14 @@ export function App() {
       {gameId && game && !inGame && <Preparing game={game} onBack={() => setGameId(null)} />}
       {inGame && game && (
         <>
-          <Dashboard game={game} pick={mapPick} names={names} onClearPick={() => setMapPick(null)} />
+          <Dashboard game={game} pick={mapPick} names={names} onClearPick={() => setMapPick(null)} onAddress={(t) => setPrefill({ text: t, n: Date.now() })} />
           <div className="legend">
             <span><i style={{ background: '#f2c14e' }} />You</span>
             <span className="grad" />
             <span className="muted">hostile · neutral · ally</span>
-            <span className="muted">click a country for details</span>
+            <span><i style={{ background: 'transparent', border: '1px dashed #ffd98a' }} />last move</span>
           </div>
-          <Chat game={game} onSent={pollUntilDone} onUndo={async () => { await api.undo(game.id).catch((e) => alert(e.message)); refresh(); }} />
+          <Chat game={game} prefill={prefill} onSent={pollUntilDone} onUndo={async () => { await api.undo(game.id).catch((e) => alert(e.message)); refresh(); }} />
         </>
       )}
     </div>
