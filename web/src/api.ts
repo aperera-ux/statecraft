@@ -17,5 +17,6 @@ export const api = {
   game: (id: string) => j<Game>(`/api/games/${id}`),
   newGame: (iso3: string) => j<GameBrief>('/api/games', { method: 'POST', body: JSON.stringify({ iso3 }) }),
   act: (id: string, text: string) => j<{ ok: true }>(`/api/games/${id}/actions`, { method: 'POST', body: JSON.stringify({ text }) }),
+  news: (id: string) => j<{ outlet: string; title: string; summary: string; url: string; published: string }[]>(`/api/games/${id}/news`),
   undo: (id: string) => j<{ ok: true }>(`/api/games/${id}/undo`, { method: 'POST', body: '{}' }),
 };

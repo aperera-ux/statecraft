@@ -52,6 +52,9 @@ const IMF: Record<string, { id: string; label: string }> = {
   gdpUsdBn: { id: 'NGDPD', label: 'GDP, current prices (US$ bn)' },
 };
 
+// Common English names for World Bank's formal-style labels (also used for news search queries).
+const NAME_FIX: Record<string, string> = {"Bahamas, The": "The Bahamas", "Congo, Dem. Rep.": "DR Congo", "Congo, Rep.": "Republic of the Congo", "Egypt, Arab Rep.": "Egypt", "Micronesia, Fed. Sts.": "Micronesia", "Gambia, The": "The Gambia", "Hong Kong SAR, China": "Hong Kong", "Iran, Islamic Rep.": "Iran", "Kyrgyz Republic": "Kyrgyzstan", "St. Kitts and Nevis": "Saint Kitts and Nevis", "Korea, Rep.": "South Korea", "Lao PDR": "Laos", "St. Lucia": "Saint Lucia", "Macao SAR, China": "Macao", "St. Martin (French part)": "Saint Martin", "Korea, Dem. People's Rep.": "North Korea", "Russian Federation": "Russia", "Somalia, Fed. Rep.": "Somalia", "Slovak Republic": "Slovakia", "Syrian Arab Republic": "Syria", "St. Vincent and the Grenadines": "Saint Vincent and the Grenadines", "Venezuela, RB": "Venezuela", "Yemen, Rep.": "Yemen", "Viet Nam": "Vietnam", "Turkiye": "Türkiye", "Brunei Darussalam": "Brunei", "West Bank and Gaza": "Palestine", "Cote d'Ivoire": "Côte d'Ivoire", "Cabo Verde": "Cape Verde", "Czechia": "Czechia"};
+
 async function main() {
   const fetchedAt = new Date().toISOString().slice(0, 10);
   const thisYear = new Date().getUTCFullYear();
@@ -61,7 +64,7 @@ async function main() {
   const countries: Record<string, any> = {};
   for (const c of wbList[1]) {
     if (c.region?.id === 'NA' || !c.id) continue; // aggregates
-    countries[c.id] = { iso3: c.id, name: c.name, region: c.region.value, incomeLevel: c.incomeLevel?.value ?? '', capital: c.capitalCity ?? '', lat: Number(c.latitude) || null, lon: Number(c.longitude) || null, data: {} as Record<string, Datum>, projections: {} as Record<string, Record<string, number>> };
+    countries[c.id] = { iso3: c.id, name: NAME_FIX[c.name] ?? c.name, region: c.region.value, incomeLevel: c.incomeLevel?.value ?? '', capital: c.capitalCity ?? '', lat: Number(c.latitude) || null, lon: Number(c.longitude) || null, data: {} as Record<string, Datum>, projections: {} as Record<string, Record<string, number>> };
   }
 
   // ---- Natural Earth borders ----

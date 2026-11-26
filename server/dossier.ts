@@ -6,7 +6,7 @@ import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import type { Dossier } from '../shared/types.ts';
 import { api, assertBudget, charge, research, RefusalError, SONNET } from './claude.ts';
 import { country, dataBlock } from './data.ts';
-import { formatHeadlines, headlinesFor } from './news.ts';
+import { formatHeadlines, headlinesForCountry } from './news.ts';
 
 const TTL_MS = 3 * 86400_000;
 
@@ -79,7 +79,7 @@ export async function buildDossier(iso3: string, today: string, log = console.lo
 
   assertBudget(0.05);
   log(`dossier ${iso3}: structuring (${r.sources.length} sources)`);
-  const news = formatHeadlines(headlinesFor([c.name, c.capital], 30, 0));
+  const news = formatHeadlines(await headlinesForCountry(c.name, [c.name, c.capital], 30, 0));
   const msg = await api().beta.messages.parse({
     model: SONNET, max_tokens: 16000,
     system: STRUCTURE_SYSTEM,

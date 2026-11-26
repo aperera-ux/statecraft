@@ -126,6 +126,12 @@ export function App() {
       {inGame && game && (
         <>
           <Dashboard game={game} pick={mapPick} names={names} onClearPick={() => setMapPick(null)} />
+          <div className="legend">
+            <span><i style={{ background: '#f2c14e' }} />You</span>
+            <span className="grad" />
+            <span className="muted">hostile · neutral · ally</span>
+            <span className="muted">click a country for details</span>
+          </div>
           <Chat game={game} onSent={pollUntilDone} onUndo={async () => { await api.undo(game.id).catch((e) => alert(e.message)); refresh(); }} />
         </>
       )}

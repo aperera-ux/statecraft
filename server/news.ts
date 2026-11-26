@@ -108,3 +108,42 @@ export function headlinesFor(terms: string[], nRelevant = 35, nWorld = 20): Head
 }
 
 export const formatHeadlines = (hs: Headline[]) => hs.map((h) => `- ${h.published.slice(0, 10)} | ${h.outlet} | ${JSON.stringify(h.title)}${h.summary ? ` — ${JSON.stringify(h.summary.slice(0, 200))}` : ''}`).join('\n');
+
+// ---- Per-country search feed (Google News RSS) for depth on any country, cached 30 minutes. ----
+const countryCache = new Map<string, { at: number; items: Headline[] }>();
+const COUNTRY_TTL = 30 * 60_000;
+const POLITICS = '(government OR minister OR president OR "prime minister" OR parliament OR congress OR economy OR military OR election OR protest OR sanctions)';
+
+export async function countryNews(name: string): Promise<Headline[]> {
+  const hit = countryCache.get(name);
+  if (hit && Date.now() - hit.at < COUNTRY_TTL) return hit.items;
+  const short = name.replace(/,.*$/, '').replace(/\s*\(.*\)$/, '');
+  const q = encodeURIComponent(`"${short}" ${POLITICS} when:14d`);
+  try {
+    const r = await fetch(`https://news.google.com/rss/search?q=${q}&hl=en-US&gl=US&ceid=US:en`, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(15_000) });
+    if (!r.ok) throw new Error(`HTTP ${r.status}`);
+    const items = parseFeed(await r.text(), 'Google News').map((h) => {
+      const m = h.title.match(/^(.*) - ([^-]{2,60})$/); // "Headline - Outlet"
+      return { ...h, title: m ? m[1] : h.title, outlet: m ? m[2] : h.outlet, summary: '' };
+    }).sort((a, b) => b.published.localeCompare(a.published)).slice(0, 40);
+    countryCache.set(name, { at: Date.now(), items });
+    return items;
+  } catch {
+    return hit?.items ?? [];
+  }
+}
+
+/** Country-specific headlines first (search feed + curated feeds), then world headlines. */
+export async function headlinesForCountry(name: string, terms: string[], nRelevant = 35, nWorld = 20): Promise<Headline[]> {
+  const local = await countryNews(name);
+  const curated = headlinesFor(terms, nRelevant, nWorld);
+  const seen = new Set<string>();
+  const out: Headline[] = [];
+  for (const h of [...local.slice(0, 25), ...curated]) {
+    const k = h.title.toLowerCase().slice(0, 60);
+    if (seen.has(k)) continue;
+    seen.add(k);
+    out.push(h);
+  }
+  return out;
+}

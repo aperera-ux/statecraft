@@ -4,7 +4,7 @@ import { BudgetError, RefusalError, dailyCapUsd, hasKey, todayUsd } from './clau
 import { country, snapshot, summaries } from './data.ts';
 import { buildDossier } from './dossier.ts';
 import { initFromDossier, newGame } from './engine.ts';
-import { newsStats, startNews } from './news.ts';
+import { headlinesForCountry, newsStats, startNews } from './news.ts';
 import { getGame, listGames, loadAll, saveGame } from './store.ts';
 import { runTurn } from './turn.ts';
 
@@ -23,6 +23,13 @@ app.get('/api/countries', async () => summaries());
 app.get<{ Params: { iso3: string } }>('/api/countries/:iso3', async (req, reply) => country(req.params.iso3) ?? reply.code(404).send({ error: 'unknown country' }));
 app.get('/api/games', async () => listGames().map(brief));
 app.get<{ Params: { id: string } }>('/api/games/:id', async (req, reply) => getGame(req.params.id) ?? reply.code(404).send({ error: 'no such game' }));
+
+app.get<{ Params: { id: string } }>('/api/games/:id/news', async (req, reply) => {
+  const g = getGame(req.params.id);
+  if (!g) return reply.code(404).send({ error: 'no such game' });
+  const terms = [g.countryName, country(g.iso3)?.capital ?? '', g.dossier?.playerRole.currentHolder.split(' ').slice(-1)[0] ?? ''];
+  return headlinesForCountry(g.countryName, terms, 40, 0);
+});
 
 app.post<{ Body: { iso3: string } }>('/api/games', async (req, reply) => {
   const iso3 = String(req.body?.iso3 ?? '').toUpperCase();

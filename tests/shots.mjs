@@ -25,7 +25,7 @@ if (gameId) {
   await page.screenshot({ path: `${out}/game.png` });
   const det = page.locator('.result button.ghost').first();
   if (await det.count()) { await det.click(); await page.waitForTimeout(500); await page.screenshot({ path: `${out}/game-details.png` }); }
-  for (const t of ['Factions', 'Relations', 'Dossier']) {
+  for (const t of ['Factions', 'Relations', 'News', 'Dossier']) {
     await page.click(`.tabs button:has-text("${t}")`);
     await page.waitForTimeout(300);
     await page.screenshot({ path: `${out}/tab-${t.toLowerCase()}.png` });

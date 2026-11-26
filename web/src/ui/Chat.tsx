@@ -44,6 +44,7 @@ export function Chat({ game, onSent, onUndo }: { game: Game; onSent: () => void;
             <h2>You are now {game.dossier!.playerRole.title} of {game.countryName}.</h2>
             <p>Type what you want to do: give orders, propose laws, call foreign leaders, set budgets, move troops, make speeches. Or ask your advisers a question (no time passes). Each action advances the clock by as long as it realistically takes to play out.</p>
             <p className="muted small">Outcomes are judged by Claude against your real constitutional powers, the parliament's arithmetic, live news and IMF/World Bank data. Major moves (war, treaties, sanctions, emergency powers) go to Claude Opus with live research.</p>
+            {game.dossier!.keyIssues.length > 0 && (<><h4>What you inherit</h4><ul className="small">{game.dossier!.keyIssues.slice(0, 7).map((x) => <li key={x}>{x}</li>)}</ul></>)}
             <div className="suggestions">{SUGGESTIONS.map((s) => <button key={s} onClick={() => send(s)}>{s}</button>)}</div>
           </div>
         )}
@@ -63,7 +64,10 @@ export function Chat({ game, onSent, onUndo }: { game: Game; onSent: () => void;
           onChange={(e) => setText(e.target.value)}
           onKeyDown={(e) => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); void send(); } }} />
         <div className="composer-row">
-          <span className="muted tiny">Enter to send · Shift+Enter for a new line</span>
+          <span className="waits">
+            <span className="muted tiny">Let time pass:</span>
+            {[['1 wk', 7], ['1 mo', 30], ['3 mo', 90]].map(([l, d]) => <button key={l} className="ghost small" disabled={busy || ended} title={`Take no new initiative for ${d} days and see what happens`} onClick={() => send(`Wait ${d} days, handling only routine government business, and report what happened.`)}>{l}</button>)}
+          </span>
           <span>
             {game.turns.length > 0 && <button className="ghost" disabled={busy} onClick={onUndo} title="Undo the last move (this session only)">Undo</button>}
             <button className="primary" disabled={busy || ended || !text.trim()} onClick={() => send()}>Send</button>

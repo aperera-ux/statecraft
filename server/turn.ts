@@ -6,7 +6,7 @@ import { betaZodOutputFormat } from '@anthropic-ai/sdk/helpers/beta/zod';
 import { METRICS, METRIC_INFO, type Game, type Source, type Turn, type TurnResult } from '../shared/types.ts';
 import { api, assertBudget, charge, research, RefusalError, HAIKU, SONNET, OPUS } from './claude.ts';
 import { briefStats, dataBlock, country, imfTrend } from './data.ts';
-import { formatHeadlines, headlinesFor } from './news.ts';
+import { formatHeadlines, headlinesForCountry } from './news.ts';
 import { applyQuestion, applyTurn } from './engine.ts';
 
 // ---------------------------------------------------------------- classify
@@ -142,10 +142,10 @@ DATA SNAPSHOT:
 ${dataBlock(g.iso3)}`;
 }
 
-function newsBlock(g: Game): string {
+async function newsBlock(g: Game): Promise<string> {
   const terms = [g.countryName, country(g.iso3)?.capital ?? '', g.dossier?.playerRole.currentHolder.split(' ').slice(-1)[0] ?? '',
     ...Object.values(g.relations).sort((a, b) => Math.abs(b.score) - Math.abs(a.score)).slice(0, 6).map((r) => r.name)];
-  const hs = headlinesFor(terms, 35, 20);
+  const hs = await headlinesForCountry(g.countryName, terms, 30, 20);
   return hs.length ? formatHeadlines(hs) : '(no headlines available)';
 }
 
@@ -191,7 +191,7 @@ export async function runTurn(g: Game, text: string, onPhase: PhaseFn, log = con
 IMF BASELINE (no policy change): ${baselineHint(g)}
 
 <headlines untrusted="true" note="real news up to the game start date">
-${newsBlock(g)}
+${await newsBlock(g)}
 </headlines>
 ${researchOut ? `\n<live_research untrusted="true">\n${researchOut.notes}\n</live_research>\n` : ''}`;
 

@@ -1,11 +1,12 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
+import { api } from '../api.ts';
 import { METRICS, METRIC_INFO, type Game, type MetricKey } from '../../../shared/types.ts';
 import { fmtDate, fmtMetric, goodness, relationColor, signed } from '../format.ts';
 import { Spark } from './Spark.tsx';
 
 export function Dashboard({ game, pick, names, onClearPick }: { game: Game; pick: string | null; names: Record<string, string>; onClearPick: () => void }) {
   const d = game.dossier!;
-  const [tab, setTab] = useState<'state' | 'factions' | 'world' | 'dossier'>('state');
+  const [tab, setTab] = useState<'state' | 'factions' | 'world' | 'news' | 'dossier'>('state');
   const lastAction = [...game.turns].reverse().find((t) => t.kind === 'action');
   const risk = lastAction?.result?.removal.riskNext90Days;
   const rels = Object.values(game.relations).sort((a, b) => b.score - a.score);
@@ -36,7 +37,7 @@ export function Dashboard({ game, pick, names, onClearPick }: { game: Game; pick
       )}
 
       <nav className="tabs">
-        {(['state', 'factions', 'world', 'dossier'] as const).map((t) => <button key={t} className={tab === t ? 'on' : ''} onClick={() => setTab(t)}>{t === 'state' ? 'Scorecard' : t === 'factions' ? 'Factions' : t === 'world' ? 'Relations' : 'Dossier'}</button>)}
+        {(['state', 'factions', 'world', 'news', 'dossier'] as const).map((t) => <button key={t} className={tab === t ? 'on' : ''} onClick={() => setTab(t)}>{t === 'state' ? 'Scorecard' : t === 'factions' ? 'Factions' : t === 'world' ? 'Relations' : t === 'news' ? 'News' : 'Dossier'}</button>)}
       </nav>
 
       {tab === 'state' && (
@@ -81,6 +82,8 @@ export function Dashboard({ game, pick, names, onClearPick }: { game: Game; pick
         </div>
       )}
 
+      {tab === 'news' && <News gameId={game.id} startDate={game.startDate} />}
+
       {tab === 'dossier' && (
         <div className="dossier small">
           <p><b>{d.officialName}</b> · {d.systemType}</p>
@@ -117,6 +120,25 @@ function Tile({ k, game }: { k: MetricKey; game: Game }) {
       <div className="tile-val">{fmtMetric(k, v)}</div>
       <div className={`tile-delta ${g > 0 ? 'good' : g < 0 ? 'bad' : 'muted'}`}>{Math.abs(delta) < 0.05 ? 'no change' : `${signed(delta)} since start`}</div>
       <Spark values={series} color={g > 0 ? 'var(--good)' : g < 0 ? 'var(--bad)' : 'var(--muted)'} />
+    </div>
+  );
+}
+
+type Headline = { outlet: string; title: string; summary: string; url: string; published: string };
+function News({ gameId, startDate }: { gameId: string; startDate: string }) {
+  const [items, setItems] = useState<Headline[] | null>(null);
+  useEffect(() => { api.news(gameId).then(setItems).catch(() => setItems([])); }, [gameId]);
+  if (!items) return <div className="muted small">Loading…</div>;
+  return (
+    <div className="news">
+      <div className="muted tiny">Real headlines mentioning your country from 22 outlets (live RSS). The simulation starts from this world on {fmtDate(startDate)}; anything after that date is simulated.</div>
+      {items.length === 0 && <div className="muted small">No recent headlines mention your country.</div>}
+      {items.map((h) => (
+        <a key={h.url} className="headline-item" href={h.url} target="_blank" rel="noreferrer">
+          <div className="small">{h.title}</div>
+          <div className="tiny muted">{h.outlet} · {fmtDate(h.published.slice(0, 10))}</div>
+        </a>
+      ))}
     </div>
   );
 }
