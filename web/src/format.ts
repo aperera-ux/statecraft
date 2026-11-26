@@ -4,7 +4,7 @@ export const fmtMetric = (k: MetricKey, v: number) => {
   const u = METRIC_INFO[k].unit;
   return u === '%' || u === '% GDP' ? `${v.toFixed(1)}%` : v.toFixed(0);
 };
-export const signed = (v: number, digits = 1) => `${v > 0 ? '+' : v < 0 ? '−' : '±'}${Math.abs(v).toFixed(digits)}`;
+export const signed = (v: number, digits = 1) => { const a = Math.abs(v).toFixed(digits); return Number(a) === 0 ? '0' : `${v > 0 ? '+' : '−'}${a}`; };
 /** Is a change good for the ruler? 1 good, -1 bad, 0 none. */
 export const goodness = (k: MetricKey, delta: number) => (Math.abs(delta) < 1e-9 ? 0 : (METRIC_INFO[k].good === 'up' ? delta : -delta) > 0 ? 1 : -1);
 export const fmtDate = (iso: string) => new Date(iso + (iso.length === 10 ? 'T00:00:00Z' : '')).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
