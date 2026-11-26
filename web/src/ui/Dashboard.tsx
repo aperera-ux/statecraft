@@ -98,7 +98,7 @@ export function Dashboard({ game, pick, names, onClearPick }: { game: Game; pick
           <h4>Military</h4><p>{d.military.nuclear ? 'Nuclear-armed. ' : ''}{d.military.notes}</p>
           <h4>Agenda you inherit</h4><ul>{d.currentAgenda.map((x) => <li key={x}>{x}</li>)}</ul>
           <h4>Live issues</h4><ul>{d.keyIssues.map((x) => <li key={x}>{x}</li>)}</ul>
-          <h4>Approval at start</h4><p>{d.approval.value ?? '—'}% · {d.approval.source} {d.approval.date}</p>
+          <h4>Approval at start</h4><p>{d.approval.value != null ? `${d.approval.value}%` : `no poll; estimated ${game.baseline.approval}% from the public's stance`} · {d.approval.source} {d.approval.date}</p>
           <h4>Sources ({d.sources.length})</h4>
           <ul className="sources">{d.sources.map((s) => <li key={s.url}><a href={s.url} target="_blank" rel="noreferrer">{s.title || s.url}</a></li>)}</ul>
           <p className="muted tiny">Researched {fmtDate(d.asOf.slice(0, 10))} by {d.model} with live web search (${d.costUsd.toFixed(2)}).</p>

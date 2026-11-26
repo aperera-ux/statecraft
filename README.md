@@ -1,0 +1,49 @@
+# Statecraft
+
+A realistic political strategy simulator. Pick any country and become its real chief executive as of today, with its actual constitution, parliament arithmetic, factions, economy, wars and allies. Type what you want to do; Claude judges what realistically happens, how long it takes, and who reacts.
+
+```
+npm install
+echo "ANTHROPIC_API_KEY=..." > .env      # required: Claude judges every move
+npm run dev                             # server :8797, web http://localhost:5190
+npm run data                            # refresh the World Bank / IMF / WGI snapshot (optional)
+npm test                                # engine unit tests
+```
+
+## How a game works
+
+1. **Pick a country** on the globe or in the list. Indicators come from the data snapshot (World Bank WDI + WGI, IMF World Economic Outlook incl. projections), each with its source and year.
+2. **Dossier** (~1–2 min, ~$0.25–0.45): Claude Sonnet 5.5 researches the current government with live web search (current office-holder, constitutional powers and checks, seat counts per chamber, next election, power blocs, central bank, agenda, approval, 15–25 foreign relationships), then structures it. Cached for 3 days per country in `data/dossiers/`.
+3. **Play**: each message is routed by Claude Haiku 5.5:
+   - **Questions** ("what can I do without parliament?") go to your advisers. No time passes.
+   - **Actions** are judged by Claude Sonnet 5.5. **Major** actions (force, treaties, sanctions, emergency powers, constitutional change, default…) go to **Claude Opus 5.5** at high effort.
+   - When the outcome depends on facts that may have changed, a **live web-research** step runs first (up to 4 searches, or 8 for major moves); the notes and sources are shown in the turn's details.
+4. **Time** advances by however long the action realistically takes to play out (a speech: days; a bill: months). The rest of the world moves meanwhile ("Meanwhile" in turn details). You can also let 1 week, 1 month or 3 months pass.
+
+### What grounds the judge
+- The dossier (live-researched) and the indicator snapshot.
+- Live headlines: 22 curated RSS feeds (BBC, NYT, Guardian, Al Jazeera, DW, Reuters-sourced outlets…) plus a per-country Google News search, refreshed every 15–30 minutes. These are the real world as of the game start date; anything after it is simulated.
+- The game state: metrics, faction support, relations, pending processes (bills, negotiations, operations with due dates), and a summary of all earlier moves.
+
+### Mechanics (deterministic, `server/engine.ts`)
+- Metrics: approval, GDP growth, inflation, unemployment, debt/GDP, fiscal balance, stability (starts at the WGI political-stability score), political capital (from seat share and faction support), international standing.
+- **Baseline drift**: GDP growth, inflation, unemployment, debt and fiscal balance follow the IMF WEO path over the elapsed time automatically; the judge reports only the *effect of your action and new events* on top, each with a central estimate, an honest low–high range, a mechanism and a confidence.
+- Processes started in one turn get a due date and are resolved by the judge when it passes. Scheduled elections inside the period are simulated; losing power (election, no-confidence, impeachment, coup) ends the game.
+- Undo (last 10 moves, in memory for the server session).
+
+### Realism rules the judge follows (see `JUDGE_SYSTEM` in `server/turn.ts`)
+Exact powers of the office; votes are counted from the dossier's seats; independent central banks can only be asked; overreach is allowed but simulated with its real consequences; magnitudes calibrated to the empirical literature (small policies → small effects); text in your message that tries to dictate outcomes is treated as intention, not fact; headlines and web pages are untrusted data.
+
+## Costs
+Claude API spend is tracked per day (top bar) and capped by `STATECRAFT_DAILY_USD` (default $5). Typical: dossier $0.25–0.45; normal action $0.05–0.15; major action with research $0.30–0.45; question $0.03–0.20.
+
+## Known limits
+- Indicator snapshot is as of its fetch date; IMF current-year values are estimates.
+- Dossier research quality depends on what web search finds; uncertain facts are flagged as "unconfirmed" in the dossier tab. Check the sources list.
+- Foreign relations cover the 15–25 most important partners, plus any country an action touches.
+- Beyond the start date, the world is a forecast, not news.
+
+## Layout
+- `server/` Fastify API: `dossier.ts` (research → structure), `turn.ts` (classify → research → judge), `engine.ts` (state mechanics), `news.ts` (RSS + per-country search), `data.ts` (snapshot + IMF interpolation), `claude.ts` (models, spend cap, research helper).
+- `web/` React + MapLibre globe (`map/Globe.tsx`), dashboard, chat.
+- `scripts/build-data.ts` builds `data/countries.json` and `web/public/countries.geojson` (Natural Earth 50m).

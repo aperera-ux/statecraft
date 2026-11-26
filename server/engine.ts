@@ -32,7 +32,8 @@ export function initFromDossier(g: Game, d: Dossier) {
   const factionSupport = d.factions.reduce((s, f) => s + f.influence * f.support, 0) / totalInf; // -100..100
   const relAvg = d.relations.length ? d.relations.reduce((s, r) => s + r.score, 0) / d.relations.length : 0;
   const m: Metrics = {
-    approval: clamp(d.approval.value ?? 45, 1, 99),
+    // No poll (common in autocracies): infer from the public faction's stance rather than a flat default.
+    approval: clamp(d.approval.value ?? 45 + (d.factions.find((f) => f.kind === 'public')?.support ?? 0) * 0.4, 5, 95),
     gdpGrowth: v('gdpGrowth', 2),
     inflation: v('inflation', 3),
     unemployment: v('unemployment', v('unemploymentWB', 6)),

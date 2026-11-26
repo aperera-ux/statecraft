@@ -53,7 +53,7 @@ h4 { font-size: 12px; margin: 12px 0 4px; text-transform: uppercase; letter-spac
 .brand { font-weight: 800; letter-spacing: 0.22em; color: var(--gold); cursor: pointer; font-size: 13px; }
 .topbar-game { display: flex; align-items: center; gap: 10px; }
 .flag-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 8px var(--gold); }
-.date-pill { background: #14223a; border: 1px solid #2a3d5e; padding: 2px 10px; border-radius: 12px; font-variant-numeric: tabular-nums; font-weight: 600; }
+.date-pill { white-space: nowrap; background: #14223a; border: 1px solid #2a3d5e; padding: 2px 10px; border-radius: 12px; font-variant-numeric: tabular-nums; font-weight: 600; }
 .topbar-right { margin-left: auto; display: flex; align-items: center; gap: 14px; font-size: 12px; }
 .pill { font-size: 11px; padding: 2px 8px; border-radius: 10px; border: 1px solid currentColor; white-space: nowrap; }
 
@@ -162,5 +162,9 @@ h4 { font-size: 12px; margin: 12px 0 4px; text-transform: uppercase; letter-spac
   .globe { position: relative; height: 45vh; }
   .center-card { width: calc(100% - 32px); }
   .topbar-right .muted { display: none; }
+  .topbar { background: #081221; gap: 10px; padding: 0 16px; }
+  .topbar-game .muted { display: none; }
+  .date-pill { white-space: nowrap; font-size: 12px; }
+  .waits .muted { display: none; }
   .legend { display: none; }
 }
