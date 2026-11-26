@@ -25,7 +25,8 @@ export function newGame(iso3: string, today: string): Game {
 /** Starting metrics: economic values from the IMF/WB snapshot, political ones from the dossier. */
 export function initFromDossier(g: Game, d: Dossier) {
   const c = country(g.iso3);
-  const v = (k: string, fallback: number) => c?.data[k]?.value ?? fallback;
+  const est = Object.fromEntries((d.economyEstimates ?? []).map((e) => [e.indicator, e.value]));
+  const v = (k: string, fallback: number) => c?.data[k]?.value ?? est[k] ?? fallback;
   const lower = d.legislature.chambers[0];
   const share = lower && lower.seats > 0 ? lower.governmentSeats / lower.seats : 0.5;
   const totalInf = d.factions.reduce((s, f) => s + f.influence, 0) || 1;

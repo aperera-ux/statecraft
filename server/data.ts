@@ -10,8 +10,12 @@ export function snapshot(): Snapshot {
 }
 export const country = (iso3: string): CountryInfo | undefined => snapshot().countries[iso3];
 
+// Dependencies without a government of their own to lead (self-governing places like Greenland, Hong Kong or Taiwan stay playable).
+const NOT_PLAYABLE = new Set(['ASM', 'BMU', 'CHI', 'CUW', 'CYM', 'GIB', 'GUM', 'IMN', 'MAF', 'MNP', 'NCL', 'PYF', 'SXM', 'TCA', 'VGB', 'VIR', 'ABW', 'ATA', 'ESH']);
+export const playable = (iso3: string) => !!country(iso3) && !NOT_PLAYABLE.has(iso3);
+
 export function summaries(): CountrySummary[] {
-  return Object.values(snapshot().countries)
+  return Object.values(snapshot().countries).filter((c) => playable(c.iso3))
     .map((c) => ({ iso3: c.iso3, name: c.name, region: c.region, population: c.data.population?.value, gdpUsdBn: c.data.gdpUsdBn?.value }))
     .sort((a, b) => a.name.localeCompare(b.name));
 }

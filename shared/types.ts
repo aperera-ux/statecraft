@@ -56,6 +56,7 @@ export interface Dossier {
   currentAgenda: string[];
   keyIssues: string[];
   approval: { value: number | null; source: string; date: string };
+  economyEstimates?: { indicator: 'gdpGrowth' | 'inflation' | 'unemployment' | 'debtGdp' | 'fiscalBalanceGdp'; value: number; source: string }[];
   sources: Source[];
   model: string;
   costUsd: number;

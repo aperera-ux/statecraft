@@ -115,6 +115,7 @@ export function Dashboard({ game, pick, names, onClearPick, onAddress }: { game:
           <h4>Military</h4><p>{d.military.nuclear ? 'Nuclear-armed. ' : ''}{d.military.notes}</p>
           <h4>Agenda you inherit</h4><ul>{d.currentAgenda.map((x) => <li key={x}>{x}</li>)}</ul>
           <h4>Live issues</h4><ul>{d.keyIssues.map((x) => <li key={x}>{x}</li>)}</ul>
+          {(d.economyEstimates?.length ?? 0) > 0 && (<><h4>Economic estimates (not in IMF/World Bank data)</h4><ul>{d.economyEstimates!.map((e) => <li key={e.indicator}>{e.indicator}: {e.value} · {e.source}</li>)}</ul></>)}
           <h4>Approval at start</h4><p>{d.approval.value != null ? `${d.approval.value}%` : `no poll; estimated ${game.baseline.approval}% from the public's stance`} · {d.approval.source} {d.approval.date}</p>
           <h4>Sources ({d.sources.length})</h4>
           <ul className="sources">{d.sources.map((s) => <li key={s.url}><a href={s.url} target="_blank" rel="noreferrer">{s.title || s.url}</a></li>)}</ul>

@@ -51,12 +51,13 @@ export function StartPanel({ countries, games, selected, status, onSelect, onSta
             {row('Military', d.milSpendGdp ? `${d.milSpendGdp.value.toFixed(1)}% GDP` : '—', d.milSpendGdp)}
             {row('Stability', d.wgiStability ? `${d.wgiStability.value.toFixed(0)}/100` : '—', d.wgiStability)}
           </div>
+          {!countries.some((c) => c.iso3 === info.iso3) ? <div className="muted small" style={{ marginTop: 10 }}>A dependent territory without its own government to lead. Pick a country.</div> : <>
           <button className="primary big" disabled={busy || !status?.hasKey} onClick={async () => {
             setBusy(true); setErr('');
             try { await onStart(info.iso3); } catch (e) { setErr((e as Error).message); setBusy(false); }
           }}>{busy ? 'Starting…' : `Take power in ${info.name}`}</button>
           {err && <div className="error">{err}</div>}
-          <div className="muted tiny">Starting researches the current government with live web search (≈$0.20–0.40 of API use).</div>
+          <div className="muted tiny">Starting researches the current government with live web search (≈$0.25–0.45 of API use).</div></>}
         </div>
       )}
       {games.length > 0 && (
