@@ -1,0 +1,10 @@
+node_modules
+dist
+.env
+.env.*
+data/cache
+data/games
+data/dossiers
+*.log
+test-results
+.claude/
