@@ -1,0 +1,479 @@
+{
+ "officialName": "Argentine Republic (República Argentina)",
+ "playerRole": {
+  "title": "President of the Argentine Nation",
+  "currentHolder": "Javier Milei",
+  "party": "La Libertad Avanza (LLA)",
+  "inOfficeSince": "2023-12-10",
+  "howChosen": "Direct popular vote with two-round system (runoff Nov 2023); four-year term, one immediate re-election allowed"
+ },
+ "headOfState": "President Javier Milei (also head of government)",
+ "systemType": "Federal presidential republic",
+ "constitution": "Argentina is a federal presidential republic in which the president is both head of state and head of government, appointing and dismissing ministers and the Chief of Cabinet. In practice the president governs through decrees of necessity and urgency (DNU), partial vetoes and control of the budget, but needs congressional allies because LLA holds only about 37% of the Chamber of Deputies and a minority of the Senate. Congress can override vetoes by two-thirds and can start impeachment, and provincial governors hold real leverage over votes. The judiciary, notably the Supreme Court, is independent in practice, and the military is barred from a political role by the Defence and Internal Security laws. The president is limited to two consecutive terms, and Milei has said he will seek re-election in 2027.",
+ "executivePowers": [
+  "issue decrees of necessity and urgency (DNU), subject to later congressional review",
+  "issue regulatory decrees implementing laws",
+  "partially or totally veto bills",
+  "appoint and dismiss ministers and the Chief of Cabinet",
+  "nominate Supreme Court and federal judges (Senate consent needed)",
+  "act as commander-in-chief of the armed forces",
+  "direct foreign policy and negotiate treaties (ratification by Congress)",
+  "propose the national budget and convene extraordinary sessions of Congress",
+  "pardon or commute sentences for federal crimes",
+  "propose legislation such as the BCRA charter reform and PASO suspension"
+ ],
+ "checks": [
+  "veto override: two-thirds of each chamber of Congress",
+  "impeachment: accusation by two-thirds of the 257-seat Chamber of Deputies, trial by the 72-seat Senate",
+  "Senate consent (two-thirds of those present for Supreme Court judges) for judicial appointments",
+  "Congress can reject or revoke DNUs; both chambers must reject to repeal",
+  "Congress must pass the budget and any law, with LLA at 94 of 257 deputies, short of the 129 majority",
+  "Judicial review: courts and the Supreme Court can strike down decrees and laws as unconstitutional",
+  "provincial governors' control over legislators' votes and fiscal transfers",
+  "constitutional two-term limit, so re-election in 2027 is the last allowed"
+ ],
+ "legislature": {
+  "name": "Congreso de la Nación Argentina",
+  "chambers": [
+   {
+    "name": "Chamber of Deputies",
+    "seats": 257,
+    "governmentSeats": 94,
+    "notes": "LLA 94 deputies (about 37%) per 25 Nov 2026 report; near-guaranteed quorum with PRO (12), UCR (6) and small blocs; 129 needed for a majority."
+   },
+   {
+    "name": "Senate",
+    "seats": 72,
+    "governmentSeats": 21,
+    "notes": "LLA about 21 senators per a mid-2026 report; current count unconfirmed. 37 votes needed to suspend the PASO primaries. Aug 2026 setback and a split of the Misiones bloc."
+   }
+  ],
+  "notes": "The 2026 budget passed in Dec 2025. Deputies debate a budget on 26 Nov (probably 2027). The private-property bill passed the Senate in Aug and awaits Deputies; the Malvinas law is postponed to extraordinary sessions."
+ },
+ "nextElection": {
+  "kind": "General election (president, half of Deputies, a third of Senate)",
+  "date": "2027",
+  "notes": "October 2027 date is from background knowledge and not confirmed. The fate of the PASO primaries is being decided in the Senate; the runoff is expected to be competitive."
+ },
+ "factions": [
+  {
+   "name": "La Libertad Avanza (ruling party)",
+   "kind": "party",
+   "influence": 70,
+   "support": 90,
+   "notes": "94 deputies; Bullrich leads the Senate bloc. Public gap between Bullrich (wants 'surgical' changes) and Caputo."
+  },
+  {
+   "name": "PRO and UCR (conditional allies)",
+   "kind": "legislature",
+   "influence": 60,
+   "support": 35,
+   "notes": "PRO 12, UCR 6 deputies; give quorum but are being alienated."
+  },
+  {
+   "name": "Allied governors",
+   "kind": "other",
+   "influence": 65,
+   "support": 30,
+   "notes": "Transactional; want guarantees on 2027 elections and funds."
+  },
+  {
+   "name": "Peronism/Kirchnerism (main opposition)",
+   "kind": "party",
+   "influence": 60,
+   "support": -75,
+   "notes": "Lost seats in 2025; Cristina Kirchner still shows in polls."
+  },
+  {
+   "name": "General public",
+   "kind": "public",
+   "influence": 75,
+   "support": -15,
+   "notes": "Approval mid-30s to low 40s; negative opinion exceeds positive in every poll; recession fears."
+  },
+  {
+   "name": "Catholic Church",
+   "kind": "religious",
+   "influence": 40,
+   "support": -35,
+   "notes": "Tense relations; Pope Leo XIV visited on 8 Nov 2026."
+  },
+  {
+   "name": "Judiciary / Supreme Court",
+   "kind": "judiciary",
+   "influence": 50,
+   "support": 0,
+   "notes": "Independent in practice; composition and vacancies unconfirmed."
+  },
+  {
+   "name": "Armed forces",
+   "kind": "military",
+   "influence": 15,
+   "support": 30,
+   "notes": "Apolitical by law; stance not researched; spending 0.6% of GDP."
+  },
+  {
+   "name": "Security forces and police",
+   "kind": "security",
+   "influence": 35,
+   "support": 55,
+   "notes": "Used against protests around the Aug 2026 Senate vote; stance not fully researched."
+  },
+  {
+   "name": "Business sector",
+   "kind": "business",
+   "influence": 60,
+   "support": 45,
+   "notes": "Not researched this session; presumed supportive of deregulation but hurt by strong peso and recession."
+  },
+  {
+   "name": "CGT and labour unions",
+   "kind": "labor",
+   "influence": 55,
+   "support": -70,
+   "notes": "Not researched; presumed hostile. No confirmed strike."
+  },
+  {
+   "name": "Vice-president Victoria Villarruel",
+   "kind": "other",
+   "influence": 30,
+   "support": -40,
+   "notes": "Presides over Senate; relationship with Milei unchecked, historically strained."
+  }
+ ],
+ "centralBank": {
+  "name": "Banco Central de la República Argentina (BCRA)",
+  "independent": true,
+  "policyRate": "unknown",
+  "notes": "Nominally independent; government pushing a charter (Carta Orgánica) reform with status unconfirmed. Peso band in force, upper limit $2,032.88 for end-December. Deposit rates about 23.6% annualised."
+ },
+ "military": {
+  "notes": "About 103,000 personnel (2020) and spending of 0.6% of GDP; role limited by the Defence and Internal Security laws; no political role.",
+  "nuclear": false
+ },
+ "memberships": [
+  "United Nations",
+  "G20",
+  "Mercosur",
+  "IMF",
+  "World Bank",
+  "WTO",
+  "OAS",
+  "CELAC"
+ ],
+ "relations": [
+  {
+   "iso3": "USA",
+   "name": "United States",
+   "score": 85,
+   "note": "Closest ally under Trump; Feb 2026 trade deal cutting tariffs; US financial backing."
+  },
+  {
+   "iso3": "ISR",
+   "name": "Israel",
+   "score": 80,
+   "note": "Strong Argentine support for Israel including in the 2026 Iran conflict."
+  },
+  {
+   "iso3": "BRA",
+   "name": "Brazil",
+   "score": 30,
+   "note": "Main Mercosur partner; ideological distance and an unconfirmed Bolsonaro-related controversy."
+  },
+  {
+   "iso3": "CHN",
+   "name": "China",
+   "score": 30,
+   "note": "Major trade partner; not covered in notes, ties pragmatic."
+  },
+  {
+   "iso3": "GBR",
+   "name": "United Kingdom",
+   "score": -30,
+   "note": "Falklands dispute: renewed claim, sanction threats on oil firms, Princess Anne visit called a provocation."
+  },
+  {
+   "iso3": "ITA",
+   "name": "Italy",
+   "score": 65,
+   "note": "Ideological affinity with Meloni; estimate, not in notes."
+  },
+  {
+   "iso3": "ESP",
+   "name": "Spain",
+   "score": 10,
+   "note": "Estimate; past clashes with the Sánchez government."
+  },
+  {
+   "iso3": "DEU",
+   "name": "Germany",
+   "score": 50,
+   "note": "EU partner; EU-Mercosur deal ratified."
+  },
+  {
+   "iso3": "FRA",
+   "name": "France",
+   "score": 40,
+   "note": "EU partner; estimate."
+  },
+  {
+   "iso3": "CHL",
+   "name": "Chile",
+   "score": 45,
+   "note": "Neighbour; estimate."
+  },
+  {
+   "iso3": "URY",
+   "name": "Uruguay",
+   "score": 50,
+   "note": "Mercosur neighbour; estimate."
+  },
+  {
+   "iso3": "PRY",
+   "name": "Paraguay",
+   "score": 60,
+   "note": "Mercosur neighbour with aligned government; estimate."
+  },
+  {
+   "iso3": "BOL",
+   "name": "Bolivia",
+   "score": 35,
+   "note": "Neighbour; estimate."
+  },
+  {
+   "iso3": "VEN",
+   "name": "Venezuela",
+   "score": -60,
+   "note": "Hostile to Maduro-era politics; estimate."
+  },
+  {
+   "iso3": "MEX",
+   "name": "Mexico",
+   "score": 10,
+   "note": "Ideological differences; estimate."
+  },
+  {
+   "iso3": "IND",
+   "name": "India",
+   "score": 40,
+   "note": "Trade and lithium/energy ties; estimate."
+  },
+  {
+   "iso3": "JPN",
+   "name": "Japan",
+   "score": 50,
+   "note": "Trade partner; estimate."
+  },
+  {
+   "iso3": "RUS",
+   "name": "Russia",
+   "score": -20,
+   "note": "Cool relations; estimate."
+  },
+  {
+   "iso3": "IRN",
+   "name": "Iran",
+   "score": -75,
+   "note": "Hostile; Argentina backed 2026 Israeli action and AMIA grievances."
+  },
+  {
+   "iso3": "VAT",
+   "name": "Holy See",
+   "score": 25,
+   "note": "Tense but functional; Pope Leo XIV visited 8 Nov 2026."
+  }
+ ],
+ "currentAgenda": [
+  "Pass the 2027 budget in the Chamber of Deputies (debate 26 Nov)",
+  "Suspend the PASO primaries (needs 37 Senate votes; Bullrich says votes are there)",
+  "BCRA charter reform",
+  "Private-property inviolability bill in Deputies",
+  "Malvinas law in extraordinary sessions",
+  "Defend the economic programme amid recession claims and peso pressure",
+  "Name a new Chief of Cabinet after Adorni's resignation (successor unconfirmed)",
+  "Prepare 2027 re-election bid and rebuild congressional alliances"
+ ],
+ "keyIssues": [
+  "Technical recession; IMF projects 2.1% growth for 2026 versus the government's 5% target",
+  "Inflation: IMF average 32.5% for 2026, REM about 30.4% for the year; September 1.9% monthly",
+  "Strong peso limiting growth; exchange-rate band",
+  "Rising unemployment (7.6% projected 2026)",
+  "Adorni illicit-enrichment scandal and Chief of Cabinet vacancy",
+  "Weakened congressional position after Aug 2026 Senate setback",
+  "Falklands dispute with the UK",
+  "Tension with the Church and protest repression",
+  "IMF programme review status unconfirmed",
+  "$24bn gas megaproject"
+ ],
+ "approval": {
+  "value": 37,
+  "source": "Estimate from November 2026 polls: Giacobbe 34.9% positive image, unnamed poll via El Destape 36.2% approve, Proyección 41.9%; negative exceeds positive in all",
+  "date": "2026-11-17"
+ },
+ "iso3": "ARG",
+ "asOf": "2026-11-26T05:25:08.987Z",
+ "sources": [
+  {
+   "title": "2025 Buenos Aires provincial election",
+   "url": "https://en.wikipedia.org/wiki/2025_Buenos_Aires_provincial_election"
+  },
+  {
+   "title": "Argentine Chamber of Deputies",
+   "url": "https://en.wikipedia.org/wiki/Argentine_Chamber_of_Deputies"
+  },
+  {
+   "title": "US-backed Milei scores surprise midterm win, revives Argentina reform drive - France 24",
+   "url": "https://www.france24.com/en/americas/20251026-milei-reforms-argentinal-midterm-vote"
+  },
+  {
+   "title": "2025 Argentine legislative election",
+   "url": "https://en.wikipedia.org/wiki/2025_Argentine_legislative_election"
+  },
+  {
+   "title": "2027 Argentine general election",
+   "url": "https://en.wikipedia.org/wiki/2027_Argentine_general_election"
+  },
+  {
+   "title": "Opening of the 2026 Legislative Session: A New Parliamentary Landscape and Upcoming Challenges",
+   "url": "https://directoriolegislativo.org/en/opening-of-the-2026-legislative-session-a-new-parliamentary-landscape-and-upcoming-challenges/"
+  },
+  {
+   "title": "Libertarian Party (Argentina)",
+   "url": "https://en.wikipedia.org/wiki/Libertarian_Party_(Argentina)"
+  },
+  {
+   "title": "Javier Milei",
+   "url": "https://en.wikipedia.org/wiki/Javier_Milei"
+  },
+  {
+   "title": "Argentina: Congressional elections in Argentina",
+   "url": "https://www.freiheit.org/argentina-brazil-paraguay-and-uruguay/milei-triumphs-congress-elections-argentina-clear-mandate"
+  },
+  {
+   "title": "La Libertad Avanza",
+   "url": "https://en.wikipedia.org/wiki/La_Libertad_Avanza"
+  },
+  {
+   "title": "Argentina ahead of the October 2025 midterm legislative ...",
+   "url": "https://www.europarl.europa.eu/RegData/etudes/BRIE/2025/777955/EPRS_BRI(2025)777955_EN.pdf"
+  },
+  {
+   "title": "GINGRICH: Argentina’s election and 2026",
+   "url": "https://nsjonline.com/article/2026/01/gingrich-argentinas-election-and-2026/"
+  },
+  {
+   "title": "A Resounding Win for Milei’s Reform Agenda in Argentina",
+   "url": "https://www.cato.org/blog/resounding-win-mileis-reform-agenda-argentina"
+  },
+  {
+   "title": "2023 Argentine general election",
+   "url": "https://en.wikipedia.org/wiki/2023_Argentine_general_election"
+  },
+  {
+   "title": "Argentina’s Election and 2026 - Newt Gingrich",
+   "url": "https://gingrich360.com/2025/10/30/argentinas-election-and-2026/"
+  },
+  {
+   "title": "What to Expect from Argentina's Economic Reforms after Milei's Midterm Success",
+   "url": "https://www.as-coa.org/articles/what-expect-argentinas-economic-reforms-after-mileis-midterm-success"
+  },
+  {
+   "title": "El 2026 de Milei: hegemonía y reformismo - Infobae",
+   "url": "https://www.infobae.com/opinion/2025/12/07/el-2026-de-milei-hegemonia-y-reformismo/?outputType=amp-type"
+  },
+  {
+   "title": "Uno por uno, los diputados y senadores de Javier Milei que ingresarán al Congreso",
+   "url": "https://www.perfil.com/noticias/politica/uno-por-uno-los-diputados-y-senadores-de-javier-milei-que-ingresaran-al-congreso.phtml"
+  },
+  {
+   "title": "Cómo queda el Senado tras las elecciones: la tropa de Milei crece y el kirchnerismo retrocede",
+   "url": "https://www.iprofesional.com/politica/440461-como-quedara-el-senado-las-bancas-que-gano-milei-y-el-retroceso-del-kirchnerismo"
+  },
+  {
+   "title": "La amenaza de una nueva crisis da la victoria a Milei en las legislativas en Argentina - El Salto - Edición General",
+   "url": "https://www.elsaltodiario.com/argentina/amenaza-una-nueva-crisis-da-victoria-milei-legislativas-argentina"
+  },
+  {
+   "title": "Tras el revés en el Senado, Milei busca recuperar terreno en Diputados - La Libertad Avanza analiza convocar a una nueva sesión el 26 de agosto con dos proyectos impulsados por el Gobierno: la reforma de la Carta Orgánica del Banco Central y una nueva versión de la ley de Inocencia Fiscal. La inviolabilidad de la propiedad privada, por ahora, quedaría fuera del temario.",
+   "url": "https://www.elliberal.com.ar/nota/88046/2026/08/tras-el-reves-en-el-senado-milei-busca-recuperar-terreno-en-diputados"
+  },
+  {
+   "title": "El Congreso se reconfigura: Milei amplía su poder y se debilitan sus aliados del centro",
+   "url": "https://www.notaalpie.com.ar/2025/10/27/congreso-tras-elecciones/"
+  },
+  {
+   "title": "El Senado se renueva: cuántas bancas ganó La Libertad Avanza y cuántas perdió la oposición",
+   "url": "https://www.lmneuquen.com/pais/el-senado-se-renueva-cuantas-bancas-gano-la-libertad-avanza-y-cuantas-perdio-la-oposicion-n1214926"
+  },
+  {
+   "title": "Milei reúne a legisladores de La Libertad Avanza en Casa Rosada de cara al Congreso",
+   "url": "https://alritmodemiami.com/argentina/politica-argentina/milei-reune-a-legisladores-de-la-libertad-avanza-en-casa-rosada-de-cara-al-congreso/"
+  },
+  {
+   "title": "LO MEJOR DE LOS MEDIOS - Edición Nº 7061",
+   "url": "https://actualidad.substack.com/p/especial-elecciones-massa-milei-el"
+  },
+  {
+   "title": "23 de enero de 2026 - 19:54",
+   "url": "https://www.diariodecuyo.com.ar/politica/peluc-junto-a-los-exsocios-de-la-libertad-avanza-para-un-frente-electoral-liberal-para-el-2027-1823703.html"
+  },
+  {
+   "title": "Dólar oficial al 31 de diciembre de 2026: tras la inflación de octubre, el BCRA fijó un nuevo techo para la banda cambiaria",
+   "url": "https://www.perfil.com/economia/dolar-oficial-tras-la-inflacion-de-octubre-el-bcra-fijo-un-nuevo-techo-para-la-banda-cambiaria-aJzZx7s5GmOb"
+  },
+  {
+   "title": "Banco Central de la República Dominicana",
+   "url": "https://www.bancentral.gov.do/"
+  },
+  {
+   "title": "Las consultoras que releva el BCRA previeron una inflación de 1,8% para octubre y recortaron las proyecciones de crecimiento - Infobae",
+   "url": "https://www.infobae.com/economia/2026/11/05/las-consultoras-que-releva-el-bcra-proyectaron-una-inflacion-de-18-para-octubre-que-preven-para-este-mes/"
+  },
+  {
+   "title": "REM BCRA: inflación esperada 1,8% para octubre 2026 (relevamiento oct-2026)",
+   "url": "https://valordolarblue.ar/indices/inflacion-esperada-rem"
+  },
+  {
+   "title": "Inflación de octubre: qué anticipó el mercado en el último informe del Banco Central",
+   "url": "https://www.a24.com/economia/inflacion-octubre-que-anticipo-el-mercado-el-ultimo-informe-del-banco-central-n1613866"
+  },
+  {
+   "title": "Inflación de noviembre de 2026: cuándo se publica",
+   "url": "https://datopuro.com.ar/indicadores/inflacion/noviembre-2026"
+  },
+  {
+   "title": "Las tasas en pesos, dentro de una montaña rusa: el BCRA busca ahora plancharlas - El Cronista",
+   "url": "https://www.cronista.com/finanzas-mercados/las-tasas-en-pesos-dentro-de-una-montana-rusa-el-bcra-busca-ahora-plancharlas/"
+  },
+  {
+   "title": "Los analistas que releva el BCRA calcularon una inflación del 1,8% en octubre y recortaron sus proyecciones de crecimiento",
+   "url": "https://prensamercosur.org/2026/11/06/los-analistas-que-releva-el-bcra-calcularon-una-inflacion-del-18-en-octubre-y-recortaron-sus-proyecciones-de-crecimiento/"
+  },
+  {
+   "title": "El Banco Central mantuvo en el 97 la tasa de los plazos fijos 20230616 0019",
+   "url": "https://www.diariodecuyo.com.ar/argentina/El-Banco-Central-mantuvo-en-el-97-la-tasa-de-los-plazos-fijos-20230616-0019.html"
+  },
+  {
+   "title": "Encuesta de noviembre: Milei cayó fuerte y Cristina Kirchner es la sorpresa en un ranking clave",
+   "url": "http://www.eldestapeweb.com/politica/encuesta-noviembre-milei-cayo-fuerte-cristina-kirchner-sorpresa-ranking-clave-2026111711851"
+  },
+  {
+   "title": "Elecciones 2027: una nueva encuesta muestra un demoledor dato que niega la reelección de Milei",
+   "url": "https://www.eldestapeweb.com/politica/elecciones-2027-nueva-encuesta-muestra-demoledor-dato-niega-reeleccion-milei-20261117113438"
+  },
+  {
+   "title": "Milei quedó tercero en imagen positiva y crece el rechazo: la encuesta que expone el desgaste del Presidente",
+   "url": "https://www.eldestapeweb.com/politica/milei-sigue-cayendo-encuestas-conocio-ultimo-ranking-imagen-20261120165830"
+  },
+  {
+   "title": "Las encuestas le hacen un guiño a Javier Milei: mejora su imagen, pero el balotaje sigue abierto",
+   "url": "https://www.mdzol.com/politica/2026/11/3/las-encuestas-le-hacen-un-guino-a-javier-milei-mejora-su-imagen-pero-el-balotaje-sigue-abierto-1992635.html"
+  },
+  {
+   "title": "Una encuesta midió la imagen de Javier Milei, la oposición y León XIV: qué revela sobre el clima social en Argentina",
+   "url": "https://www.mdzol.com/politica/2026/11/17/una-encuesta-midio-la-imagen-de-javier-milei-la-oposicion-y-leon-xiv-que-revela-sobre-el-clima-social-en-argentina-1995941.html"
+  }
+ ],
+ "model": "claude-sonnet-5-5",
+ "costUsd": 0.428322
+}

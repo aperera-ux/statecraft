@@ -1,0 +1,500 @@
+{
+ "officialName": "Federal Republic of Germany",
+ "playerRole": {
+  "title": "Federal Chancellor (Bundeskanzler)",
+  "currentHolder": "Friedrich Merz",
+  "party": "CDU",
+  "inOfficeSince": "2025-05-06",
+  "howChosen": "Elected by the Bundestag on the second ballot after failing on the first; the CDU/CSU-SPD coalition backed him"
+ },
+ "headOfState": "Federal President Frank-Walter Steinmeier (term ends March 2027; Federal Assembly must elect a successor by early 2027, date and candidates unconfirmed)",
+ "systemType": "Federal parliamentary republic (chancellor democracy)",
+ "constitution": "Under the Basic Law the Chancellor sets the policy guidelines (Art. 65) and is the effective head of government, while the Federal President is largely ceremonial. In practice the Chancellor is bound by the coalition agreement and by SPD and CSU ministers who run their own portfolios. The Chancellor can only be removed by a constructive vote of no confidence (Art. 67), which requires an absolute majority for a named successor. The Federal Constitutional Court and the Bundesrat are strong checks, and the 2023 budget ruling showed how far the Court will constrain fiscal workarounds. There are no term limits and emergency powers are narrow.",
+ "executivePowers": [
+  "set policy guidelines for the cabinet (Richtlinienkompetenz, Art. 65)",
+  "propose federal ministers for appointment or dismissal by the Federal President",
+  "organise the structure and number of ministries",
+  "direct the Federal Chancellery and the federal intelligence coordination",
+  "lead foreign and security policy, including EU Council and NATO representation",
+  "request a confidence vote (Art. 68), which may lead to dissolution if the President agrees",
+  "introduce government bills through the cabinet",
+  "issue ordinances (Rechtsverordnungen) within statutory authority",
+  "command the armed forces in a state of defence (Art. 115b)"
+ ],
+ "checks": [
+  "constructive vote of no confidence: Bundestag must elect a successor by an absolute majority (316 of 630 seats)",
+  "coalition partner SPD controls key ministries including Finance and can block or veto cabinet decisions in practice",
+  "coalition math: CDU/CSU plus SPD hold about 328 of 630 seats, a majority of only about 14, so a few rebels can sink legislation",
+  "Federal Constitutional Court in Karlsruhe can strike down laws and budget workarounds, as in November 2023",
+  "Bundesrat (69 votes) must approve certain laws and the coalition lacks a clean majority there",
+  "Basic Law amendments need two-thirds in both Bundestag and Bundesrat, so the AfD plus Left blocking minority matters",
+  "Bundestag must approve armed deployments abroad (parliamentary army)",
+  "Federal President can refuse dissolution after a lost confidence vote and signs laws after reviewing their constitutionality",
+  "ECB independence limits monetary policy influence",
+  "Federal Audit Office and debt brake rules constrain borrowing"
+ ],
+ "legislature": {
+  "name": "Bundestag",
+  "chambers": [
+   {
+    "name": "Bundestag",
+    "seats": 630,
+    "governmentSeats": 328,
+    "notes": "Seats from the 23 Feb 2025 election: CDU/CSU 208, AfD 152, SPD 120, Greens 85, Left 64, SSW 1. Current table may differ from resignations (unverified)."
+   },
+   {
+    "name": "Bundesrat",
+    "seats": 69,
+    "governmentSeats": 0,
+    "notes": "Votes are cast by state governments. The coalition has no clean majority and often depends on states with Green or Left participation. Exact government vote count unknown, so shown as 0."
+   }
+  ],
+  "notes": "Merz governs through a CDU/CSU-SPD coalition. The CDU maintains a firewall against the AfD. FDP and BSW are outside parliament."
+ },
+ "nextElection": {
+  "kind": "Federal election (Bundestag)",
+  "date": "2029",
+  "notes": "Due by early 2029. Federal Assembly to elect the next Federal President by early 2027. 2026 state election results (BW, RP, ST, MV, Berlin) not confirmed."
+ },
+ "factions": [
+  {
+   "name": "CDU (Merz's party)",
+   "kind": "party",
+   "influence": 75,
+   "support": 70,
+   "notes": "Main governing party. Young MPs rebelled over the pension package in late 2025."
+  },
+  {
+   "name": "CSU (Markus Söder)",
+   "kind": "party",
+   "influence": 55,
+   "support": 55,
+   "notes": "Coalition partner that pushes on migration and spending."
+  },
+  {
+   "name": "SPD (Klingbeil and Bas)",
+   "kind": "party",
+   "influence": 80,
+   "support": 50,
+   "notes": "Junior but assertive partner holding Finance. Left wing resists welfare cuts."
+  },
+  {
+   "name": "AfD",
+   "kind": "party",
+   "influence": 65,
+   "support": -95,
+   "notes": "Largest opposition party. Polled level with or ahead of CDU/CSU in late 2025. BfV labels it confirmed right-wing extremist, a label under court challenge."
+  },
+  {
+   "name": "Greens",
+   "kind": "party",
+   "influence": 40,
+   "support": -35,
+   "notes": "Opposition. Their votes were needed for the 2025 debt-brake reform."
+  },
+  {
+   "name": "Left Party",
+   "kind": "party",
+   "influence": 30,
+   "support": -60,
+   "notes": "Opposition. Part of the blocking minority on constitutional changes together with the AfD."
+  },
+  {
+   "name": "Federal Constitutional Court",
+   "kind": "judiciary",
+   "influence": 70,
+   "support": 0,
+   "notes": "Strong check on fiscal and legislative decisions."
+  },
+  {
+   "name": "Länder governments / Bundesrat",
+   "kind": "ethnic_regional",
+   "influence": 65,
+   "support": 10,
+   "notes": "Powerful through the Bundesrat. East German states are volatile."
+  },
+  {
+   "name": "Business groups (BDI, BDA)",
+   "kind": "business",
+   "influence": 60,
+   "support": 30,
+   "notes": "Want lower energy costs, less bureaucracy and tax cuts. Disappointed by the pace of reform."
+  },
+  {
+   "name": "Unions (DGB, IG Metall, ver.di)",
+   "kind": "labor",
+   "influence": 55,
+   "support": 10,
+   "notes": "Lean toward SPD and oppose pension and benefit cuts."
+  },
+  {
+   "name": "Bundeswehr and security services",
+   "kind": "military",
+   "influence": 45,
+   "support": 55,
+   "notes": "Apolitical and under parliamentary control. Expanding with a new service model."
+  },
+  {
+   "name": "Public",
+   "kind": "public",
+   "influence": 70,
+   "support": -30,
+   "notes": "Merz satisfaction was about 20-25% in late 2025. No confirmed 2026 figure."
+  },
+  {
+   "name": "Churches",
+   "kind": "religious",
+   "influence": 20,
+   "support": -10,
+   "notes": "Criticise tougher migration policy."
+  }
+ ],
+ "centralBank": {
+  "name": "Deutsche Bundesbank (within the Eurosystem; policy set by the ECB)",
+  "independent": true,
+  "policyRate": "ECB deposit facility rate 2.00% as of late 2025; November 2026 level unconfirmed",
+  "notes": "Bundesbank President Joachim Nagel sits on the ECB Governing Council. ECB President is Christine Lagarde. Germany has no national monetary policy."
+ },
+ "military": {
+  "notes": "Bundeswehr expanding under a defence-spending exemption from the debt brake (March 2025). Spending was 2.3% of GDP in 2025 against a NATO target of 5% by 2035. A new voluntary service model with a possible conscription trigger was agreed in late 2025. Bundestag approval is required for foreign deployments. Armed forces numbered about 183,000 in 2020.",
+  "nuclear": false
+ },
+ "memberships": [
+  "NATO",
+  "European Union",
+  "Eurozone",
+  "Schengen Area",
+  "G7",
+  "G20",
+  "OSCE",
+  "United Nations",
+  "OECD",
+  "WTO"
+ ],
+ "relations": [
+  {
+   "iso3": "FRA",
+   "name": "France",
+   "score": 75,
+   "note": "Central partner in the EU, with Franco-German coordination on defence and economy."
+  },
+  {
+   "iso3": "USA",
+   "name": "United States",
+   "score": 40,
+   "note": "Security guarantor but trade rival, with a 15% tariff deal and disputes over Ukraine and NATO spending."
+  },
+  {
+   "iso3": "GBR",
+   "name": "United Kingdom",
+   "score": 70,
+   "note": "Treaty signed July 2025. Close on Ukraine and the Coalition of the Willing."
+  },
+  {
+   "iso3": "POL",
+   "name": "Poland",
+   "score": 50,
+   "note": "Key neighbour, with tension over border controls."
+  },
+  {
+   "iso3": "UKR",
+   "name": "Ukraine",
+   "score": 80,
+   "note": "Major military and financial backer. Merz defends aid to Kyiv."
+  },
+  {
+   "iso3": "RUS",
+   "name": "Russia",
+   "score": -85,
+   "note": "Main adversary. Germany backs EU sanctions and Merz warns Moscow is escalating."
+  },
+  {
+   "iso3": "CHN",
+   "name": "China",
+   "score": -5,
+   "note": "Major trade partner and systemic rival, with disputes over EV tariffs and export controls."
+  },
+  {
+   "iso3": "ITA",
+   "name": "Italy",
+   "score": 60,
+   "note": "Important EU partner."
+  },
+  {
+   "iso3": "NLD",
+   "name": "Netherlands",
+   "score": 70,
+   "note": "Close EU and trade partner."
+  },
+  {
+   "iso3": "AUT",
+   "name": "Austria",
+   "score": 70,
+   "note": "Close neighbour and partner."
+  },
+  {
+   "iso3": "CHE",
+   "name": "Switzerland",
+   "score": 65,
+   "note": "Close neighbour and trade partner."
+  },
+  {
+   "iso3": "DNK",
+   "name": "Denmark",
+   "score": 70,
+   "note": "Close neighbour and NATO partner."
+  },
+  {
+   "iso3": "CZE",
+   "name": "Czechia",
+   "score": 60,
+   "note": "Neighbour and industrial partner."
+  },
+  {
+   "iso3": "ESP",
+   "name": "Spain",
+   "score": 60,
+   "note": "EU partner."
+  },
+  {
+   "iso3": "ISR",
+   "name": "Israel",
+   "score": 35,
+   "note": "Historic commitment, but a more critical stance on Gaza and a partial arms-export pause in August 2025 that was later lifted."
+  },
+  {
+   "iso3": "TUR",
+   "name": "Turkey",
+   "score": 15,
+   "note": "NATO ally with migration ties and political friction."
+  },
+  {
+   "iso3": "JPN",
+   "name": "Japan",
+   "score": 65,
+   "note": "Like-minded G7 partner."
+  },
+  {
+   "iso3": "CAN",
+   "name": "Canada",
+   "score": 60,
+   "note": "G7 and NATO partner."
+  },
+  {
+   "iso3": "IND",
+   "name": "India",
+   "score": 50,
+   "note": "Growing trade and strategic partner."
+  },
+  {
+   "iso3": "BRA",
+   "name": "Brazil",
+   "score": 40,
+   "note": "Trade partner, EU-Mercosur relevance."
+  },
+  {
+   "iso3": "SWE",
+   "name": "Sweden",
+   "score": 70,
+   "note": "Close Nordic partner and NATO ally."
+  },
+  {
+   "iso3": "FIN",
+   "name": "Finland",
+   "score": 70,
+   "note": "Close Nordic partner and NATO ally."
+  }
+ ],
+ "currentAgenda": [
+  "Support for Ukraine and Merz's role in the Coalition of the Willing, including a Berlin meeting reported for mid-November 2026 (unconfirmed)",
+  "Implement the €500bn infrastructure fund and the defence-spending exemption from the debt brake",
+  "Restart growth after stagnation; IMF estimates 1.3% growth in 2026",
+  "Close budget gaps for 2027 onward amid a projected deficit of 4.3% of GDP",
+  "Pension reform and the Bürgergeld welfare overhaul",
+  "Tighter migration policy, including border rejections",
+  "Bundeswehr expansion and the service model",
+  "Prepare the election of the next Federal President by early 2027"
+ ],
+ "keyIssues": [
+  "Economic stagnation and industrial job losses in autos, steel and chemicals",
+  "High energy prices and 70% net energy import dependence",
+  "Rising deficit and debt as defence and infrastructure spending expand",
+  "AfD strength, especially in the east, and the debate over a ban",
+  "Coalition friction between CDU/CSU and SPD with a thin Bundestag majority",
+  "US tariffs and transatlantic strains over Ukraine and NATO spending",
+  "Russian escalation and European security",
+  "Unemployment rising to an estimated 4.0% in 2026",
+  "China trade dependence and EV tariff disputes"
+ ],
+ "approval": {
+  "value": null,
+  "source": "No confirmed 2026 figure. Late 2025 ARD-DeutschlandTrend satisfaction was about 20-25%",
+  "date": "unknown"
+ },
+ "iso3": "DEU",
+ "asOf": "2026-11-26T05:14:15.243Z",
+ "sources": [
+  {
+   "title": "German Chancellor Merz announces new meeting of Coalition of the Willing in November - German government's website",
+   "url": "https://ukranews.com/en/news/1184586-german-chancellor-merz-announced-a-new-meeting-of-the-coalition-of-the-willing-in-november"
+  },
+  {
+   "title": "Merz announces November 19 meeting of Coalition of the Willing in Berlin",
+   "url": "https://www.ukrinform.net/rubric-ato/4181024-merz-announces-november-19-meeting-of-coalition-of-the-willing-in-berlin.html"
+  },
+  {
+   "title": "Merz Coalition Agrees to Temporary Tax Cut in Budget Squeeze - Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-11-18/merz-s-coalition-agrees-to-slash-electricity-tax-for-households"
+  },
+  {
+   "title": "Germany's Merz Defends Aid for Ukraine, Says Russia Poses Growing Threat to Europe",
+   "url": "https://www.usnews.com/news/world/articles/2026-11-25/germanys-merz-defends-aid-for-ukraine-says-russia-poses-growing-threat-to-europe"
+  },
+  {
+   "title": "Merz Coalition Agrees to Temporary Tax Cut in Budget Squeeze",
+   "url": "https://www.energyconnects.com/news/utilities/2026/november/merz-coalition-agrees-to-temporary-tax-cut-in-budget-squeeze/"
+  },
+  {
+   "title": "German Chancellor Merz Defends Record Budget and… — WorldAttention",
+   "url": "https://worldattention.com/stories/german-federal-budget-debate-and-ukraine-aid-defense-november-2026-6eb40aba17"
+  },
+  {
+   "title": "Germany’s record budget exposes a coalition on the brink",
+   "url": "https://www.wol.com/2026/11/25/germanys-record-budget-exposes-a-coalition-on-the-brink/"
+  },
+  {
+   "title": "www.euronews.com",
+   "url": "https://www.euronews.com/index.php/tag/spd"
+  },
+  {
+   "title": "the first 150 days of friedrich merzs coalition government",
+   "url": "https://ces.fas.harvard.edu/events/2025/10/the-first-150-days-of-friedrich-merzs-coalition-government"
+  },
+  {
+   "title": "Distribution of Seats in the Bundestag 1949 - 2017",
+   "url": "https://germanhistorydocs.org/en/a-new-germany-1990-2023/distribution-of-seats-in-the-bundestag-1949-2017"
+  },
+  {
+   "title": "2013 German federal election",
+   "url": "https://en.wikipedia.org/wiki/2013_German_federal_election"
+  },
+  {
+   "title": "Facts about the German Bundestag",
+   "url": "https://www.btg-bestellservice.de/pdf/80140000.pdf"
+  },
+  {
+   "title": "2017 German federal election",
+   "url": "https://en.wikipedia.org/wiki/2017_German_federal_election"
+  },
+  {
+   "title": "Results of the 2017 German federal election",
+   "url": "https://en.wikipedia.org/wiki/Results_of_the_2017_German_federal_election"
+  },
+  {
+   "title": "2021 German federal election",
+   "url": "https://en.wikipedia.org/wiki/2021_German_federal_election"
+  },
+  {
+   "title": "Results of the 2021 German federal election",
+   "url": "https://en.wikipedia.org/wiki/Results_of_the_2021_German_federal_election"
+  },
+  {
+   "title": "Politics of Germany",
+   "url": "https://en.wikipedia.org/wiki/Politics_of_Germany"
+  },
+  {
+   "title": "Results of the 2013 German federal election",
+   "url": "https://en.wikipedia.org/wiki/Results_of_the_2013_German_federal_election"
+  },
+  {
+   "title": "Results of the 2009 German federal election",
+   "url": "https://en.wikipedia.org/wiki/Results_of_the_2009_German_federal_election"
+  },
+  {
+   "title": "German Chancellor Merz approval hits record low with 88% unhappy voters",
+   "url": "https://aa.com.tr/en/europe/german-chancellor-merz-approval-hits-record-low-with-88-unhappy-voters/4136162"
+  },
+  {
+   "title": "Half of Germans want Ukraine aid cut as AfD leads polls and Merz stays near record low",
+   "url": "https://www.yahoo.com/news/politics/articles/half-germans-want-ukraine-aid-193624161.html"
+  },
+  {
+   "title": "Poll: German chancellor’s approval rating falls to a record low - Shafaqna English",
+   "url": "https://en.shafaqna.com/494793/poll-german-chancellors-approval-rating-falls-to-a-record-low/"
+  },
+  {
+   "title": "Opinion polling on the second Trump presidency",
+   "url": "https://en.wikipedia.org/wiki/Opinion_polling_on_the_second_Trump_presidency"
+  },
+  {
+   "title": "German Chancellor Merz approval hits record low with 88% unhappy voters",
+   "url": "https://www.anews.com.tr/europe/2026/11/24/german-chancellor-merz-approval-hits-record-low-with-88-unhappy-voters"
+  },
+  {
+   "title": "Germany Polls: Chancellor Merz Hits Record Low as AfD Expands Lead — Nexus Europa",
+   "url": "https://nexuseuropa.eu/en/article/germany-polls-chancellor-merz-hits-record-low-as-afd-expands-lead"
+  },
+  {
+   "title": "Friedrich Merz Approval Rating 2026 — Germany Polls & Latest Data",
+   "url": "https://uspollingdata.com/germany/"
+  },
+  {
+   "title": "Newsletter Newsletters Events Events Podcasts Videos Africanews",
+   "url": "https://euronews.com/2026/03/11/europes-leaders-are-unpopular-but-germanys-merz-is-losing-support-fastest"
+  },
+  {
+   "title": "Scholz’s SPD, Merz’s Conservatives Gain in German Election Poll",
+   "url": "https://www.yahoo.com/news/scholz-spd-merz-conservatives-gain-082226227.html"
+  },
+  {
+   "title": "Euro Area Deposit Facility Rate",
+   "url": "https://tradingeconomics.com/euro-area/deposit-interest-rate"
+  },
+  {
+   "title": "Euro Area Interest Rate",
+   "url": "https://tradingeconomics.com/euro-area/interest-rate"
+  },
+  {
+   "title": "ECB Interest Rate Decision October 2026: Date, Time and Prediction",
+   "url": "https://versusapp.com/blog/ecb-interest-rate-decision-october-2026"
+  },
+  {
+   "title": "ECB rate decision: 2.50 percent, Lagarde leaves",
+   "url": "https://cryptoticker.io/en/ecb-rate-decision-october-2026-lagarde-exit/"
+  },
+  {
+   "title": "ECB October 2026: 2.50% hold as energy risks persist",
+   "url": "https://dca-calculator.com/en/guides/ecb-october-2026"
+  },
+  {
+   "title": "ECB rate decision: 2026/2027 dates and Bitcoin reaction",
+   "url": "https://cryptoticker.io/en/ecb-rate-decision-crypto-portfolio/"
+  },
+  {
+   "title": "ECB Holds Rates at 2.50% as Lagarde Announces Departure",
+   "url": "https://www.ebc.com/forex/ecb-interest-rate-decision-october-2026"
+  },
+  {
+   "title": "ECB interest rate today: deposit rate 2.50 % (since 16/09/2026)",
+   "url": "https://euribor-rates.info/en/ecb-interest-rates/"
+  },
+  {
+   "title": "ECB Rate Decision Preview: Pause Now, Hike in December?",
+   "url": "https://tiomarkets.com/article/ecb-rate-decision-october-2026-preview"
+  },
+  {
+   "title": "2026 Mecklenburg-Vorpommern state election",
+   "url": "https://en.wikipedia.org/wiki/2026_Mecklenburg-Vorpommern_state_election"
+  },
+  {
+   "title": "2026 Berlin state election",
+   "url": "https://en.wikipedia.org/wiki/2026_Berlin_state_election"
+  },
+  {
+   "title": "2026 Saxony-Anhalt state election",
+   "url": "https://en.wikipedia.org/wiki/2026_Saxony-Anhalt_state_election"
+  }
+ ],
+ "model": "claude-sonnet-5-5",
+ "costUsd": 0.245656
+}

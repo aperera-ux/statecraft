@@ -80,8 +80,22 @@ export function backend(): 'cli' | 'api' {
   if (want === 'cli') return 'cli';
   return claudeBin() ? 'cli' : 'api';
 }
+let authCache: { at: number; signedIn: boolean; plan: string | null } | null = null;
+/** Whether the Claude Code CLI is signed in to a claude.ai account (cached 20 s). Only the flag and plan name are kept. */
+export function cliAuth(): { signedIn: boolean; plan: string | null } {
+  const bin = claudeBin();
+  if (!bin) return { signedIn: false, plan: null };
+  if (authCache && Date.now() - authCache.at < 20_000) return { signedIn: authCache.signedIn, plan: authCache.plan };
+  const env = { ...process.env }; delete env.ANTHROPIC_API_KEY; delete env.ANTHROPIC_AUTH_TOKEN;
+  try {
+    const s = JSON.parse(execFileSync(bin, ['auth', 'status'], { encoding: 'utf8', env, timeout: 15_000 })) as { loggedIn?: boolean; subscriptionType?: string };
+    authCache = { at: Date.now(), signedIn: !!s.loggedIn, plan: s.subscriptionType ?? null };
+  } catch { authCache = { at: Date.now(), signedIn: false, plan: null }; }
+  return { signedIn: authCache.signedIn, plan: authCache.plan };
+}
+
 /** True when some backend can run. */
-export const ready = () => (backend() === 'cli' ? !!claudeBin() : hasKey());
+export const ready = () => (backend() === 'cli' ? !!claudeBin() && cliAuth().signedIn : hasKey());
 
 let client: Anthropic | null = null;
 export function api(): Anthropic {

@@ -1,0 +1,458 @@
+{
+ "officialName": "Islamic Republic of Iran",
+ "playerRole": {
+  "title": "Supreme Leader of Iran",
+  "currentHolder": "Mojtaba Khamenei",
+  "party": "None (hardline Principlist camp)",
+  "inOfficeSince": "2026-03-09",
+  "howChosen": "Chosen by the 88-member Assembly of Experts in a closed session held 3-8 March 2026 after Ali Khamenei was killed on 28 February 2026; announced 9 March. An Interim Leadership Council ran the country until then."
+ },
+ "headOfState": "Supreme Leader Mojtaba Khamenei (formal head of state). President Masoud Pezeshkian heads the civilian government. Mojtaba has made no authenticated public appearance and reportedly was injured in an early airstrike, so his real day-to-day control is uncertain.",
+ "systemType": "Theocratic Islamic republic with an elected president and parliament under the guardianship of the Supreme Leader; wartime security-state dominance by the IRGC",
+ "constitution": "The Supreme Leader sits above the elected branches. He is commander-in-chief, sets general policy, and appoints the judiciary chief, the IRGC chiefs, the state broadcaster head and half of the Guardian Council. The president runs the cabinet and budget, but the Leader and the Supreme National Security Council (SNSC) override him on war and nuclear questions. Formal checks are weak: the 88-cleric Assembly of Experts can in theory dismiss the Leader, and there are no term limits. In practice the IRGC has consolidated power during the 2026 war, and Mojtaba's authority rests on written statements relayed through the IRGC, which makes his real control opaque. The Guardian Council vets laws and candidates, and the Expediency Council arbitrates disputes between the Council and the Majlis.",
+ "executivePowers": [
+  "Command the armed forces and IRGC as commander-in-chief",
+  "Appoint and dismiss the judiciary chief",
+  "Appoint the IRGC chiefs and top military commanders",
+  "Appoint the head of state broadcasting (IRIB)",
+  "Appoint half of the 12-member Guardian Council (the six clerics)",
+  "Set general policies of the system and issue binding directives to all branches",
+  "Decide on war, peace and ceasefires through the SNSC",
+  "Approve or veto nuclear and negotiation positions with the US",
+  "Confirm the president's election and dismiss the president under constitutional procedure",
+  "Grant pardons and amnesties on the judiciary chief's recommendation",
+  "Appoint the Expediency Council members"
+ ],
+ "checks": [
+  "Assembly of Experts: 88 clerics can in theory remove the Leader for incapacity or loss of qualifications, with no term limit",
+  "Dependence on the IRGC: the Leader's wartime authority relies on IRGC loyalty and on relayed messages",
+  "Guardian Council: vets legislation and candidates, and half of its members are chosen by the judiciary chief and approved by the Majlis",
+  "Majlis (290 seats): can impeach ministers and legislate, with Speaker Ghalibaf an independent power centre",
+  "SNSC: sets national security decisions collectively, though it is closely tied to the Leader",
+  "Legitimacy deficit: dynastic succession, no public appearances and a delayed local election weaken his standing",
+  "Economic and street pressure: 71.4% inflation, a collapsing rial, shortages, bread rationing and a spreading truckers' strike",
+  "External military and economic pressure: the US naval blockade, UN snapback sanctions and the threat of renewed strikes"
+ ],
+ "legislature": {
+  "name": "Islamic Consultative Assembly (Majlis)",
+  "chambers": [
+   {
+    "name": "Majlis",
+    "seats": 290,
+    "governmentSeats": 0,
+    "notes": "Conservative/Principlist majority from the 2024 election. Exact current seat counts unconfirmed. Speaker Mohammad Bagher Ghalibaf also acts as chief negotiator with the US. governmentSeats is set to 0 because the count is unknown, not because there are no supporters."
+   }
+  ],
+  "notes": "The Guardian Council vets all legislation. The Majlis can impeach ministers. There is no second chamber."
+ },
+ "nextElection": {
+  "kind": "Presidential and Majlis elections (normal cycle); 7th city and village council elections postponed",
+  "date": "2028",
+  "notes": "The council elections due 1 May 2026 were postponed with no new date as of 26 August; the SNSC has the final say. The 2028 date for the national elections is unconfirmed."
+ },
+ "factions": [
+  {
+   "name": "Islamic Revolutionary Guard Corps (IRGC)",
+   "kind": "security",
+   "influence": 95,
+   "support": 70,
+   "notes": "Dominant bloc, consolidated power in the war and reportedly receives Mojtaba's messages directly. Current commanders unconfirmed."
+  },
+  {
+   "name": "Principlist/hardline establishment and Majlis majority",
+   "kind": "legislature",
+   "influence": 70,
+   "support": 65,
+   "notes": "Led by Speaker Ghalibaf, who is both negotiator and rival power centre. Says Tehran is open to a deal."
+  },
+  {
+   "name": "President Pezeshkian and reformist-leaning government",
+   "kind": "party",
+   "influence": 45,
+   "support": 30,
+   "notes": "Favours diplomacy and economic relief, sidelined by the IRGC from security decisions. Says the war should end from a position of strength."
+  },
+  {
+   "name": "Clergy and Assembly of Experts",
+   "kind": "religious",
+   "influence": 60,
+   "support": 45,
+   "notes": "Delivered the succession, but dynastic succession is a point of friction and reactions to Ali Khamenei's death were mixed."
+  },
+  {
+   "name": "Regular army (Artesh) and wider armed forces",
+   "kind": "military",
+   "influence": 50,
+   "support": 55,
+   "notes": "Wartime role, subordinate to IRGC influence. Details unconfirmed."
+  },
+  {
+   "name": "Judiciary and Guardian Council",
+   "kind": "judiciary",
+   "influence": 60,
+   "support": 70,
+   "notes": "Leader-appointed bodies that vet candidates and laws and enforce social controls, such as the recent flogging of a singer."
+  },
+  {
+   "name": "Bazaar and business community",
+   "kind": "business",
+   "influence": 50,
+   "support": 20,
+   "notes": "Hit by the blockade, the rial's collapse and shortages."
+  },
+  {
+   "name": "Labour and truckers",
+   "kind": "labor",
+   "influence": 35,
+   "support": -30,
+   "notes": "A truckers' strike is reported to be spreading (opposition-linked source NCRI, unverified)."
+  },
+  {
+   "name": "General public",
+   "kind": "public",
+   "influence": 55,
+   "support": -35,
+   "notes": "Strained by 70-90% inflation, medicine shortages and bread rationing. No reliable polling. Support is a judgment."
+  },
+  {
+   "name": "Opposition, diaspora and ethnic/regional groups",
+   "kind": "ethnic_regional",
+   "influence": 25,
+   "support": -80,
+   "notes": "No confirmed information on 2026 protests or unrest; included as a latent risk."
+  }
+ ],
+ "centralBank": {
+  "name": "Central Bank of Iran (CBI)",
+  "independent": false,
+  "policyRate": "unknown",
+  "notes": "Formally independent but directed by the government in practice. 12-month inflation was 71.4% (10 Nov 2026), urban point-to-point 83.5%. The rial was about 1.95 million per USD on 24 Nov, with the free market about 2.685 million on 29 Sept."
+ },
+ "military": {
+  "notes": "Roughly 650,000 personnel (2020 figure) in the army and IRGC, with military spending about 2.1% of GDP. Heavily damaged in the 2026 war that began 28 February. Iran restricts Hormuz shipping and reportedly mined it, and it backs the Houthis, Hezbollah and Iraqi militias. The US naval blockade has been in place since 13 April. Israel's Netanyahu is reported to be pushing for renewed strikes. The IRGC leadership and the SNSC head are unconfirmed.",
+  "nuclear": false
+ },
+ "memberships": [
+  "BRICS",
+  "Shanghai Cooperation Organisation (SCO)",
+  "Eurasian Economic Union (observer)",
+  "United Nations",
+  "Organisation of Islamic Cooperation",
+  "OPEC",
+  "Non-Aligned Movement",
+  "ECO (Economic Cooperation Organization)"
+ ],
+ "relations": [
+  {
+   "iso3": "USA",
+   "name": "United States",
+   "score": -95,
+   "note": "At war since 28 Feb; naval blockade since 13 April; no war, no peace; Kushner reports meeting Iranian representatives."
+  },
+  {
+   "iso3": "ISR",
+   "name": "Israel",
+   "score": -100,
+   "note": "Co-belligerent in the 2026 war; Netanyahu reportedly pushing for renewed strikes."
+  },
+  {
+   "iso3": "PAK",
+   "name": "Pakistan",
+   "score": 45,
+   "note": "Primary mediator of the April ceasefire and June MOU."
+  },
+  {
+   "iso3": "QAT",
+   "name": "Qatar",
+   "score": 35,
+   "note": "Mediated progress in late Oct/early Nov."
+  },
+  {
+   "iso3": "OMN",
+   "name": "Oman",
+   "score": 0,
+   "note": "Struck by Iran since 1 March, yet a proposed partner for Hormuz traffic control."
+  },
+  {
+   "iso3": "SAU",
+   "name": "Saudi Arabia",
+   "score": -60,
+   "note": "Houthi attacks on Riyadh and Jeddah and Yemen war reignited; Saudi-led coalition fighting Iran's proxies."
+  },
+  {
+   "iso3": "RUS",
+   "name": "Russia",
+   "score": 40,
+   "note": "Described as part of a deepening Russia-China-Iran-North Korea axis; current concrete support unconfirmed."
+  },
+  {
+   "iso3": "CHN",
+   "name": "China",
+   "score": 40,
+   "note": "Key oil buyer and BRICS/SCO partner; current position unconfirmed."
+  },
+  {
+   "iso3": "YEM",
+   "name": "Yemen (Houthis)",
+   "score": 60,
+   "note": "Iran-backed Houthis advancing on Aden and striking Saudi Arabia (relation is with the Houthi movement, not the recognised government)."
+  },
+  {
+   "iso3": "LBN",
+   "name": "Lebanon (Hezbollah)",
+   "score": 55,
+   "note": "Hezbollah is fighting Israel again; relation is with Hezbollah, not the state."
+  },
+  {
+   "iso3": "IRQ",
+   "name": "Iraq",
+   "score": 10,
+   "note": "Iran-backed militias prepare for renewed war while PM al-Zaidi asserts state control."
+  },
+  {
+   "iso3": "ARE",
+   "name": "United Arab Emirates",
+   "score": -35,
+   "note": "Gulf state exposed to Hormuz crisis; position unconfirmed."
+  },
+  {
+   "iso3": "GBR",
+   "name": "United Kingdom",
+   "score": -50,
+   "note": "Western sanctions and snapback; UK on alert over drone threats."
+  },
+  {
+   "iso3": "FRA",
+   "name": "France",
+   "score": -45,
+   "note": "E3 snapback sanctions; Western alignment against Iran."
+  },
+  {
+   "iso3": "DEU",
+   "name": "Germany",
+   "score": -45,
+   "note": "E3 snapback and EU sanctions."
+  },
+  {
+   "iso3": "IND",
+   "name": "India",
+   "score": 15,
+   "note": "Energy importer hit by the fuel crisis; position unconfirmed."
+  },
+  {
+   "iso3": "TUR",
+   "name": "Turkey",
+   "score": 5,
+   "note": "Neighbour with mixed interests; position unconfirmed."
+  },
+  {
+   "iso3": "PRK",
+   "name": "North Korea",
+   "score": 30,
+   "note": "Cited as part of a cooperating axis; details unconfirmed."
+  },
+  {
+   "iso3": "AZE",
+   "name": "Azerbaijan",
+   "score": 0,
+   "note": "Neighbour; current state unconfirmed."
+  },
+  {
+   "iso3": "AFG",
+   "name": "Afghanistan",
+   "score": 10,
+   "note": "Neighbour; current state unconfirmed."
+  }
+ ],
+ "currentAgenda": [
+  "Decide whether to negotiate with the US given the seven conditions: sanctions relief, ending the blockade, an Iran-Oman Hormuz control system and war compensation",
+  "Break or endure the US naval blockade and manage Hormuz shipping and mine incidents",
+  "Deter renewed US/Israeli strikes and warn of a broader confrontation if key facilities are hit",
+  "Stabilise the rial and inflation and ease shortages of food and medicine",
+  "Prove the Leader's authority and manage succession legitimacy",
+  "Decide when to hold the postponed local elections",
+  "Support proxies (Houthis, Hezbollah, Iraqi militias) as leverage"
+ ],
+ "keyIssues": [
+  "War with the US and Israel: no war, no peace, with renewed strikes possible",
+  "Naval blockade and Strait of Hormuz crisis causing a global fuel shock",
+  "Inflation of 71-88% and a collapsing rial; IMF estimates GDP -7.6% in 2026",
+  "Shortages of medicine and food, bread rationing and a reported truckers' strike",
+  "US demand that Iran hand over enriched uranium; IAEA and NPT status unconfirmed",
+  "Invisible Supreme Leader and IRGC dominance over the civilian government",
+  "Postponed local elections and a legitimacy deficit",
+  "Yemen war escalation with Houthi attacks on Saudi Arabia",
+  "Snapback UN sanctions and international isolation"
+ ],
+ "approval": {
+  "value": null,
+  "source": "No reliable poll exists; independent polling in Iran is very limited and none for Mojtaba Khamenei was found. Not estimated.",
+  "date": "2026-11-26"
+ },
+ "iso3": "IRN",
+ "asOf": "2026-11-26T05:30:04.063Z",
+ "sources": [
+  {
+   "title": "2026 Iranian supreme leader election",
+   "url": "https://en.wikipedia.org/wiki/2026_Iranian_supreme_leader_election"
+  },
+  {
+   "title": "Who is Iran’s supreme leader?",
+   "url": "https://www.britannica.com/question/Who-is-Irans-supreme-leader"
+  },
+  {
+   "title": "Ali Shamkhani",
+   "url": "https://en.wikipedia.org/wiki/Ali_Shamkhani"
+  },
+  {
+   "title": "Abdolrahim Mousavi",
+   "url": "https://en.wikipedia.org/wiki/Abdolrahim_Mousavi"
+  },
+  {
+   "title": "2026 Iranian Supreme Leader election",
+   "url": "https://en.wikipedia.org/wiki/2026_Iranian_Supreme_Leader_election"
+  },
+  {
+   "title": "Next Supreme Leader of Iran election",
+   "url": "https://en.wikipedia.org/wiki/Next_Supreme_Leader_of_Iran_election"
+  },
+  {
+   "title": "Mohammad Bagher Zolghadr",
+   "url": "https://en.wikipedia.org/wiki/Mohammad_Bagher_Zolghadr"
+  },
+  {
+   "title": "Mojtaba Khamenei",
+   "url": "https://en.wikipedia.org/wiki/Mojtaba_Khamenei"
+  },
+  {
+   "title": "What to know about Mojtaba Khamenei, Iran's new supreme leader",
+   "url": "https://www.npr.org/2026/03/09/nx-s1-5742375/mojtaba-khamenei-iran-supreme-leader"
+  },
+  {
+   "title": "Iran Leader: Who Is the New Supreme Leader in 2026 - PublicReport.uk",
+   "url": "https://publicreport.uk/features/iran-leader-mojtaba-khamenei-succession/"
+  },
+  {
+   "title": "2026 in Bahrain",
+   "url": "https://en.wikipedia.org/wiki/2026_in_Bahrain"
+  },
+  {
+   "title": "2026 in Oman",
+   "url": "https://en.wikipedia.org/wiki/2026_in_Oman"
+  },
+  {
+   "title": "2026 Iranian leadership crisis",
+   "url": "https://en.wikipedia.org/wiki/2026_Iranian_leadership_crisis"
+  },
+  {
+   "title": "Timeline of the 2026 Iran war",
+   "url": "https://en.wikipedia.org/wiki/Timeline_of_the_2026_Iran_war"
+  },
+  {
+   "title": "2026 in Azerbaijan",
+   "url": "https://en.wikipedia.org/wiki/2026_in_Azerbaijan"
+  },
+  {
+   "title": "Iran News in Brief",
+   "url": "https://www.ncr-iran.org/en/news/iran-news-in-brief-november-11-2026/"
+  },
+  {
+   "title": "Iran News in Brief",
+   "url": "https://www.ncr-iran.org/en/news/iran-news-in-brief-november-19-2026/"
+  },
+  {
+   "title": "Iran News in Brief",
+   "url": "https://www.ncr-iran.org/en/news/iran-news-in-brief-november-22-2026/"
+  },
+  {
+   "title": "Iran News in Brief",
+   "url": "https://www.ncr-iran.org/en/news/iran-news-in-brief-november-10-2026/"
+  },
+  {
+   "title": "Iran",
+   "url": "https://www.ceicdata.com/en/iran/policy-rates"
+  },
+  {
+   "title": "Iranian rial",
+   "url": "https://en.wikipedia.org/wiki/Iranian_rial"
+  },
+  {
+   "title": "Iran rolls out 5 million-rial banknote, about $3.10 at market rate",
+   "url": "https://www.iranintl.com/en/202602012491"
+  },
+  {
+   "title": "Iran's Official Exchange Rate 2002–2026: 24 Years of Central Bank of Iran USD/IRR Data",
+   "url": "https://allratestoday.com/blog/iran-official-exchange-rate-history-2002-2026/"
+  },
+  {
+   "title": "Iranian economic crisis",
+   "url": "https://en.wikipedia.org/wiki/Iranian_economic_crisis"
+  },
+  {
+   "title": "bne IntelliNews - Subsidy rollback pushes Iran’s dollar rate to IRR 1.47mn",
+   "url": "https://www.intellinews.com/subsidy-rollback-pushes-iran-s-dollar-rate-to-irr-1-47mn-418550/"
+  },
+  {
+   "title": "Iranian Rial Currency: What You Need to Know Before Traveling or Trading in 2026",
+   "url": "https://pkstaff.online/iranian-rial-currency-what-you-need-to-know-before-traveling-or-trading-in-2026/"
+  },
+  {
+   "title": "GP Q: Iran Currency Update for 3rd October 2026",
+   "url": "https://dinarchronicles.com/2026/10/03/gp-q-iran-currency-update-for-3rd-october-2026/"
+  },
+  {
+   "title": "Central Bank of Iran policy rates",
+   "url": "https://www.cbi.ir/PolicyRates/policyrates_en.aspx"
+  },
+  {
+   "title": "Republican support for Trump’s handling of war in Iran shows cracks in new CNN poll",
+   "url": "https://www.cnn.com/2026/09/22/politics/cnn-poll-donald-trump-foreign-affairs-iran-war"
+  },
+  {
+   "title": "Opinion",
+   "url": "https://www.e-ir.info/2025/08/25/opinion-one-year-of-masoud-pezeshkians-leadership-in-iran/"
+  },
+  {
+   "title": "Iranian Public Opinion Soon After the Twelve-Day War",
+   "url": "https://cissm.umd.edu/sites/default/files/2026-02/Iran%20Report_FINAL_w_AccessabilityCheck.pdf"
+  },
+  {
+   "title": "New polling highlights Iranians’ views on Iran’s foreign policy and regional role - Middle East Institute",
+   "url": "https://mei.edu/publication/new-polling-highlights-iranians-views-irans-foreign-policy-and-regional-role/"
+  },
+  {
+   "title": "Iran’s president says Tehran wants a deal with U.S. before midterm elections",
+   "url": "https://www.nbcnews.com/world/iran/irans-president-says-tehran-wants-deal-us-midterm-elections-rcna599638"
+  },
+  {
+   "title": "2026 in Iran",
+   "url": "https://en.wikipedia.org/wiki/2026_in_Iran"
+  },
+  {
+   "title": "Masoud Pezeshkian",
+   "url": "https://en.wikipedia.org/wiki/Masoud_Pezeshkian"
+  },
+  {
+   "title": "Government of Masoud Pezeshkian",
+   "url": "https://en.wikipedia.org/wiki/Government_of_Masoud_Pezeshkian"
+  },
+  {
+   "title": "Masoud Pezeshkian's quest to re-engage the Iranian electorate",
+   "url": "https://amwaj.media/en/article/masoud-pezeshkian-s-quest-to-re-engage-the-iranian-electorate"
+  },
+  {
+   "title": "2026 Iran war ceasefire",
+   "url": "https://en.wikipedia.org/wiki/2026_Iran_war_ceasefire"
+  },
+  {
+   "title": "International sanctions against Iran",
+   "url": "https://en.wikipedia.org/wiki/International_sanctions_against_Iran"
+  },
+  {
+   "title": "Iran plays down hope for deal to end war after new U.S. strikes on eve of midterm elections",
+   "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-negotiations-midterms/"
+  }
+ ],
+ "model": "claude-sonnet-5-5",
+ "costUsd": 0.38150799999999996
+}

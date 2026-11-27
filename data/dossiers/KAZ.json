@@ -1,0 +1,482 @@
+{
+ "officialName": "Republic of Kazakhstan",
+ "playerRole": {
+  "title": "President of the Republic of Kazakhstan",
+  "currentHolder": "Kassym-Jomart Tokayev",
+  "party": "Non-party (formally since 2022); backed by Adilet",
+  "inOfficeSince": "2019-03",
+  "howChosen": "Direct popular election. Tokayev first took office in March 2019 as Nazarbayev's successor, was elected in 2019, and was re-elected in November 2022 with about 81%. Under the 2026 constitution the term is a single seven-year one. On 7 July 2026 the Constitutional Court ruled that earlier terms don't count, so he may run again."
+ },
+ "headOfState": "President Kassym-Jomart Tokayev",
+ "systemType": "Presidential republic with a unicameral parliament, a dominant pro-president party and tightly restricted genuine opposition",
+ "constitution": "A new constitution, approved by referendum on 15 March 2026 and in force since 1 July, keeps a presidential system in which the President holds real power over policy, the military and senior appointments. A 145-member Kurultai, elected from national party lists for five years, replaced the Senate and Mazhilis. It consents to key appointments, including the Vice President, Prime Minister and Constitutional Court judges, and can vote no confidence in the government. The President appoints, directs and can dismiss the Vice President, who takes over presidential powers on a vacancy; sources differ on how long this lasts. The President is limited to one seven-year term, although the Constitutional Court has ruled that terms served before the new constitution don't count. In practice constraints are weak: the Kurultai parties are generally loyal and the courts are not meaningfully independent of the executive.",
+ "executivePowers": [
+  "Appoint the Vice President with Kurultai consent, set the Vice President's duties and dismiss him",
+  "Nominate the Prime Minister for Kurultai consent and put forward other senior appointments that need its approval",
+  "Dissolve the Kurultai if it twice rejects the nominee for its chair (one source extends this to other key appointments; other grounds are unconfirmed)",
+  "Command the armed forces and direct the security services",
+  "Direct foreign policy, including summit diplomacy with Russia, China, the US and others",
+  "Issue presidential decrees, including creating commissions and advisory bodies (the scope under the new text has not been checked)",
+  "Appoint the National Bank governor",
+  "Direct the Presidential Administration and the Security Council",
+  "Control regional administration in practice through centrally controlled governors",
+  "Declare a state of emergency or martial law (a power under the previous constitution; the new text has not been checked)"
+ ],
+ "checks": [
+  "Kurultai consent: appointments including the Vice President, Prime Minister and Constitutional Court judges need approval from the 145-member chamber",
+  "Kurultai no-confidence vote against the government (exact threshold under the new constitution unverified); this targets the government, not the President",
+  "Term limit: one seven-year term, counted from the next presidential election under the Constitutional Court's 7 July 2026 ruling",
+  "Constitutional Court: formal constitutional review, though courts are not meaningfully independent of the executive",
+  "Removal from office: previously limited to treason or incapacity with very high thresholds; the new text has not been checked",
+  "Dissolution is conditional: the confirmed ground is the Kurultai twice rejecting the nominee for its chair, with other grounds unconfirmed",
+  "Presidential elections: next expected in 2029",
+  "Mass unrest is a practical constraint: in January 2022 it was suppressed by security forces, with CSTO troops deployed"
+ ],
+ "legislature": {
+  "name": "Kurultai",
+  "chambers": [
+   {
+    "name": "Kurultai (unicameral)",
+    "seats": 145,
+    "governmentSeats": 110,
+    "notes": "Elected 23 August 2026 from national party lists; reported turnout 74.08%. Adilet 110 (71.17% of the vote), Auyl 10, Respublica 9, Aq Zhol 8, OSDP 8. The government count is Adilet only, but the other four parties are generally loyal, including the OSDP in practice."
+   }
+  ],
+  "notes": "It replaced the Senate and Mazhilis under the 2026 constitution, with five-year terms and the next regular election around 2031. In late August it approved Prime Minister Bektenov by 137 in favour, 0 against and 7 abstentions. The identity of the Speaker and the Adilet leader is unconfirmed. Baytaq alleged electoral violations, then its leader said he had no confirmed evidence to question the result."
+ },
+ "nextElection": {
+  "kind": "Presidential",
+  "date": "2029",
+  "notes": "Expected in 2029; the old schedule was reportedly December 2028. No early date has been announced and Tokayev has not decided whether to run, though the Constitutional Court has cleared him to. The new seven-year term starts from this election. The next regular Kurultai election is due around 2031."
+ },
+ "factions": [
+  {
+   "name": "Presidential circle and administration",
+   "kind": "other",
+   "influence": 85,
+   "support": 80,
+   "notes": "The core of power, including Vice President Erlan Karin and Administration head Roman Sklyar. Analysts say Tokayev sidelines potential successors, and the Vice Presidency is seen as a possible succession tool."
+  },
+  {
+   "name": "Government and civil service",
+   "kind": "other",
+   "influence": 55,
+   "support": 75,
+   "notes": "Prime Minister Oljas Bektenov's cabinet, with First Deputy PM Nurlybek Nalibaev. It is implementing the new constitutional system, alongside a public administration reform commission under Sklyar."
+  },
+  {
+   "name": "Adilet (governing party)",
+   "kind": "party",
+   "influence": 55,
+   "support": 85,
+   "notes": "Dominant pro-president party that absorbed Amanat; holds 110 of 145 Kurultai seats."
+  },
+  {
+   "name": "Other Kurultai parties (Auyl, Respublica, Aq Zhol, OSDP)",
+   "kind": "legislature",
+   "influence": 15,
+   "support": 55,
+   "notes": "Hold 35 seats between them and are generally loyal, including the OSDP in practice."
+  },
+  {
+   "name": "Unregistered and genuine opposition",
+   "kind": "party",
+   "influence": 10,
+   "support": -70,
+   "notes": "Tightly restricted and outside the Kurultai."
+  },
+  {
+   "name": "Security services (KNB and Interior Ministry)",
+   "kind": "security",
+   "influence": 80,
+   "support": 75,
+   "notes": "Loyal since the 2022 purge of Nazarbayev-era figures."
+  },
+  {
+   "name": "Armed forces",
+   "kind": "military",
+   "influence": 35,
+   "support": 70,
+   "notes": "Under presidential control, with no independent political role."
+  },
+  {
+   "name": "Domestic business elite and former Nazarbayev-linked wealth",
+   "kind": "business",
+   "influence": 50,
+   "support": 30,
+   "notes": "Asset recovery has targeted Nazarbayev-linked wealth, so attitudes within the elite are likely mixed (the support score is an estimate)."
+  },
+  {
+   "name": "Foreign oil majors",
+   "kind": "foreign",
+   "influence": 65,
+   "support": 0,
+   "notes": "In legal disputes with the state. On Kashagan, about $12bn of cost claims were rejected as time-barred while about $8bn reportedly proceeds. Exxon links a proposed $80bn expansion to a settlement. Kazakhstan also won a Karachaganak arbitration ruling."
+  },
+  {
+   "name": "Oil-region workers and labour (notably Mangystau)",
+   "kind": "labor",
+   "influence": 45,
+   "support": -10,
+   "notes": "Official union federations are weak, but western oil regions are prone to labour unrest."
+  },
+  {
+   "name": "General public",
+   "kind": "public",
+   "influence": 55,
+   "support": 40,
+   "notes": "Reported trust in the President is high but likely inflated. High inflation and the VAT rise from 12% to 16% are pressure points; also watch the west, Almaty and sensitivities in the north. The support score is an estimate."
+  },
+  {
+   "name": "Official Muslim board (DUMK) and religious establishment",
+   "kind": "religious",
+   "influence": 20,
+   "support": 70,
+   "notes": "The state is secular; DUMK is loyal and unofficial Islam is restricted."
+  }
+ ],
+ "centralBank": {
+  "name": "National Bank of Kazakhstan",
+  "independent": false,
+  "policyRate": "15.75% (cut by 50 basis points on 23 October 2026)",
+  "notes": "The President appoints the governor, which limits independence in practice. The inflation target is 5%, against 9.2% inflation in October. The Bank saw little chance of another change this year, and its next decision is on 4 December. On 19 November the IMF advised considering a rate rise."
+ },
+ "military": {
+  "notes": "Under presidential control with no independent political role. About 71,000 armed forces personnel (2020) and military spending of 0.4% of GDP (2025). Kazakhstan is a CSTO member, and CSTO troops deployed during the January 2022 unrest. It has no nuclear weapons. On civil nuclear power, Rosatom is to lead the first plant; the latest status is unconfirmed.",
+  "nuclear": false
+ },
+ "memberships": [
+  "United Nations",
+  "Collective Security Treaty Organization (CSTO)",
+  "Eurasian Economic Union (EAEU)",
+  "Commonwealth of Independent States (CIS)",
+  "Shanghai Cooperation Organisation (SCO)",
+  "Organization of Turkic States",
+  "Organisation of Islamic Cooperation (OIC)",
+  "OSCE",
+  "World Trade Organization (WTO)",
+  "OPEC+ (participant, not an OPEC member)"
+ ],
+ "relations": [
+  {
+   "iso3": "RUS",
+   "name": "Russia",
+   "score": 55,
+   "note": "Formal ally and key trade and transit partner, with Tokayev in Moscow on 25–26 November (outcomes not in the notes); Kazakhstan has not recognised Russia's annexations in Ukraine."
+  },
+  {
+   "iso3": "CHN",
+   "name": "China",
+   "score": 65,
+   "note": "Major trade, investment and pipeline partner."
+  },
+  {
+   "iso3": "USA",
+   "name": "United States",
+   "score": 50,
+   "note": "Ties cover energy and critical minerals, and talks on direct flights and aviation security are advancing."
+  },
+  {
+   "iso3": "UZB",
+   "name": "Uzbekistan",
+   "score": 65,
+   "note": "The two have just opened an upgraded Zhibek Zholy border checkpoint designed to handle 100,000 people a day."
+  },
+  {
+   "iso3": "TUR",
+   "name": "Turkey",
+   "score": 65,
+   "note": "Partner in energy, the Middle Corridor trade route and the Organization of Turkic States."
+  },
+  {
+   "iso3": "KGZ",
+   "name": "Kyrgyzstan",
+   "score": 55,
+   "note": "Central Asian neighbour and partner in the EAEU and CSTO."
+  },
+  {
+   "iso3": "TJK",
+   "name": "Tajikistan",
+   "score": 45,
+   "note": "Central Asian partner in the CSTO and SCO."
+  },
+  {
+   "iso3": "TKM",
+   "name": "Turkmenistan",
+   "score": 40,
+   "note": "Neighbour on the Caspian; the notes report no current developments."
+  },
+  {
+   "iso3": "AZE",
+   "name": "Azerbaijan",
+   "score": 55,
+   "note": "Caspian and Turkic-state partner located on the Middle Corridor route."
+  },
+  {
+   "iso3": "UKR",
+   "name": "Ukraine",
+   "score": -5,
+   "note": "Friction over attacks affecting CPC oil exports, which Kazakhstan has protested."
+  },
+  {
+   "iso3": "DEU",
+   "name": "Germany",
+   "score": 45,
+   "note": "Key EU partner within ties covering energy, critical minerals and the Middle Corridor."
+  },
+  {
+   "iso3": "FRA",
+   "name": "France",
+   "score": 45,
+   "note": "Key EU partner with interests in energy and critical minerals."
+  },
+  {
+   "iso3": "ITA",
+   "name": "Italy",
+   "score": 45,
+   "note": "Important energy partner, with Italy's Eni active in Kazakh oil and gas, where the state has disputes with foreign operators."
+  },
+  {
+   "iso3": "GBR",
+   "name": "United Kingdom",
+   "score": 35,
+   "note": "Investment and energy partner, with UK-based Shell involved in major Kazakh oil and gas projects."
+  },
+  {
+   "iso3": "JPN",
+   "name": "Japan",
+   "score": 40,
+   "note": "Economic partner; the notes report no current developments."
+  },
+  {
+   "iso3": "KOR",
+   "name": "South Korea",
+   "score": 40,
+   "note": "Economic partner; the notes report no current developments."
+  },
+  {
+   "iso3": "IND",
+   "name": "India",
+   "score": 35,
+   "note": "Fellow SCO member; the notes report no current developments."
+  },
+  {
+   "iso3": "IRN",
+   "name": "Iran",
+   "score": 20,
+   "note": "Caspian neighbour and fellow SCO member; the notes report no current developments."
+  },
+  {
+   "iso3": "ARE",
+   "name": "United Arab Emirates",
+   "score": 45,
+   "note": "Gulf economic partner; the notes report no current developments."
+  },
+  {
+   "iso3": "ISR",
+   "name": "Israel",
+   "score": 35,
+   "note": "Kazakhstan announced in November 2025 that it would join the Abraham Accords."
+  },
+  {
+   "iso3": "AFG",
+   "name": "Afghanistan",
+   "score": 5,
+   "note": "Regional security and trade concern; the notes report no current developments."
+  }
+ ],
+ "currentAgenda": [
+  "Put the new constitutional system into operation, including through the public administration reform commission under Sklyar",
+  "Stand up the new November bodies on construction spending, long-term strategy (including a 33-member development advisory panel) and women and family policy",
+  "Conduct the 25–26 November Moscow visit, with an AI conference and talks with Putin",
+  "Promote infrastructure investment and the People's Construction programme",
+  "Advance digital and AI projects, including Alatau City, the 'Data Center Valley' and the Aitu national messaging platform",
+  "Seek a higher OPEC+ capacity assessment",
+  "Manage disputes and arbitration with foreign oil majors over Kashagan and Karachaganak",
+  "Develop the Middle Corridor and ties with the US, EU, China and Turkey on energy and critical minerals"
+ ],
+ "keyIssues": [
+  "Oil export disruption: unstable loading at the CPC terminal on Russia's Black Sea coast cut oil and condensate output to 1.74m barrels a day on 24 November, 17% below the November average",
+  "Exposure to drone attacks on export infrastructure and reliance on Russian transit, including the Atyrau–Samara line, which stopped on 2 November and resumed the next day",
+  "Oil output constraints: the 2026 target was reportedly cut from 98 to 96 million tonnes (may be outdated), and the November–December OPEC+ quota is 1.628m barrels a day",
+  "High inflation (9.2% in October against a 5% target) and cost-of-living pressure after the VAT rise from 12% to 16%",
+  "Monetary policy tension ahead of the 4 December rate decision, after the IMF advised considering a rise",
+  "Unresolved Kashagan claims (about $8bn reportedly proceeding) and the linked $80bn expansion proposed by Exxon",
+  "Succession and Tokayev's undecided candidacy for the presidential election expected in 2029",
+  "Balancing Russia against China, the West and Ukraine-related pressures, including scrutiny of re-exports to Russia",
+  "Claims of a data leak involving 16.6 million people, now under investigation",
+  "Risk of unrest in the western oil regions and Almaty, and sensitivities in the north"
+ ],
+ "approval": {
+  "value": 85.7,
+  "source": "Democracy Institute survey. It measures trust in the President rather than job approval and is likely inflated. The Kazakhstan Institute for Public Development reported 86.9% for Q2 2026. No clearly independent 2026 poll was found.",
+  "date": "Surveyed 20 July–6 August 2026"
+ },
+ "economyEstimates": [],
+ "iso3": "KAZ",
+ "asOf": "2026-11-26T10:11:42.178Z",
+ "sources": [
+  {
+   "title": "IFES Election Guide",
+   "url": "https://www.electionguide.org/elections/id/5160/"
+  },
+  {
+   "title": "2026 Kazakh legislative election",
+   "url": "https://en.wikipedia.org/wiki/2026_Kazakh_legislative_election"
+  },
+  {
+   "title": "Kazakhstan's First Kurultai Under a New Constitution",
+   "url": "https://centralasiacaucasusinstitute.substack.com/p/kazakhstans-first-kurultai-under"
+  },
+  {
+   "title": "Kazakhstan’s government steps down as newly elected Kurultai holds first session",
+   "url": "https://www.euronews.com/2026/08/29/kazakhstans-government-steps-down-as-newly-elected-kurultai-holds-first-session"
+  },
+  {
+   "title": "Kurultai (Kazakhstan)",
+   "url": "https://en.wikipedia.org/wiki/Kurultai_(Kazakhstan)"
+  },
+  {
+   "title": "8th Parliament of Kazakhstan",
+   "url": "https://en.wikipedia.org/wiki/8th_Parliament_of_Kazakhstan"
+  },
+  {
+   "title": "Final Results Give Adilet 110 Seats in Kazakhstan’s Kurultai - The Times Of Central Asia",
+   "url": "https://timesca.com/kazakhstan-kurultai-election-adilet-wins-71-percent/"
+  },
+  {
+   "title": "Constituency No. 1 (Kazakhstan)",
+   "url": "https://en.wikipedia.org/wiki/Constituency_No._1_(Kazakhstan)"
+  },
+  {
+   "title": "2023 Almaty City M%C3%A4slihat election",
+   "url": "https://en.wikipedia.org/wiki/2023_Almaty_City_M%C3%A4slihat_election"
+  },
+  {
+   "title": "Kassym-Jomart Tokayev",
+   "url": "https://en.wikipedia.org/wiki/Kassym-Jomart_Tokayev"
+  },
+  {
+   "title": "Roman Sklyar",
+   "url": "https://en.wikipedia.org/wiki/Roman_Sklyar"
+  },
+  {
+   "title": "Mukhtar Tleuberdi",
+   "url": "https://en.wikipedia.org/wiki/Mukhtar_Tleuberdi"
+  },
+  {
+   "title": "Aida Balaeva",
+   "url": "https://en.wikipedia.org/wiki/Aida_Balaeva"
+  },
+  {
+   "title": "Ermek K%C3%B6%C5%9Ferbaev",
+   "url": "https://en.wikipedia.org/wiki/Ermek_K%C3%B6%C5%9Ferbaev"
+  },
+  {
+   "title": "Nurlybek Nalibaev",
+   "url": "https://en.wikipedia.org/wiki/Nurlybek_Nalibaev"
+  },
+  {
+   "title": "Bektenov Government",
+   "url": "https://en.wikipedia.org/wiki/Bektenov_Government"
+  },
+  {
+   "title": "Kazakhstan Vice President and Prime Minister Approved by Parliament - The Times Of Central Asia",
+   "url": "https://timesca.com/kazakhstan-vice-president-prime-minister-approved/"
+  },
+  {
+   "title": "%C3%84lihan Smaiylov",
+   "url": "https://en.wikipedia.org/wiki/%C3%84lihan_Smaiylov"
+  },
+  {
+   "title": "Kazakhstan Today",
+   "url": "https://www.kt.kz/eng"
+  },
+  {
+   "title": "Asqar Omarov",
+   "url": "https://en.wikipedia.org/wiki/Asqar_Omarov"
+  },
+  {
+   "title": "Tengrinews.kz - the main news portal of Kazakhstan",
+   "url": "https://en.tengrinews.kz/"
+  },
+  {
+   "title": "Kazakhstan's Tokayev to visit Russia, meet Putin on November 25-26 - Trend.Az",
+   "url": "https://www.trend.az/casia/kazakhstan/4250587.html"
+  },
+  {
+   "title": "Kassym-Jomart Tokayev news",
+   "url": "https://www.newsnow.co.uk/h/World+News/Asia/Kazakhstan/Kassym-Jomart+Tokayev"
+  },
+  {
+   "title": "Kazakhstan",
+   "url": "https://www.aljazeera.com/where/kazakhstan/"
+  },
+  {
+   "title": "Kazakhstan sets up commission to oversee public administration reform - Trend.Az",
+   "url": "https://www.trend.az/casia/kazakhstan/4250798.html"
+  },
+  {
+   "title": "President Tokayev approves new commission to overhaul public administration",
+   "url": "https://qazinform.com/news/president-tokayev-greenlights-new-commission-to-overhaul-public-administration-92b677"
+  },
+  {
+   "title": "Kassym-Jomart Tokayev arrives in Moscow to attend AI Journey 2026 international conference",
+   "url": "https://qazinform.com/news/kassym-jomart-tokayev-arrives-in-moscow-to-attend-ai-journey-2026-international-conference-f5cde7"
+  },
+  {
+   "title": "Kazakhstan: New Constitution Adopted Following Nationwide Referendum",
+   "url": "https://www.loc.gov/item/global-legal-monitor/2026-05-27/kazakhstan-new-constitution-adopted-following-nationwide-referendum"
+  },
+  {
+   "title": "Kazakhstan 2026 Constitution - Constitute",
+   "url": "https://www.constituteproject.org/constitution/Kazakhstan_2026"
+  },
+  {
+   "title": "National Kurultai",
+   "url": "https://en.wikipedia.org/wiki/National_Kurultai"
+  },
+  {
+   "title": "Kazakh presidential line of succession",
+   "url": "https://en.wikipedia.org/wiki/Kazakh_presidential_line_of_succession"
+  },
+  {
+   "title": "Constitution of Kazakhstan",
+   "url": "https://en.wikipedia.org/wiki/Constitution_of_Kazakhstan"
+  },
+  {
+   "title": "Constitution of the Republic of Kazakhstan - \"Adilet\" LIS",
+   "url": "https://adilet.zan.kz/eng/docs/K2600000000"
+  },
+  {
+   "title": "Parliament of Kazakhstan",
+   "url": "https://en.wikipedia.org/wiki/Parliament_of_Kazakhstan"
+  },
+  {
+   "title": "Politics of Kazakhstan",
+   "url": "https://en.wikipedia.org/wiki/Politics_of_Kazakhstan"
+  },
+  {
+   "title": "Kazakhstan’s New Constitution Takes Effect: Here’s What Changes - The Astana Times",
+   "url": "https://astanatimes.com/2026/07/kazakhstans-new-constitution-takes-effect-heres-what-changes/"
+  },
+  {
+   "title": "What’s Behind Kazakhstan’s Purges and Proposed Parliamentary Reforms?",
+   "url": "https://carnegieendowment.org/russia-eurasia/politika/2025/11/kazakhstan-parliamentary-reform"
+  },
+  {
+   "title": "bne IntelliNews - Is Kazakhstan’s Tokayev planning to rule 'forever'?",
+   "url": "https://www.intellinews.com/is-kazakhstan-s-tokayev-planning-to-rule-forever-458363/"
+  },
+  {
+   "title": "From Reform to Control: Kassym-Jomart Tokayev’s New Kazakhstan - The National Interest",
+   "url": "https://nationalinterest.org/blog/silk-road-rivalries/from-reform-to-control-kassym-jomart-tokayevs-new-kazakhstan"
+  },
+  {
+   "title": "Kazakhstan Court Ruling Clears Legal Path for Tokayev to Seek Another Term - The Times Of Central Asia",
+   "url": "https://timesca.com/kazakhstan-court-ruling-clears-legal-path-for-tokayev-to-seek-another-term/"
+  }
+ ],
+ "model": "claude-sonnet-5-5 (Claude plan)",
+ "costUsd": 0
+}

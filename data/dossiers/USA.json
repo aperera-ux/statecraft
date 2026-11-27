@@ -1,0 +1,494 @@
+{
+ "officialName": "United States of America",
+ "playerRole": {
+  "title": "President of the United States",
+  "currentHolder": "Donald Trump",
+  "party": "Republican Party",
+  "inOfficeSince": "2025-01-20",
+  "howChosen": "Elected through the Electoral College for a four-year term. Won the November 2024 election 312–226. This is his second term, and the 22nd Amendment bars him from being elected again."
+ },
+ "headOfState": "President Donald Trump, who is also head of government. The Vice President is JD Vance.",
+ "systemType": "Federal presidential constitutional republic with separation of powers",
+ "constitution": "The 1787 Constitution vests executive power in the President, who is commander in chief, executes federal law and directs the executive branch without depending on the legislature's confidence. The President can act quickly through executive orders, military command and emergency powers delegated by statute, but these must rest on constitutional or statutory authority. Congress controls spending and taxation, holds the power to declare war, and can remove the President only through House impeachment and a two-thirds Senate conviction. Treaties and major appointments need Senate approval. Federal courts can strike down executive actions, as the Supreme Court did with the blanket emergency tariffs in February 2026 despite its 6–3 conservative majority. States hold significant powers of their own, and the 22nd Amendment limits a President to two elected terms.",
+ "executivePowers": [
+  "Command the armed forces and direct military operations, subject to the War Powers Resolution and congressional funding",
+  "Issue executive orders and memoranda within constitutional and statutory authority",
+  "Veto legislation, subject to a two-thirds override in both chambers",
+  "Grant pardons and reprieves for federal offences, except in cases of impeachment",
+  "Declare national emergencies and use the powers delegated by statute under the National Emergencies Act",
+  "Invoke the Insurrection Act under its statutory conditions",
+  "Conduct diplomacy, negotiate with foreign governments and negotiate treaties, which need Senate consent to be ratified",
+  "Nominate judges, cabinet members and senior officials, with Senate confirmation required",
+  "Direct federal departments and law enforcement priorities in executing the laws",
+  "Impose or propose tariffs and sanctions where statutes delegate that authority, such as the Section 301 process"
+ ],
+ "checks": [
+  "Impeachment and removal: a House majority impeaches and a two-thirds Senate vote convicts. There is no no-confidence vote. Trump was impeached twice in his first term and acquitted both times",
+  "Veto override: two-thirds of both the House and Senate. The incoming Democratic majorities fall short of this alone",
+  "Power of the purse: Congress must pass appropriations and debt-limit changes. The current stopgap expires December 11, 2026",
+  "War powers: only Congress can declare war, and the War Powers Resolution sets a 60-day limit on unauthorised hostilities",
+  "Senate advice and consent: nominations need Senate confirmation, and treaties need a two-thirds vote",
+  "Judicial review: federal courts and the Supreme Court can block actions. Examples are the February 2026 ruling against blanket emergency tariffs and a June 30 ruling reportedly voiding the birthright-citizenship order",
+  "Congressional oversight and investigations, which will be led by Democratic majorities in both chambers from January 3, 2027",
+  "Term limit: the 22nd Amendment bars Trump from being elected again",
+  "Federalism: states run elections and can sue the federal government, and Democratic-led states litigate often"
+ ],
+ "legislature": {
+  "name": "United States Congress",
+  "chambers": [
+   {
+    "name": "Senate",
+    "seats": 100,
+    "governmentSeats": 53,
+    "notes": "Current Congress (until January 3, 2027): Republicans hold it 53–47. Democrats won the next Senate, reported as 56–44 after Peltola's Alaska win was reported on November 17. How independents are counted in that figure was not checked. John Thune is the current Majority Leader."
+   },
+   {
+    "name": "House of Representatives",
+    "seats": 435,
+    "governmentSeats": 218,
+    "notes": "Republicans control the current House until January 3, 2027. Their exact seat count was not confirmed, so 218 is only a placeholder at the majority threshold. Democrats won the next House with about 258–259 seats. One tracker showed 258–173 with 4 races uncalled, so this is not final. Speaker Mike Johnson's role is from background knowledge."
+   }
+  ],
+  "notes": "This is the lame-duck session, with adjournment targeted for December 18. Democrats take both chambers on January 3, 2027. They lack two-thirds in either, so they need Republican votes to convict or override. Both parties have picked leaders for the new Congress, but the names are not confirmed here. On about November 10, the House voted 211–204 to send Rep. Massie's Hegseth impeachment resolution to committee, which killed it. Only Massie joined Democrats."
+ },
+ "nextElection": {
+  "kind": "Presidential, full House and about one third of the Senate",
+  "date": "2028-11-07",
+  "notes": "Trump cannot be elected again. The last election was the November 3, 2026 midterms, in which Democrats won both chambers."
+ },
+ "factions": [
+  {
+   "name": "Republican Party and congressional Republicans",
+   "kind": "party",
+   "influence": 85,
+   "support": 65,
+   "notes": "The governing party is mostly loyal, but there are cracks. It controls Congress until January 3, 2027, then becomes the minority in both chambers. It remains essential for blocking Senate conviction and veto overrides. Retiring Sen. Tillis has said he has no confidence in Defense Secretary Hegseth. Republicans have discussed pairing Iran war funds with up to $10B for states that adopt stricter voting rules."
+  },
+  {
+   "name": "Democratic Party and incoming congressional majorities",
+   "kind": "legislature",
+   "influence": 80,
+   "support": -80,
+   "notes": "The hostile opposition won both chambers. Some Democrats want the Iran war ended before a final funding deal, and progressives are open to further impeachments."
+  },
+  {
+   "name": "Federal judiciary and Supreme Court",
+   "kind": "judiciary",
+   "influence": 80,
+   "support": 15,
+   "notes": "The Supreme Court has a 6–3 conservative majority with a mixed record for the administration. It struck down the blanket tariffs and reportedly voided the birthright-citizenship order. On November 2 it rejected a bid to set aside about 20,000 California ballots. It let Big Bend wall construction resume and will hear the asylum-suspension case."
+  },
+  {
+   "name": "Armed forces and Pentagon",
+   "kind": "military",
+   "influence": 70,
+   "support": 20,
+   "notes": "Under civilian control and formally nonpartisan. It is engaged in the Iran war, and Secretary Hegseth faces oversight fights. Internal sentiment and current domestic deployments were not researched, so the support score is a rough judgement."
+  },
+  {
+   "name": "Intelligence and federal law enforcement",
+   "kind": "security",
+   "influence": 50,
+   "support": 15,
+   "notes": "Current sentiment was not researched, so the scores are rough judgements. FISA Section 702 authority has lapsed."
+  },
+  {
+   "name": "Business and financial markets",
+   "kind": "business",
+   "influence": 75,
+   "support": 15,
+   "notes": "A November 24 report cites Trump's intervention in an Nvidia CEO dispute as evidence of his continuing clout. Details and broader business sentiment were not researched. Proposed new tariffs and rate expectations are possible friction points. The support score is a rough judgement."
+  },
+  {
+   "name": "Organised labour",
+   "kind": "labor",
+   "influence": 40,
+   "support": -30,
+   "notes": "Based on background knowledge: most major unions lean Democratic, with a divided rank and file. Current positions were not researched."
+  },
+  {
+   "name": "White evangelicals and religious conservatives",
+   "kind": "religious",
+   "influence": 55,
+   "support": 65,
+   "notes": "Based on background knowledge, white evangelicals are a core Trump base. Current sentiment was not researched."
+  },
+  {
+   "name": "General public and electorate",
+   "kind": "public",
+   "influence": 75,
+   "support": -35,
+   "notes": "Approval is low: 29–35% in recent individual polls and about 36–38% in averages. Reuters/Ipsos reported 32%, near his career low of 31%. Voters gave Democrats both chambers in the midterms."
+  },
+  {
+   "name": "State governments, especially Democratic-led states",
+   "kind": "ethnic_regional",
+   "influence": 55,
+   "support": -30,
+   "notes": "Based on background knowledge, Democratic-led states litigate often against the administration. The score is a rough net judgement across all states, and current state positions were not researched."
+  },
+  {
+   "name": "Federal Reserve",
+   "kind": "other",
+   "influence": 70,
+   "support": -5,
+   "notes": "Legally independent but under political pressure. Under Chair Kevin Warsh, it raised rates in September and held them on October 28."
+  }
+ ],
+ "centralBank": {
+  "name": "Federal Reserve System",
+  "independent": true,
+  "policyRate": "3.75–4.00% (federal funds target range, held October 28, 2026)",
+  "notes": "Legally independent, though under political pressure. The chair is Kevin Warsh. The October hold followed a September hike and passed 10–2, with Cook and Hammack wanting another quarter-point increase. After that meeting, futures priced an 82.6% chance of a December hike, a figure that may be out of date."
+ },
+ "military": {
+  "notes": "A nuclear-armed power under civilian control, with the President as commander in chief. The snapshot shows military spending of 3.1% of GDP (2025) and about 1.4M personnel (2020). The Iran war is ongoing: the April 7 truce and June interim deal failed, fighting resumed in July, and there were new US strikes just before the election. A $1.5T defense request is pending, and full passage looks very unlikely. US forces captured Maduro in January 2026, and a fuel blockade of Cuba has been in place since January. Current domestic deployments and Insurrection Act status were not checked.",
+  "nuclear": true
+ },
+ "memberships": [
+  "NATO",
+  "United Nations (permanent member of the Security Council)",
+  "G7",
+  "G20 (December 2026 summit in Miami)",
+  "APEC",
+  "USMCA",
+  "AUKUS",
+  "Quad",
+  "Mutual defense treaty with Japan",
+  "Mutual defense treaty with South Korea"
+ ],
+ "relations": [
+  {
+   "iso3": "CHN",
+   "name": "China",
+   "score": -35,
+   "note": "Xi and Trump met in Shenzhen in mid-November. The US then proposed Section 301 tariffs of up to 20%; the truce expires January 10, and China's response has been muted."
+  },
+  {
+   "iso3": "IRN",
+   "name": "Iran",
+   "score": -95,
+   "note": "The war resumed in July and there is no ceasefire deal. Iran demands an end to the blockade and sanctions among other conditions; Qatar and Pakistan are mediating."
+  },
+  {
+   "iso3": "RUS",
+   "name": "Russia",
+   "score": -35,
+   "note": "The US is mediating on Ukraine. Russia said on November 25 it would resume talks, with no date set. Current sanctions were not checked."
+  },
+  {
+   "iso3": "UKR",
+   "name": "Ukraine",
+   "score": 40,
+   "note": "The war continues. At US-mediated talks, Ukraine proposed freezing the front, while Russia demands all of Donetsk."
+  },
+  {
+   "iso3": "CAN",
+   "name": "Canada",
+   "score": 25,
+   "note": "Trade talks collapsed on August 22, with one unconfirmed report of 50% tariffs on about $20B of goods. A Pentagon criticism of Canadian defense spending has also drawn a rebuke."
+  },
+  {
+   "iso3": "MEX",
+   "name": "Mexico",
+   "score": 25,
+   "note": "USMCA remains in force under annual reviews, and compliant goods are largely exempt from tariffs. A tariff decision was awaited, and a CIA-linked prosecutor case is causing friction."
+  },
+  {
+   "iso3": "CUB",
+   "name": "Cuba",
+   "score": -85,
+   "note": "A US fuel blockade has been in place since January, with secondary sanctions. Cuba reports outages of more than 20 hours, and WHO has urged lifting the blockade."
+  },
+  {
+   "iso3": "VEN",
+   "name": "Venezuela",
+   "score": -30,
+   "note": "US forces captured Maduro in January 2026. The current state of relations is unknown, so the score is provisional."
+  },
+  {
+   "iso3": "DNK",
+   "name": "Denmark",
+   "score": 25,
+   "note": "A NATO ally strained by Trump's claim to Greenland, which Europe rejected. The current status is unknown."
+  },
+  {
+   "iso3": "GBR",
+   "name": "United Kingdom",
+   "score": 70,
+   "note": "A NATO and AUKUS ally. Current bilateral developments were not researched."
+  },
+  {
+   "iso3": "FRA",
+   "name": "France",
+   "score": 45,
+   "note": "A NATO ally covered by the EU's rejection of the proposed US tariffs. Bilateral developments were not researched."
+  },
+  {
+   "iso3": "DEU",
+   "name": "Germany",
+   "score": 45,
+   "note": "A NATO ally covered by the EU's rejection of the proposed US tariffs. Bilateral developments were not researched."
+  },
+  {
+   "iso3": "POL",
+   "name": "Poland",
+   "score": 60,
+   "note": "A NATO ally and EU member. Current bilateral developments were not researched."
+  },
+  {
+   "iso3": "JPN",
+   "name": "Japan",
+   "score": 75,
+   "note": "A treaty ally and Quad partner. Current bilateral developments were not researched."
+  },
+  {
+   "iso3": "KOR",
+   "name": "South Korea",
+   "score": 70,
+   "note": "A treaty ally. Current bilateral developments were not researched."
+  },
+  {
+   "iso3": "AUS",
+   "name": "Australia",
+   "score": 70,
+   "note": "An AUKUS and Quad ally. The US says Australia's Digital Duty of Care law could lead to censorship of lawful speech."
+  },
+  {
+   "iso3": "IND",
+   "name": "India",
+   "score": 35,
+   "note": "A Quad partner. Current bilateral developments were not researched."
+  },
+  {
+   "iso3": "ISR",
+   "name": "Israel",
+   "score": 75,
+   "note": "A close security partner based on background knowledge. Current developments were not researched."
+  },
+  {
+   "iso3": "SAU",
+   "name": "Saudi Arabia",
+   "score": 45,
+   "note": "A long-standing Gulf security and energy partner based on background knowledge. Current developments were not researched."
+  },
+  {
+   "iso3": "QAT",
+   "name": "Qatar",
+   "score": 55,
+   "note": "Mediating between the US and Iran."
+  },
+  {
+   "iso3": "PAK",
+   "name": "Pakistan",
+   "score": 30,
+   "note": "Mediating between the US and Iran."
+  },
+  {
+   "iso3": "SGP",
+   "name": "Singapore",
+   "score": 45,
+   "note": "The US Treasury is pressing it on compliance with Iran sanctions."
+  },
+  {
+   "iso3": "MYS",
+   "name": "Malaysia",
+   "score": 15,
+   "note": "The US Treasury is pressing it on compliance with Iran sanctions."
+  }
+ ],
+ "currentAgenda": [
+  "Pass government funding before the stopgap expires on December 11, with adjournment targeted for December 18",
+  "Deal with the pending $1.5T defense request, whose full passage looks very unlikely, and Iran war funding, which Republicans have discussed pairing with up to $10B for states adopting stricter voting rules",
+  "Address a possible debt-limit increase and the lapsed farm bill and FISA 702 authority",
+  "Decide the next move on the Iran war; Trump says he may wait until 2027",
+  "Advance the proposed Section 301 tariffs on China, the EU and 12 others (effective January at the earliest), with the China truce expiring January 10",
+  "Prepare for the December G20 in Miami, where another meeting with Xi is expected",
+  "Continue US mediation between Russia and Ukraine",
+  "Manage USMCA annual reviews and trade disputes with Canada and Mexico"
+ ],
+ "keyIssues": [
+  "Divided government from January 3, 2027: Democratic majorities in both chambers bring oversight, funding leverage and possible impeachment efforts",
+  "Iran war with no ceasefire deal; whether the Strait of Hormuz is open is disputed",
+  "Low presidential approval, near career lows in some polls",
+  "Inflation above target: PCE up 3.8% and core PCE up 3.3% year on year in October (secondary tracker), with markets having expected a possible December rate hike",
+  "Large deficits: CBO put the FY2026 deficit at $2.0T, up about $217B, and the October 2026 deficit at an estimated $409B",
+  "Growth and jobs: Q3 GDP was reported at 3.4% annualized in the advance estimate and 4.3% in the second (revision unverified), with October unemployment at 4.1%",
+  "Trade conflict: the EU has rejected the premise of the proposed tariffs, and the China truce deadline is approaching",
+  "Oversight fights over Defense Secretary Hegseth, with some Republican discontent",
+  "Legal battles over asylum, immigration and other executive actions, plus a renewed court request over the White House ballroom",
+  "Cuba's humanitarian crisis under the US fuel blockade and international pressure to lift it"
+ ],
+ "approval": {
+  "value": 35,
+  "source": "Economist/YouGov, registered voters: 35% approve, 63% disapprove. Other recent readings are Reuters/Ipsos at 32% (reported November 16), American Research Group at 29% approve and 68% disapprove, and averages of about 36–38%.",
+  "date": "2026-11-23"
+ },
+ "economyEstimates": [],
+ "iso3": "USA",
+ "asOf": "2026-11-26T09:39:33.837Z",
+ "sources": [
+  {
+   "title": "U.S. House Elections 2026 Live Results: Democrats Win Control",
+   "url": "https://www.nbcnews.com/politics/2026-elections/house-results"
+  },
+  {
+   "title": "U.S. Senate Election 2026 Live Results: Democrats Win Majority",
+   "url": "https://www.nbcnews.com/politics/2026-elections/senate-results"
+  },
+  {
+   "title": "Final 2026 midterm election results: Democrats flip another seat to expand their historic House majority. What they can and can't do next.",
+   "url": "https://www.yahoo.com/news/politics/article/final-2026-midterm-election-results-democrats-reach-258-house-seats-their-most-since-1992-as-foxx-concedes-in-north-carolina-what-they-can-and-cant-do-next-182515399.html"
+  },
+  {
+   "title": "2026 United States House of Representatives elections",
+   "url": "https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections"
+  },
+  {
+   "title": "2026 Minnesota Senate election",
+   "url": "https://en.wikipedia.org/wiki/2026_Minnesota_Senate_election"
+  },
+  {
+   "title": "2026 Idaho Senate election",
+   "url": "https://en.wikipedia.org/wiki/2026_Idaho_Senate_election"
+  },
+  {
+   "title": "2026 Utah Senate election",
+   "url": "https://en.wikipedia.org/wiki/2026_Utah_Senate_election"
+  },
+  {
+   "title": "2026 Election Results Map: Every Race by State",
+   "url": "https://watch.vote/midterms/2026"
+  },
+  {
+   "title": "2026 Election Results: Democrats Win Both Chambers",
+   "url": "https://www.congresscountdown.com/elections/2026"
+  },
+  {
+   "title": "Trump’s Approval at 29%",
+   "url": "https://politicalwire.com/2026/11/23/trumps-approval-at-29"
+  },
+  {
+   "title": "Opinion polling on the second Trump presidency",
+   "url": "https://en.wikipedia.org/wiki/Opinion_polling_on_the_second_Trump_presidency"
+  },
+  {
+   "title": "Donald Trump Approval Rating, November 2026",
+   "url": "https://www.poliwave.com/us/approval/donald-trump"
+  },
+  {
+   "title": "Trump approval rating remains near career low in recent polls",
+   "url": "https://www.yahoo.com/news/politics/articles/trump-approval-rating-remains-near-102455619.html"
+  },
+  {
+   "title": "Trump Approval Rating Today: 38% Approve (November 2026)",
+   "url": "https://trumpinsight.com/trump-approval-rating"
+  },
+  {
+   "title": "Trump Approval Rating 2026 — Monthly Tracker & Historical ...",
+   "url": "https://uspollingdata.com/polls/trump-approval/"
+  },
+  {
+   "title": "Opinion Today",
+   "url": "https://opiniontoday.substack.com/p/251130"
+  },
+  {
+   "title": "Print Print    Close Close",
+   "url": "https://www-ak-ms.foxnews.com/politics/fox-news-poll-donald-trump-starts-2026-44-approval.print"
+  },
+  {
+   "title": "Donald Trump’s disapproval rating jumps to 58 percent: Poll",
+   "url": "https://www.aljazeera.com/news/2025/11/13/donald-trumps-disapproval-rating-jumps-to-58-percent-poll"
+  },
+  {
+   "title": "February 2025 National Political Survey – Summary Analysis",
+   "url": "https://quantus.substack.com/p/february-2025-national-political"
+  },
+  {
+   "title": "Transcript of Chairman Warsh's Press Conference -- October 28, 2026",
+   "url": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261028.pdf"
+  },
+  {
+   "title": "October FOMC: Federal Reserves holds rates steady ahead of election",
+   "url": "https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-october-28-2026"
+  },
+  {
+   "title": "Fed rate decision October 2026",
+   "url": "https://www.cnbc.com/2026/10/28/fed-meeting-today-live-updates.html"
+  },
+  {
+   "title": "Kevin Warsh Vows ‘No Ifs, Ands or Buts’ on Delivering Price Stability as Fed Holds Rates in October",
+   "url": "https://www.chase.com/personal/investments/learning-and-insights/article/kevin-warsh-october-2026-federal-reserve-holds-rates-vows-to-deliver-price-stability"
+  },
+  {
+   "title": "October Fed Meeting: Updates and Commentary",
+   "url": "https://www.kiplinger.com/investing/live/fed-meeting-updates-and-commentary-october-2026"
+  },
+  {
+   "title": "Rate decision live: Interest rates held steady in split vote, Warsh says politics played 'no role' ahead of midterm elections",
+   "url": "https://finance.yahoo.com/economy/policy/live/fed-meeting-live-updates-interest-rates-held-steady-in-split-vote-warsh-says-politics-played-no-role-ahead-of-midterm-elections-191946928.html"
+  },
+  {
+   "title": "Here are five key takeaways from the Fed rate decision and Warsh news conference",
+   "url": "https://www.cnbc.com/2026/10/28/fed-rate-decision-warsh-takeaways.html"
+  },
+  {
+   "title": "Fed keeps interest rates unchanged, but two officials dissented in favor of a rate hike",
+   "url": "https://www.cnn.com/2026/10/28/business/live-news/federal-reserve-interest-rate-october"
+  },
+  {
+   "title": "Fed Rate Decision October 2026: Hike or Hold on 28 Oct?",
+   "url": "https://admiralmarkets.com/analytics/traders-blog/fed-rate-decision-october-2026"
+  },
+  {
+   "title": "FOMC October 2026 Results: Fed Holds Rates, Dissents Emerge",
+   "url": "https://www.bydfi.com/market-intelligence/article/fomc-october-2026-results-1/1356"
+  },
+  {
+   "title": "Democrats’ Power in the Lame-Duck Session - The American Prospect",
+   "url": "https://prospect.org/2026/11/05/democrats-power-in-the-lame-duck-session/"
+  },
+  {
+   "title": "Lame-Duck Session Begins",
+   "url": "https://www.washington.edu/federalrelations/2026/11/09/lame-duck-session-begins/"
+  },
+  {
+   "title": "GOP ‘lame duck’ Congress needs to quack",
+   "url": "https://www.washingtontimes.com/news/2026/nov/19/gop-lame-duck-congress-needs-quack/"
+  },
+  {
+   "title": "Trump is set to redefine the lame duck presidency",
+   "url": "https://www.chathamhouse.org/2026/11/trump-set-redefine-lame-duck-presidency"
+  },
+  {
+   "title": "What happens now that Democrats won Congress? Trump to become lame duck president",
+   "url": "https://www.newsnationnow.com/politics/2026-midterm-elections/democrat-republican-house-senate-trump-elections/"
+  },
+  {
+   "title": "Trump rewrites the lame-duck rules with flex on Nvidia CEO - The Japan Times",
+   "url": "https://www.japantimes.co.jp/news/2026/11/24/world/trump-lame-duck-nvidia-ceo/"
+  },
+  {
+   "title": "The 2026 Lame-Duck Session: What Congress Still Has to Pass After the Midterms - No Labels",
+   "url": "https://nolabels.org/the-latest/the-2026-lame-duck-session-what-congress-still-has-to-pass-after-the-midterms/"
+  },
+  {
+   "title": "critical battles loom congress looks avoid crippling shutdown crisis next president",
+   "url": "https://noticias.foxnews.com/politics/critical-battles-loom-congress-looks-avoid-crippling-shutdown-crisis-next-president"
+  },
+  {
+   "title": "Print Print    Close Close",
+   "url": "https://www.foxnews.com/politics/critical-battles-loom-congress-looks-avoid-crippling-shutdown-crisis-next-president.print"
+  },
+  {
+   "title": "Tehran says it expects U.S. response to ceasefire proposal already rejected by Trump",
+   "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-talks-strait-of-hormuz/"
+  },
+  {
+   "title": "Iran plays down hope for deal to end war after new U.S. strikes on eve of midterm elections",
+   "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-negotiations-midterms/"
+  }
+ ],
+ "model": "claude-sonnet-5-5 (Claude plan)",
+ "costUsd": 0
+}

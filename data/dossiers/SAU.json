@@ -1,0 +1,489 @@
+{
+ "officialName": "Kingdom of Saudi Arabia",
+ "playerRole": {
+  "title": "Crown Prince and Prime Minister",
+  "currentHolder": "Mohammed bin Salman Al Saud",
+  "party": "None (political parties are not permitted)",
+  "inOfficeSince": "2022-09-27 (Prime Minister); Crown Prince since June 2017",
+  "howChosen": "Appointed by royal order. The premiership was delegated to him as an exception to the rule that the King holds it. The Allegiance Council (established 2006) has a role in succession."
+ },
+ "headOfState": "King Salman bin Abdulaziz Al Saud",
+ "systemType": "Absolute monarchy; the Crown Prince and Prime Minister is de facto ruler",
+ "constitution": "Under the 1992 Basic Law, the Quran and Sunna are the constitution. The King holds ultimate executive, legislative (by royal decree) and judicial-appointment authority, commands the military and may take emergency measures. Mohammed bin Salman governs day to day as Prime Minister and chairs Cabinet, and he has consolidated control of defence, interior security and the National Guard through loyalists and relatives. His authority ultimately rests on the King, who can formally appoint or dismiss him. There are no national elections, term limits, impeachment or no-confidence votes, and the courts are Sharia-based but not independent of royal authority in practice. The practical limits are the need to stay consistent with Sharia, royal family cohesion, fiscal capacity and external pressures.",
+ "executivePowers": [
+  "Chair the Council of Ministers and direct government policy and ministries as Prime Minister",
+  "Direct defence and the conduct of the war, including coalition air operations against Houthi targets, subject to the King's ultimate command",
+  "Direct internal security, intelligence and the National Guard through loyalists and relatives",
+  "Set budget priorities and spending, including cuts and reallocations, with formal approval through Cabinet and royal authority",
+  "Reprioritise Public Investment Fund spending and Vision 2030 projects, including cancelling or delaying them",
+  "Seek royal orders or decrees to change laws, expand social support or reshuffle officials, without needing an elected legislature's consent",
+  "Conduct diplomacy, negotiate defence and civil nuclear arrangements, and open or refuse ceasefire and normalisation talks",
+  "Guide oil production policy and Saudi positions in OPEC and OPEC+",
+  "Move against political rivals and dissent through the security and legal apparatus, as in the 2017 detentions"
+ ],
+ "checks": [
+  "The King: holds ultimate executive, legislative and judicial-appointment authority and can formally dismiss the Crown Prince and Prime Minister by royal order",
+  "Allegiance Council (2006): senior royal body with a role in succession",
+  "Basic Law and Sharia: the Quran and Sunna are the constitution, and royal and government acts are meant to conform to them",
+  "Royal family cohesion: sidelined princes could become a focus of opposition if war or fiscal strain deepens (unconfirmed commentary)",
+  "Consultative (Shura) Council: reviews and advises on laws and policy, but is appointed and cannot remove the government",
+  "No impeachment, no-confidence vote, term limit or national election exists as a removal route",
+  "Fiscal limits: a projected SAR245bn deficit in 2026 and rising debt constrain war, welfare and investment spending",
+  "Foreign constraints: US Congress review of the 22 July civil nuclear agreement, and limits on US military backing"
+ ],
+ "legislature": {
+  "name": "Consultative Council (Majlis al-Shura)",
+  "chambers": [
+   {
+    "name": "Consultative (Shura) Council",
+    "seats": 150,
+    "governmentSeats": 150,
+    "notes": "150 members plus a Speaker, all appointed. There are no parties or governing coalition. The government-seat figure only reflects that every member is a royal appointee; it is not a partisan majority."
+   }
+  ],
+  "notes": "Advisory body. Legislative authority rests with the King, who acts by royal decree. The council cannot remove the government."
+ },
+ "nextElection": {
+  "kind": "None scheduled",
+  "date": "unknown",
+  "notes": "There are no national elections. The last municipal elections were in December 2015."
+ },
+ "factions": [
+  {
+   "name": "King Salman and the royal court",
+   "kind": "other",
+   "influence": 85,
+   "support": 90,
+   "notes": "The King is the formal source of MBS's authority. A January 2026 report said he left hospital after reassuring tests; the notes have nothing later. The support score is an assessment."
+  },
+  {
+   "name": "Wider Al Saud family and sidelined princes",
+   "kind": "other",
+   "influence": 55,
+   "support": 35,
+   "notes": "The 2017 detentions and later arrests sidelined rivals. Possible resentment over war and fiscal strain is unconfirmed, and BTI finds dissent has not disrupted the family's dominance."
+  },
+  {
+   "name": "Governing apparatus: Cabinet, technocrats and royal appointees (no ruling party)",
+   "kind": "other",
+   "influence": 50,
+   "support": 80,
+   "notes": "Parties are banned. The Cabinet and the appointed Shura Council carry out and advise on royal policy. The support score is an assessment."
+  },
+  {
+   "name": "Armed forces and National Guard",
+   "kind": "military",
+   "influence": 75,
+   "support": 65,
+   "notes": "No independent political role, and under the control of loyalists and relatives. Under strain from the war, with air-defence performance under pressure."
+  },
+  {
+   "name": "Interior security and intelligence services",
+   "kind": "security",
+   "influence": 70,
+   "support": 75,
+   "notes": "No reported break with MBS. Central to regime control and the suppression of dissent."
+  },
+  {
+   "name": "Business community and PIF-linked firms",
+   "kind": "business",
+   "influence": 55,
+   "support": 40,
+   "notes": "Dependent on state and PIF spending, and exposed to attacks, including on the PIF tower. Spending cuts and reported project cancellations add pressure. No current confidence data."
+  },
+  {
+   "name": "Religious establishment",
+   "kind": "religious",
+   "influence": 35,
+   "support": 30,
+   "notes": "Marginalised under MBS. It retains potential weight as a source of religious legitimacy. The support score is an assessment."
+  },
+  {
+   "name": "Southern and southwestern communities and tribes",
+   "kind": "ethnic_regional",
+   "influence": 35,
+   "support": 25,
+   "notes": "The south is exposed to Houthi attack. Reports that southwestern tribes have lost stipends and autonomy are unconfirmed."
+  },
+  {
+   "name": "Shia population of the Eastern Province",
+   "kind": "ethnic_regional",
+   "influence": 35,
+   "support": -15,
+   "notes": "A politically sensitive minority in the oil-producing region. The support score is an assessment; no current data."
+  },
+  {
+   "name": "Saudi public",
+   "kind": "public",
+   "influence": 45,
+   "support": 45,
+   "notes": "No reliable approval poll, and public criticism is repressed. Strikes on cities, 6.5% Saudi unemployment and fiscal restraint are risks. Wage support through SANED was expanded on 26 November. The support score is an assessment."
+  },
+  {
+   "name": "Private-sector and Saudi national workforce",
+   "kind": "labor",
+   "influence": 20,
+   "support": 35,
+   "notes": "Independent unions are not permitted. War disruption makes jobs and income support salient. The support score is an assessment."
+  },
+  {
+   "name": "United States as security guarantor",
+   "kind": "foreign",
+   "influence": 75,
+   "support": 45,
+   "notes": "Main security partner with troops and advisers in the kingdom, but reporting says Trump declined requests for US strikes on the Houthis."
+  }
+ ],
+ "centralBank": {
+  "name": "Saudi Central Bank (SAMA)",
+  "independent": false,
+  "policyRate": "Repo 4.50%; reverse repo 4.00% (16 September 2026, latest decision found)",
+  "notes": "Limited political independence. The riyal is pegged at 3.75 per US dollar, which constrains monetary policy. The US Fed held at 3.75–4.00% on 28 October, and its next decision is 9 December."
+ },
+ "military": {
+  "notes": "Military spending was 6.5% of GDP in 2025, with about 282,000 armed forces personnel (2020). A reported SAR263bn defence allocation for 2027 is unconfirmed. The kingdom is at war with the Houthis and leads a coalition striking targets including Hodeidah. It reports 209 aerial threats intercepted from 24 September to 24 November, but strikes have hit Riyadh, including the airport on 10 October (at least 13 killed, more than 300 wounded) and the financial district this week. Jeddah, Jazan and Ras Tanura have been attacked or claimed as targets, and damage claims are not fully verified. US troops and advisers are present. A civil nuclear agreement with the US was signed on 22 July and faces a December congressional deadline.",
+  "nuclear": false
+ },
+ "memberships": [
+  "Gulf Cooperation Council (GCC)",
+  "Arab League",
+  "Organisation of Islamic Cooperation (OIC)",
+  "OPEC",
+  "OPEC+",
+  "G20",
+  "United Nations",
+  "US Major Non-NATO Ally (designated November 2025)",
+  "BRICS (full membership left ambiguous)",
+  "Reported 'Mecca Defense Alliance' with Turkey and Pakistan (terms and deployments unconfirmed)"
+ ],
+ "relations": [
+  {
+   "iso3": "USA",
+   "name": "United States",
+   "score": 65,
+   "note": "Main security partner with troops in the kingdom, but reportedly declined to strike the Houthis. MBS met the CENTCOM chief on 19 November and is reportedly attending the 14–15 December G20 in Miami."
+  },
+  {
+   "iso3": "YEM",
+   "name": "Yemen (government and Houthi-held areas)",
+   "score": -30,
+   "note": "Riyadh fights alongside Yemeni allies against the Houthis, who are at war with it (about -95), have struck Saudi cities and ports and are advancing toward Bab el-Mandeb. The score blends both sides."
+  },
+  {
+   "iso3": "IRN",
+   "name": "Iran",
+   "score": -80,
+   "note": "Adversary in the 2026 conflict and aligned with the Houthis. Trump has put off a decision on renewed strikes on Iran until next year."
+  },
+  {
+   "iso3": "ARE",
+   "name": "United Arab Emirates",
+   "score": 20,
+   "note": "After a sharp rupture over Yemen, agreed in October to resume funding some anti-Houthi forces with Saudi air cover. Deep differences remain."
+  },
+  {
+   "iso3": "PAK",
+   "name": "Pakistan",
+   "score": 75,
+   "note": "Mutual-defence pact from September 2025. Mecca alliance meeting reportedly set for Islamabad on 27–28 November; deployments unconfirmed."
+  },
+  {
+   "iso3": "TUR",
+   "name": "Turkey",
+   "score": 65,
+   "note": "Condemned the Houthi strike on Riyadh's financial district. Ankara says political and military coordination mechanisms will be formed under a defence pact."
+  },
+  {
+   "iso3": "EGY",
+   "name": "Egypt",
+   "score": 55,
+   "note": "Riyadh has sought defensive help; the extent of any commitment or deployment is unconfirmed."
+  },
+  {
+   "iso3": "CHN",
+   "name": "China",
+   "score": 45,
+   "note": "Key trade partner; no current update in the research."
+  },
+  {
+   "iso3": "RUS",
+   "name": "Russia",
+   "score": 30,
+   "note": "OPEC+ partner; no current update in the research."
+  },
+  {
+   "iso3": "ISR",
+   "name": "Israel",
+   "score": -25,
+   "note": "No diplomatic relations. Riyadh ties normalisation to the Palestinian issue (undated report)."
+  },
+  {
+   "iso3": "BHR",
+   "name": "Bahrain",
+   "score": 80,
+   "note": "Close GCC partner; its National Security Advisor recently discussed regional developments with the Saudi Defense Minister."
+  },
+  {
+   "iso3": "KWT",
+   "name": "Kuwait",
+   "score": 65,
+   "note": "GCC partner; no current update in the research."
+  },
+  {
+   "iso3": "QAT",
+   "name": "Qatar",
+   "score": 50,
+   "note": "GCC partner; no current update in the research."
+  },
+  {
+   "iso3": "OMN",
+   "name": "Oman",
+   "score": 45,
+   "note": "GCC partner bordering Yemen; no current update in the research."
+  },
+  {
+   "iso3": "JOR",
+   "name": "Jordan",
+   "score": 55,
+   "note": "Arab League partner; no current update in the research."
+  },
+  {
+   "iso3": "SYR",
+   "name": "Syria",
+   "score": 45,
+   "note": "Riyadh condemned a 26 November attack on Syrian security forces in Al-Hasakah."
+  },
+  {
+   "iso3": "IND",
+   "name": "India",
+   "score": 45,
+   "note": "Condemned the latest Riyadh strike, which injured at least two Indians."
+  },
+  {
+   "iso3": "GBR",
+   "name": "United Kingdom",
+   "score": 50,
+   "note": "Established Western partner; no current update in the research."
+  },
+  {
+   "iso3": "FRA",
+   "name": "France",
+   "score": 45,
+   "note": "Established Western partner; no current update in the research."
+  },
+  {
+   "iso3": "KOR",
+   "name": "South Korea",
+   "score": 45,
+   "note": "Headlines report an expansion of joint oil reserves."
+  },
+  {
+   "iso3": "JPN",
+   "name": "Japan",
+   "score": 45,
+   "note": "Established economic and energy partner; no current update in the research."
+  },
+  {
+   "iso3": "NLD",
+   "name": "Netherlands",
+   "score": 30,
+   "note": "Saudi officials recently discussed regional developments and the Houthi escalation with Dutch counterparts."
+  }
+ ],
+ "currentAgenda": [
+  "Defend Riyadh, Jeddah, Jazan, the Eastern Province and oil infrastructure against Houthi missile and drone attacks",
+  "Press coalition strikes on Houthi targets; MBS has vowed a resolute defence, and no active ceasefire talks were found",
+  "Build out defence coordination with Turkey and Pakistan, with a meeting reportedly set for 27–28 November, and seek Egyptian help",
+  "Implement the 2027 budget: SAR1.392tn spending, about SAR1.202tn revenue and a SAR190.6bn deficit (3.6% of GDP), with spending down 3.1%",
+  "Continue Vision 2030 and diversification while reprioritising PIF and project spending",
+  "Cushion workers through expanded SANED wage support (royal order of 26 November)",
+  "Secure the US civil nuclear agreement through congressional review in December",
+  "Manage US security ties, including the reported G20 visit to Miami on 14–15 December",
+  "Maintain limited cooperation with the UAE against the Houthis"
+ ],
+ "keyIssues": [
+  "War with the Houthis since the Yemen truce collapsed in July, amid the wider 2026 Iran war",
+  "Air-defence strain and civilian casualties from strikes on Riyadh and other cities",
+  "Threats to oil facilities, Red Sea ports and shipping, with Houthi advances toward Bab el-Mandeb",
+  "Limited US willingness to strike the Houthis",
+  "Deep recession in oil output: Q3 2026 real GDP down 3.8% year on year, oil down 20.4% and non-oil up 1.9%",
+  "Fiscal pressure: a 2026 deficit estimated by the budget at SAR245bn (4.9% of GDP) against an IMF figure of 6.5%, and projected debt of 34.5% of GDP at end-2026",
+  "Uncertain rebound forecasts: the final-budget summary of -2.1% for 2026 and +10.9% for 2027 needs checking and differs from the September pre-budget and IMF figures",
+  "Investor and business confidence after attacks on the financial district and reported project cancellations",
+  "Fragile coalition partnerships, including deep differences with the UAE and unconfirmed alliance commitments",
+  "Elite and regional cohesion, including royal, southern and Eastern Province sensitivities",
+  "US congressional scrutiny of the civil nuclear agreement"
+ ],
+ "approval": {
+  "value": null,
+  "source": "No reliable current Saudi approval poll was found. Public criticism is repressed, and an undated YouGov popularity page based on a foreign sample is not a substitute.",
+  "date": "unknown"
+ },
+ "economyEstimates": [],
+ "iso3": "SAU",
+ "asOf": "2026-11-26T09:48:21.107Z",
+ "sources": [
+  {
+   "title": "Mohammed Al-Jadaan",
+   "url": "https://en.wikipedia.org/wiki/Mohammed_Al-Jadaan"
+  },
+  {
+   "title": "Salman bin Hamad Al Khalifa",
+   "url": "https://en.wikipedia.org/wiki/Salman_bin_Hamad_Al_Khalifa"
+  },
+  {
+   "title": "Saudi Govt Discusses Efforts to Consolidate Regional Security, Stability of Energy Markets",
+   "url": "https://english.aawsat.com/gulf/5342576-saudi-govt-discusses-efforts-consolidate-regional-security-stability-energy-markets"
+  },
+  {
+   "title": "2026 in Bahrain",
+   "url": "https://en.wikipedia.org/wiki/2026_in_Bahrain"
+  },
+  {
+   "title": "Prime Minister of Saudi Arabia",
+   "url": "https://en.wikipedia.org/wiki/Prime_Minister_of_Saudi_Arabia"
+  },
+  {
+   "title": "Saudi Arabia vows firm response to any threat to national security, public safety - Latest News from Saudi Arabia and the World",
+   "url": "https://saudigazette.com.sa/article/665969/saudi-arabia/saudi-arabia-vows-firm-response-to-any-threat-to-national-security-public-safety"
+  },
+  {
+   "title": "Council of Ministers of Saudi Arabia",
+   "url": "https://en.wikipedia.org/wiki/Council_of_Ministers_of_Saudi_Arabia"
+  },
+  {
+   "title": "Abdulaziz bin Saud Al Saud",
+   "url": "https://en.wikipedia.org/wiki/Abdulaziz_bin_Saud_Al_Saud"
+  },
+  {
+   "title": "HRH Prince Salman bin Hamad Al Khalifa Official Website",
+   "url": "https://www.crownprince.bh/en/"
+  },
+  {
+   "title": "Saudi Arabia to cover 60% of eligible workers' wages for up to three months, capped at SAR 9,000",
+   "url": "https://me.peoplemattersglobal.com/news/economy-policy/saudi-arabia-to-cover-60percent-of-eligible-workers-wages-for-up-to-three-months-capped-at-sar-9000-53584"
+  },
+  {
+   "title": "Saudi Arabia says it intercepted 209 aerial threats from Iran-backed Houthis in two months",
+   "url": "https://www.iranintl.com/en/202611255464"
+  },
+  {
+   "title": "Saudi-backed forces launch major attack on Houthis, and other Mideast news - The Washington Post",
+   "url": "https://www.washingtonpost.com/national/2026/11/18/mideast-news-iran-bahrain-us-november-18-2026/54a57f16-e326-11f1-a99e-b3e3805c6b8b_story.html"
+  },
+  {
+   "title": "Iran live updates: Trump says war 'funded' through January, Houthis claim new attacks - ABC News",
+   "url": "https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648"
+  },
+  {
+   "title": "2026 in Oman",
+   "url": "https://en.wikipedia.org/wiki/2026_in_Oman"
+  },
+  {
+   "title": "Saudi Arabia intercepts wave of retaliatory Houthi attacks",
+   "url": "https://www.thenationalnews.com/news/gulf/2026/11/26/saudi-arabia-intercepts-wave-of-retaliatory-houthi-attacks/"
+  },
+  {
+   "title": "Yemen's Houthis claim attacks on Saudi oil refinery as Trump warns of new strikes next year",
+   "url": "https://www.cnbc.com/2026/11/23/trump-iran-war-hormuz-saudi-.html"
+  },
+  {
+   "title": "2026 in Saudi Arabia",
+   "url": "https://en.wikipedia.org/wiki/2026_in_Saudi_Arabia"
+  },
+  {
+   "title": "Houthi%E2%80%93Saudi Arabian conflict",
+   "url": "https://en.wikipedia.org/wiki/Houthi%E2%80%93Saudi_Arabian_conflict"
+  },
+  {
+   "title": "2026 Iranian strikes on Saudi Arabia",
+   "url": "https://en.wikipedia.org/wiki/2026_Iranian_strikes_on_Saudi_Arabia"
+  },
+  {
+   "title": "Saudi Arabia in the 2026 Iran war",
+   "url": "https://en.wikipedia.org/wiki/Saudi_Arabia_in_the_2026_Iran_war"
+  },
+  {
+   "title": "2026 Yemen offensives",
+   "url": "https://en.wikipedia.org/wiki/2026_Yemen_offensives"
+  },
+  {
+   "title": "Saudi Aramco building in Riyadh damaged in ‘attempted’ attack",
+   "url": "https://www.aljazeera.com/news/2026/11/8/saudi-arabia-intercepts-houthi-missiles-targeting-riyadh-eastern-province"
+  },
+  {
+   "title": "Saudi Arabia says Houthi attack damaged Riyadh tower",
+   "url": "https://www.aljazeera.com/news/2026/11/19/saudi-led-coalition-intercepts-houthi-missiles-targeting-riyadh-and-south"
+  },
+  {
+   "title": "2022 in Saudi Arabia",
+   "url": "https://en.wikipedia.org/wiki/2022_in_Saudi_Arabia"
+  },
+  {
+   "title": "Houthis Strike Saudi Ports on Red Sea",
+   "url": "https://www.rigzone.com/news/houthis_strike_saudi_ports_on_red_sea-26-nov-2026-185172-article"
+  },
+  {
+   "title": "At Least 11 Wounded in Second Houthi Strike on Saudi Capital in a Week - Middle East News",
+   "url": "https://www.haaretz.com/middle-east-news/2026-11-25/ty-article/at-least-11-wounded-in-second-houthi-strike-on-saudi-capital-in-a-week/000001a2-11be-dbde-a3fe-77bfcd3b0000"
+  },
+  {
+   "title": "Riyadh’s tallest skyscraper hit in Houthi strike on Saudi wealth fund HQ",
+   "url": "https://www.nbcnews.com/world/saudi-arabia/riyadhs-tallest-skyscraper-hit-houthi-strike-saudi-wealth-fund-hq-rcna610352"
+  },
+  {
+   "title": "Loud explosions rock Riyadh as Houthis attack Saudi ports",
+   "url": "https://www.yerepouni-news.com/loud-explosions-rock-riyadh-as-houthis-attack-saudi-ports/"
+  },
+  {
+   "title": "Saudi Arabia's GDP falls 3.8% in Q3 2026",
+   "url": "https://www.argaam.com/en/article/articledetail/id/1948964"
+  },
+  {
+   "title": "Saudi Arabia’s GDP falls 3.8% in third quarter By Investing.com",
+   "url": "https://www.investing.com/news/economic-indicators/saudi-arabias-gdp-falls-38-in-third-quarter-93CH-4991085"
+  },
+  {
+   "title": "Oil shock and conflict push Saudi GDP down 3.8% in the third quarter",
+   "url": "https://www.capmad.com/post/oil-shock-and-conflict-push-saudi-gdp-down-38-in-the-third-quarter"
+  },
+  {
+   "title": "Saudi Arabia’s GDP falls 3.8% in third quarter By Investing.com",
+   "url": "https://ca.investing.com/news/stock-market-news/saudi-arabias-gdp-falls-38-in-third-quarter-93CH-4921581"
+  },
+  {
+   "title": "Saudi Arabia’s GDP falls 3.8% in third quarter By Investing.com",
+   "url": "https://ng.investing.com/news/stock-market-news/saudi-arabias-gdp-falls-38-in-third-quarter-93CH-2774432"
+  },
+  {
+   "title": "Saudi Arabia’s GDP falls 3.8% in third quarter By Investing.com",
+   "url": "https://za.investing.com/news/stock-market-news/saudi-arabias-gdp-falls-38-in-third-quarter-93CH-4542425"
+  },
+  {
+   "title": "Saudi Arabia’s GDP falls 3.8% in third quarter By Investing.com",
+   "url": "https://au.investing.com/news/stock-market-news/saudi-arabias-gdp-falls-38-in-third-quarter-93CH-4733656"
+  },
+  {
+   "title": "Saudi Arabia's Economy Contracts 3.8% in Q3 2026",
+   "url": "https://see.news/saudi-arabias-economy-contracts-38-in-q3-2026"
+  },
+  {
+   "title": "Non-oil activity grows 1.9% in the third quarter as the GDP contraction narrows",
+   "url": "https://thesauditimes.net/en/non-oil-activity-grows-1-9-in-the-third-quarter-as-the-gdp-contraction-narrows/"
+  },
+  {
+   "title": "Saudi Q3 GDP grows 8.6%, boosted by higher oil prices",
+   "url": "https://gulfnews.com/business/saudi-q3-gdp-grows-86-boosted-by-higher-oil-prices-1.91633752"
+  },
+  {
+   "title": "Kingdom of Saudi Arabia",
+   "url": "https://datasaudi.sa/en"
+  },
+  {
+   "title": "Inflation in Saudi Arabia reaches 1.8% in March 2026",
+   "url": "https://www.stats.gov.sa/en/w/news/180"
+  }
+ ],
+ "model": "claude-sonnet-5-5 (Claude plan)",
+ "costUsd": 0
+}

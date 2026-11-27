@@ -25,7 +25,7 @@ export function TopBar({ status, game, onExit }: { status: Status | null; game: 
             {status.backend === 'cli'
               ? <span className="muted" title={`Running on your Claude plan through the Claude Code CLI; nothing is billed. Today's use would cost about $${status.todayPlanUsd.toFixed(2)} at API prices.`}>AI: Claude plan</span>
               : <span className={status.todayUsd > status.dailyCapUsd * 0.8 ? 'warn' : 'muted'} title="Claude API spend today vs daily cap (STATECRAFT_DAILY_USD)">AI ${status.todayUsd.toFixed(2)} / ${status.dailyCapUsd}</span>}
-            {!status.hasKey && <span className="pill bad">{status.backend === 'cli' ? 'Claude CLI not found' : 'no API key'}</span>}
+            {!status.hasKey && <span className="pill bad">{status.backend === 'api' ? 'no API key' : status.cli.found ? 'Claude not signed in' : 'Claude Code not installed'}</span>}
           </>
         )}
         {game && <button className="ghost" onClick={onExit}>Exit</button>}

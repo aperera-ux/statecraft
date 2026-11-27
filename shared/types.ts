@@ -138,4 +138,4 @@ export interface Game {
 export interface GameSettings { rule: 'constitutional' | 'total'; context: 'quick' | 'live' }
 export const DEFAULT_SETTINGS: GameSettings = { rule: 'constitutional', context: 'live' };
 
-export interface Status { hasKey: boolean; backend: 'cli' | 'api'; todayPlanUsd: number; todayUsd: number; dailyCapUsd: number; news: { articles: number; newest: string | null; fetchedAt: string | null }; dataAsOf: string }
+export interface Status { hasKey: boolean; backend: 'cli' | 'api'; cli: { found: boolean; signedIn: boolean; plan: string | null }; todayPlanUsd: number; todayUsd: number; dailyCapUsd: number; news: { articles: number; newest: string | null; fetchedAt: string | null }; dataAsOf: string }

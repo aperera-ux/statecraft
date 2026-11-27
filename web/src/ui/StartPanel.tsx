@@ -34,6 +34,17 @@ export function StartPanel({ countries, games, selected, status, onSelect, onSta
     <aside className="panel left start">
       <h1>Choose a country to lead</h1>
       <p className="muted small">You take over as its real chief executive today, with the real constitution, parliament, economy and enemies. Click the globe or search.</p>
+      {status && !status.hasKey && status.backend === 'cli' && (
+        <div className="setup">
+          <b>One-time setup</b>
+          <p className="small">Statecraft plays on your own Claude account (Pro or Max plan) through Claude Code.</p>
+          <ol className="small">
+            {!status.cli.found && <li>Install Claude Code: paste <code>curl -fsSL https://claude.ai/install.sh | bash</code> into Terminal.</li>}
+            <li>Sign in: run <code>claude auth login</code> in Terminal and log in with your Claude account.</li>
+            <li>This page notices within about 20 seconds.</li>
+          </ol>
+        </div>
+      )}
       <input className="search" placeholder="Search 220+ countries…" value={q} onChange={(e) => setQ(e.target.value)} />
       <div className="country-list">
         {list.map((c) => (

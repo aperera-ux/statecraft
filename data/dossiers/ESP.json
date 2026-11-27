@@ -1,0 +1,482 @@
+{
+ "officialName": "Kingdom of Spain",
+ "playerRole": {
+  "title": "President of the Government (Prime Minister)",
+  "currentHolder": "Pedro Sánchez",
+  "party": "Spanish Socialist Workers' Party (PSOE)",
+  "inOfficeSince": "2018-06",
+  "howChosen": "The King proposes a candidate, whom Congress invests by an absolute majority (176/350) or, in a second vote, a simple majority. Sánchez first took office in June 2018 through a constructive no-confidence vote. He was last invested in November 2023, 179–171, heading a PSOE–Sumar minority coalition."
+ },
+ "headOfState": "King Felipe VI (largely ceremonial role)",
+ "systemType": "Parliamentary constitutional monarchy with a decentralised state of 17 autonomous communities",
+ "constitution": "Under the 1978 Constitution, the President of the Government directs government action, and the King's acts, including appointing and dismissing ministers on the President's proposal, are formal and countersigned. The government depends on the confidence of the Congress of Deputies, which can remove it only through a constructive no-confidence motion naming a successor, or by defeating a confidence vote. The President may propose dissolving the Cortes, and the government can legislate urgently by decree-law, but Congress must validate each decree-law within 30 days. Power is limited by the Constitutional Court, an independent judiciary, the Senate, the autonomous communities and EU law. The Cortes are currently dissolved ahead of the 29 November 2026 election. The government stays on with limited powers, standing committees cover for the chambers until the new Cortes meet on 23 December, and survival then depends on investiture arithmetic rather than on which party finishes first.",
+ "executivePowers": [
+  "Direct government policy and coordinate ministers",
+  "Appoint and dismiss ministers and deputy prime ministers, formalised by the King, including provisional portfolio assignments",
+  "Chair the Council of Ministers and use its regulatory power to issue royal decrees within statute",
+  "Adopt decree-laws through the Council of Ministers in urgent and extraordinary cases, subject to validation within 30 days (by the Congress standing committee while dissolved); caretaker restraint applies now",
+  "Declare a state of alarm through the Council of Ministers; any extension needs Congress approval",
+  "Direct foreign policy, defence and the civil and military administration",
+  "Represent Spain in the European Council and at NATO summits",
+  "With a sitting Cortes and a full-powers government: prepare the budget bill and introduce legislation (not available during the current dissolution)",
+  "With a sitting Cortes and a full-powers government: propose dissolution to the King, subject to constitutional limits (already used, announced 5 October 2026)",
+  "With a sitting Congress: seek a vote of confidence after deliberation in the Council of Ministers"
+ ],
+ "checks": [
+  "Investiture: absolute majority of the 350-seat Congress (176), or a simple majority in a second vote; if no one is invested within two months of the first vote, new elections follow",
+  "Constructive no-confidence motion: needs 176 votes in Congress and must name a successor",
+  "Confidence vote: the government falls if it loses one in Congress",
+  "Decree-laws lapse unless Congress validates them within 30 days; both emergency housing decrees were rejected on 2 October 2026",
+  "Caretaker limits: with the Cortes dissolved the government has limited powers, and standing committees of both chambers oversee it",
+  "Constitutional Court can strike down laws and decree-laws and resolve conflicts between the state and the regions",
+  "Senate can delay or veto ordinary bills, though Congress can override; Senate authorisation is required for Article 155 intervention in a region",
+  "Emergency limits (Art. 116): extending a state of alarm needs Congress approval, a state of exception needs prior approval, and only Congress can declare a state of siege",
+  "Criminal liability: the Supreme Court's criminal chamber tries the PM; treason or state-security charges also need an absolute majority of Congress to proceed",
+  "EU law and fiscal rules: the Commission warns of a possible excessive deficit procedure in 2027 over spending growth"
+ ],
+ "legislature": {
+  "name": "Cortes Generales (dissolved; new Cortes due to meet 23 December 2026)",
+  "chambers": [
+   {
+    "name": "Congress of Deputies",
+    "seats": 350,
+    "governmentSeats": 152,
+    "notes": "Outgoing chamber, 2023 election seats: PP 137, PSOE 121, Vox 33, Sumar 31, ERC 7, Junts 7, Bildu 6, PNV 5, BNG 1, CC 1, UPN 1. The government figure is PSOE plus Sumar at the 2023 election. Later defections, including Podemos leaving Sumar's group, changed the groupings. Junts broke with the government in late 2025. Investiture majority is 176. All 350 seats are on the ballot on 29 November."
+   },
+   {
+    "name": "Senate",
+    "seats": 208,
+    "governmentSeats": 72,
+    "notes": "Figures cover only the 208 directly elected seats in 2023: PP 120 (an absolute majority) against about 72 for the PSOE-led count. Regional appointees add to the chamber, and final totals are unconfirmed. All 208 elected seats are on the ballot."
+   }
+  ],
+  "notes": "Both chambers are dissolved (announced 5 October; gazette decree 6 October per Wikipedia). Standing committees act until the new Cortes meet. Congress rejected both emergency housing decrees on 2 October, which triggered the snap election."
+ },
+ "nextElection": {
+  "kind": "Snap general election (Congress and elected Senate seats)",
+  "date": "2026-11-29",
+  "notes": "350 deputies and 208 elected senators. Campaign runs 13–27 November, and polls cannot be published in the final five days. Private aggregates of 22–24 November: PP about 30–31.5%, PSOE 28–29.5%, Vox 17–19%. Four polls reported on 22 November all showed a right-wing majority. The state pollster CIS (fieldwork to 17 November) had PSOE 34.4% and PP 24.7%, a sharp outlier with widely disputed methodology. A four-way debate with Sánchez, Feijóo, Abascal and Colau is set for 26 November at 22:00, outcome not yet known. The new Cortes meet on 23 December, then investiture follows."
+ },
+ "factions": [
+  {
+   "name": "PSOE (governing party)",
+   "kind": "party",
+   "influence": 80,
+   "support": 75,
+   "notes": "The PM's party, campaigning on progressives against a PP–Vox 'regression'. Corruption cases weigh on it, and former PM Felipe González said earlier in 2026 he would cast a blank ballot."
+  },
+  {
+   "name": "Left allies (Frente Amplio, Sumar space and Podemos)",
+   "kind": "party",
+   "influence": 55,
+   "support": 50,
+   "notes": "Sumar was the 2023 coalition partner. Ada Colau represents Frente Amplio in the debate. Its exact membership and Podemos's current stance are unconfirmed."
+  },
+  {
+   "name": "People's Party (PP)",
+   "kind": "party",
+   "influence": 88,
+   "support": -80,
+   "notes": "Main opposition, led by Feijóo. Polls about 30–31.5% in private aggregates, held an absolute majority of elected Senate seats in 2023, and competes with Vox."
+  },
+  {
+   "name": "Vox",
+   "kind": "party",
+   "influence": 65,
+   "support": -95,
+   "notes": "Far-right party led by Abascal, polling about 17–19%. A potential kingmaker for a right-wing government."
+  },
+  {
+   "name": "Regional and nationalist parties (ERC, Junts, PNV, Bildu, BNG)",
+   "kind": "ethnic_regional",
+   "influence": 70,
+   "support": 10,
+   "notes": "All backed the 2023 investiture, but Junts broke with the government in late 2025 and current positions are unconfirmed. The Supreme Court has applied the amnesty law to Puigdemont and closed his case. Headlines say he will return on 12 December."
+  },
+  {
+   "name": "Judiciary and anti-corruption courts",
+   "kind": "judiciary",
+   "influence": 70,
+   "support": -20,
+   "notes": "Institutionally independent; the support score reflects legal exposure, not a political stance. Ábalos was sentenced to 24 years and Koldo García to 19. Other matters involve Santos Cerdán, an alleged PSOE slush fund (denied), Begoña Gómez, and Zapatero over Plus Ultra (he denies wrongdoing). Most statuses date to May–June."
+  },
+  {
+   "name": "Security forces and armed forces",
+   "kind": "military",
+   "influence": 30,
+   "support": 0,
+   "notes": "Under civilian control with no formal political role. No confirmed institutional political stance (not researched). Troops were deployed in the Ceuta crisis."
+  },
+  {
+   "name": "Business (CEOE employers and markets)",
+   "kind": "business",
+   "influence": 55,
+   "support": -35,
+   "notes": "CEOE has often clashed with the government, notably on labour costs and working hours (background; campaign stance unconfirmed). Markets are watching the election."
+  },
+  {
+   "name": "Trade unions (CCOO and UGT)",
+   "kind": "labor",
+   "influence": 45,
+   "support": 45,
+   "notes": "Have generally cooperated with the government (background; campaign stance unconfirmed)."
+  },
+  {
+   "name": "Electorate and public opinion",
+   "kind": "public",
+   "influence": 95,
+   "support": -20,
+   "notes": "Housing is central, with protests after a September eviction, and many voters do not feel the economic growth. September CIS tracker: 31.5% confidence in the PM and 67.2% none."
+  },
+  {
+   "name": "Catholic Church hierarchy",
+   "kind": "religious",
+   "influence": 20,
+   "support": -35,
+   "notes": "Bishops have had frictions with the government, and some had called for elections. Campaign stance unconfirmed."
+  }
+ ],
+ "centralBank": {
+  "name": "European Central Bank (Banco de España is part of the Eurosystem)",
+  "independent": true,
+  "policyRate": "ECB deposit facility 2.50% (main refinancing 2.65%, marginal lending 2.90%), held on 29 October 2026",
+  "notes": "Independent under EU treaties; the Spanish government does not set rates. The hold followed a September rise, and markets were weighing a December increase amid an energy shock. Lagarde has announced she will leave early, on 7 February 2027."
+ },
+ "military": {
+  "notes": "NATO member under civilian control. Military spending was 2.1% of GDP in 2025 (World Bank/SIPRI), with about 199,000 personnel (2020). Spain has refused the 5%-of-GDP defence target. In March 2026 it barred use of the Rota and Morón bases for Iran strikes, and the US moved 15 aircraft. Troops were deployed to Ceuta after the 30 July mass crossing.",
+  "nuclear": false
+ },
+ "memberships": [
+  "European Union",
+  "Eurozone",
+  "Schengen Area",
+  "NATO",
+  "United Nations",
+  "OECD",
+  "Council of Europe",
+  "OSCE",
+  "World Trade Organization",
+  "International Monetary Fund",
+  "G20 (permanent invited guest, not a formal member)"
+ ],
+ "relations": [
+  {
+   "iso3": "USA",
+   "name": "United States",
+   "score": -10,
+   "note": "Treaty ally in severe dispute over the Iran base ban and defence spending. Trump threatened a trade cutoff in March and July; implementation is unconfirmed."
+  },
+  {
+   "iso3": "MAR",
+   "name": "Morocco",
+   "score": -15,
+   "note": "Strained by the 30 July Ceuta crossings of about 60,000 people; latest status unconfirmed."
+  },
+  {
+   "iso3": "ISR",
+   "name": "Israel",
+   "score": -70,
+   "note": "Hostile over the war and Ceuta. Madrid suggested Israeli involvement in the crisis, but AP found no evidence of US or Israeli involvement."
+  },
+  {
+   "iso3": "DEU",
+   "name": "Germany",
+   "score": 65,
+   "note": "Key EU and NATO partner. Merz said he told Trump a trade deal could not exclude Spain."
+  },
+  {
+   "iso3": "FRA",
+   "name": "France",
+   "score": 75,
+   "note": "Close neighbour and EU and NATO partner (background; no recent development researched)."
+  },
+  {
+   "iso3": "PRT",
+   "name": "Portugal",
+   "score": 85,
+   "note": "Very close Iberian, EU and NATO partner (background)."
+  },
+  {
+   "iso3": "ITA",
+   "name": "Italy",
+   "score": 50,
+   "note": "Major EU and NATO partner, with political differences between governments (background)."
+  },
+  {
+   "iso3": "GBR",
+   "name": "United Kingdom",
+   "score": 55,
+   "note": "NATO ally with major economic ties; Gibraltar is a long-standing sensitivity (background)."
+  },
+  {
+   "iso3": "BEL",
+   "name": "Belgium",
+   "score": 55,
+   "note": "EU and NATO partner and host of the EU institutions; past frictions over Catalan separatist cases (background)."
+  },
+  {
+   "iso3": "NLD",
+   "name": "Netherlands",
+   "score": 55,
+   "note": "EU and NATO partner, often more fiscally conservative (background)."
+  },
+  {
+   "iso3": "POL",
+   "name": "Poland",
+   "score": 50,
+   "note": "EU and NATO partner (background; current status not researched)."
+  },
+  {
+   "iso3": "UKR",
+   "name": "Ukraine",
+   "score": 65,
+   "note": "Spain has backed Ukraine against Russia's invasion (background; latest status not researched)."
+  },
+  {
+   "iso3": "RUS",
+   "name": "Russia",
+   "score": -55,
+   "note": "Adversarial under EU sanctions and NATO deterrence (background)."
+  },
+  {
+   "iso3": "CHN",
+   "name": "China",
+   "score": 35,
+   "note": "Important trade and investment partner, with engagement pursued within the EU framework (background; current status not researched)."
+  },
+  {
+   "iso3": "DZA",
+   "name": "Algeria",
+   "score": 20,
+   "note": "Significant gas supplier; ties were damaged in 2022 over Western Sahara and later partly repaired (background; current status not researched)."
+  },
+  {
+   "iso3": "PSE",
+   "name": "Palestine",
+   "score": 65,
+   "note": "Spain recognised Palestinian statehood in 2024 (background)."
+  },
+  {
+   "iso3": "MEX",
+   "name": "Mexico",
+   "score": 55,
+   "note": "Major economic and cultural partner, with past frictions over colonial-era history (background; current status not researched)."
+  },
+  {
+   "iso3": "BRA",
+   "name": "Brazil",
+   "score": 60,
+   "note": "Important Latin American economic partner (background; current status not researched)."
+  },
+  {
+   "iso3": "ARG",
+   "name": "Argentina",
+   "score": 10,
+   "note": "Deep economic and cultural ties, but sharp political friction with the Milei government since 2024 (background; current status not researched)."
+  },
+  {
+   "iso3": "COL",
+   "name": "Colombia",
+   "score": 50,
+   "note": "Close Latin American partner and source of migration (background; current status not researched)."
+  },
+  {
+   "iso3": "VEN",
+   "name": "Venezuela",
+   "score": -5,
+   "note": "Politically sensitive relationship with large diaspora links (background; current status not researched)."
+  }
+ ],
+ "currentAgenda": [
+  "Win the 29 November election and assemble enough Congress votes for investiture",
+  "Frame the campaign as progressives against a PP–Vox 'regression'",
+  "Put housing at the centre after Congress rejected both emergency housing decrees and a September eviction sparked protests",
+  "Perform in the 26 November four-way debate before the campaign closes on 27 November",
+  "Run the government with limited powers until a new one is formed",
+  "Manage Transport, run provisionally by First Deputy PM Carlos Cuerpo since Óscar Puente resigned"
+ ],
+ "keyIssues": [
+  "Housing affordability and eviction protests",
+  "Right-wing majority in recent private polls, with Vox a possible kingmaker",
+  "Investiture arithmetic and uncertain regional-party positions, including Junts and Puigdemont's planned 12 December return",
+  "Corruption cases: the Ábalos conviction, Santos Cerdán, the alleged PSOE slush fund (denied), Begoña Gómez and Zapatero; check for later developments",
+  "Cost of living: October CPI flash of 4.9% (core 3.1%), with economic gains not reaching many voters",
+  "Migration and border security after the July Ceuta crisis (death tolls vary; one source reports at least 19 confirmed) and a reported one-day arrival record in the Canary Islands",
+  "Rail safety after two deadly high-speed crashes this year and the transport minister's resignation",
+  "US dispute over bases, defence spending and trade threats",
+  "No 2027 budget draft, and a possible EU excessive deficit procedure in 2027",
+  "Unemployment back above 10% in Q3 (10.18%) despite record employment of 22.85 million and 2.7% annual growth"
+ ],
+ "approval": {
+  "value": 31.5,
+  "source": "Best estimate, not a true approval rating: the share expressing confidence in Sánchez in the September 2026 CIS survey (67.2% expressed none), taken via a tracker. A separate report gives him 4.65/10 in a pre-election CIS survey, ahead of other leaders, but its wave and date are unconfirmed. CIS methodology is widely disputed.",
+  "date": "2026-09"
+ },
+ "economyEstimates": [],
+ "iso3": "ESP",
+ "asOf": "2026-11-26T10:09:27.845Z",
+ "sources": [
+  {
+   "title": "2026 Spanish general election",
+   "url": "https://en.wikipedia.org/wiki/2026_Spanish_general_election"
+  },
+  {
+   "title": "Next Aragonese regional election",
+   "url": "https://en.wikipedia.org/wiki/Next_Aragonese_regional_election"
+  },
+  {
+   "title": "14th Cortes Generales",
+   "url": "https://en.wikipedia.org/wiki/14th_Cortes_Generales"
+  },
+  {
+   "title": "2023 Aragonese regional election",
+   "url": "https://en.wikipedia.org/wiki/2023_Aragonese_regional_election"
+  },
+  {
+   "title": "2022 Castilian-Leonese regional election",
+   "url": "https://en.wikipedia.org/wiki/2022_Castilian-Leonese_regional_election"
+  },
+  {
+   "title": "Spanish General Election 2026: November 29 · Date",
+   "url": "https://www.whenext.de/en/event/parlamentswahl-spanien-2026"
+  },
+  {
+   "title": "2026 Aragonese regional election",
+   "url": "https://en.wikipedia.org/wiki/2026_Aragonese_regional_election"
+  },
+  {
+   "title": "Spain general election 2026: parties, polls, results",
+   "url": "https://www.politicaelectoral.com/en/espana/generales-2026/nacional"
+  },
+  {
+   "title": "Spain Election 29 November: What Changes for Moroccans",
+   "url": "https://www.lesmre.com/en/actualites/spain-snap-election-29-november-2026-moroccans-regularisation"
+  },
+  {
+   "title": "Pedro S%C3%A1nchez",
+   "url": "https://en.wikipedia.org/wiki/Pedro_S%C3%A1nchez"
+  },
+  {
+   "title": "2023 Spanish government formation",
+   "url": "https://en.wikipedia.org/wiki/2023_Spanish_government_formation"
+  },
+  {
+   "title": "Third government of Pedro S%C3%A1nchez",
+   "url": "https://en.wikipedia.org/wiki/Third_government_of_Pedro_S%C3%A1nchez"
+  },
+  {
+   "title": "La Moncloa. Pedro Sánchez announces the calling of general elections for November 29th",
+   "url": "https://www.lamoncloa.gob.es/lang/en/presidente/news/paginas/2026/20261005-institutional-statement.aspx"
+  },
+  {
+   "title": "Mar%C3%ADa Jes%C3%BAs Montero",
+   "url": "https://en.wikipedia.org/wiki/Mar%C3%ADa_Jes%C3%BAs_Montero"
+  },
+  {
+   "title": "Second government of Pedro S%C3%A1nchez",
+   "url": "https://en.wikipedia.org/wiki/Second_government_of_Pedro_S%C3%A1nchez"
+  },
+  {
+   "title": "Housing Protests, a Condemned Minister and a Fractured Coalition: Why Spain Votes Nov. 29",
+   "url": "https://www.latintimes.com/spain-snap-election-sanchez-housing-vote-601009"
+  },
+  {
+   "title": "Raquel S%C3%A1nchez Jim%C3%A9nez",
+   "url": "https://en.wikipedia.org/wiki/Raquel_S%C3%A1nchez_Jim%C3%A9nez"
+  },
+  {
+   "title": "Polls put Spain's PP ahead of PSOE a week before 29 November election",
+   "url": "https://www.euronews.com/2026/11/22/polls-put-spains-pp-ahead-of-psoe-a-week-before-29-november-election"
+  },
+  {
+   "title": "2026 Castilian-Leonese regional election",
+   "url": "https://en.wikipedia.org/wiki/2026_Castilian-Leonese_regional_election"
+  },
+  {
+   "title": "Parliamentary election 2026 Spain: polls, coalitions and Election Trend",
+   "url": "https://politpro.eu/en/spain/election/parliament/2026"
+  },
+  {
+   "title": "Opinion polling for the 2027 Spanish local elections (Castilla%E2%80%93La Mancha)",
+   "url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_2027_Spanish_local_elections_(Castilla%E2%80%93La_Mancha)"
+  },
+  {
+   "title": "Sub-national opinion polling for the 2023 Spanish general election",
+   "url": "https://en.wikipedia.org/wiki/Sub-national_opinion_polling_for_the_2023_Spanish_general_election"
+  },
+  {
+   "title": "Opinion polling for the 2023 Spanish general election (hypothetical scenarios)",
+   "url": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_2023_Spanish_general_election_(hypothetical_scenarios)"
+  },
+  {
+   "title": "Nationwide opinion polling for the 2023 Spanish general election (2019%E2%80%932021)",
+   "url": "https://en.wikipedia.org/wiki/Nationwide_opinion_polling_for_the_2023_Spanish_general_election_(2019%E2%80%932021)"
+  },
+  {
+   "title": "El CIS en 2023 y en 2026: qué dijo entonces, qué acierto tuvo y qué dice ahora sobre la victoria de Sánchez y la suma de PP y Vox - El Plural",
+   "url": "https://www.elplural.com/politica/espana/cis-2023-2026-dijo-entonces-acierto-tuvo-dice-ahora-victoria-sanchez-suma-pp-vox_804047102"
+  },
+  {
+   "title": "State Poll Puts Spain's Socialists 9.7 Ahead",
+   "url": "https://www.riotimesonline.com/spain-last-cis-poll-socialists-lead-9-7-points-2026/"
+  },
+  {
+   "title": "Last CIS before 29-N: a rising PSOE wins by ten points over the PP",
+   "url": "https://en.ara.cat/politics/last-cis-before-29-n-rising-psoe-wins-by-ten-points-over-the-pp_1_5920158.html"
+  },
+  {
+   "title": "BARÓMETRO DE SEPTIEMBRE 2026 AVANCE DE RESULTADOS Estudio nº 3577 Septiembre",
+   "url": "https://www.cis.es/documents/d/guest/es3577mar_A-pdf"
+  },
+  {
+   "title": "Pedro Sanchez’s party would WIN election if held tomorrow, latest CIS poll says",
+   "url": "https://www.thespanisheye.com/2026/09/14/pedro-sanchezs-party-would-win-election-if-held-tomorrow-latest-cis-poll-shows/"
+  },
+  {
+   "title": "Leadership opinion polling for the November 2019 Spanish general election",
+   "url": "https://en.wikipedia.org/wiki/Leadership_opinion_polling_for_the_November_2019_Spanish_general_election"
+  },
+  {
+   "title": "Spain: leader approval, every poll",
+   "url": "https://www.pollingforecast.com/es/approval"
+  },
+  {
+   "title": "Pedro Sanchez storms ahead in major CIS poll: PSOE would beat opposition by eight points",
+   "url": "https://www.thespanisheye.com/2026/11/12/pedro-sanchez-storms-ahead-in-major-cis-poll-psoe-would-beat-opposition-by-eight-points/"
+  },
+  {
+   "title": "Spain Poll Puts Sánchez 7.8 Points Ahead",
+   "url": "https://www.riotimesonline.com/spain-cis-poll-sanchez-7-8-point-lead/"
+  },
+  {
+   "title": "Spain's Sanchez Reshuffles Cabinet After Transport Minister Quits Over Train Crashes",
+   "url": "https://www.usnews.com/news/world/articles/2026-11-04/spains-sanchez-loses-key-ally-as-transport-minister-quits-over-train-crashes"
+  },
+  {
+   "title": "Spain election 2026: Pedro Sánchez faces defeat as far right threatens his anti-Israel legacy",
+   "url": "https://www.ynetnews.com/opinions-analysis/article/skhf8gek7e"
+  },
+  {
+   "title": "Spain opts for Cabinet changes after transport minister bows out",
+   "url": "https://www.dailysabah.com/world/europe/spain-opts-for-cabinet-changes-after-transport-minister-bows-out"
+  },
+  {
+   "title": "Spain’s Sanchez reshuffles cabinet after minister quits over train crashes",
+   "url": "https://www.timeslive.co.za/news/world/2026-11-04-spains-sanchez-reshuffles-cabinet-after-minister-quits-over-train-crashes/"
+  },
+  {
+   "title": "Teresa Ribera",
+   "url": "https://en.wikipedia.org/wiki/Teresa_Ribera"
+  },
+  {
+   "title": "Carlos Cuerpo",
+   "url": "https://en.wikipedia.org/wiki/Carlos_Cuerpo"
+  },
+  {
+   "title": "Spain election polls 2026: who could form the next government? — idealista/news",
+   "url": "https://www.idealista.com/en/news/legal-advice-in-spain/2026/11/13/924140-spain-election-polls-2026-who-could-form-the-next-government"
+  }
+ ],
+ "model": "claude-sonnet-5-5 (Claude plan)",
+ "costUsd": 0
+}

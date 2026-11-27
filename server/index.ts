@@ -1,6 +1,7 @@
+import './env.ts';
 import Fastify from 'fastify';
 import { DEFAULT_SETTINGS, type Game, type GameSettings, type Status } from '../shared/types.ts';
-import { BudgetError, PlanLimitError, RefusalError, backend, dailyCapUsd, ready, todayPlanUsd, todayUsd } from './claude.ts';
+import { BudgetError, PlanLimitError, RefusalError, backend, claudeBin, cliAuth, dailyCapUsd, ready, todayPlanUsd, todayUsd } from './claude.ts';
 import { country, playable, snapshot, summaries } from './data.ts';
 import { buildDossier, cachedDossier } from './dossier.ts';
 import { initFromDossier, newGame } from './engine.ts';
@@ -25,7 +26,7 @@ const errMsg = (e: unknown) => {
 /** Light game listing for the start screen. */
 const brief = (g: Game) => ({ settings: g.settings ?? DEFAULT_SETTINGS, id: g.id, iso3: g.iso3, countryName: g.countryName, date: g.date, startDate: g.startDate, status: g.status, turns: g.turns.length, createdAt: g.createdAt, role: g.dossier?.playerRole.title });
 
-app.get('/api/status', async (): Promise<Status> => ({ hasKey: ready(), backend: backend(), todayPlanUsd: todayPlanUsd(), todayUsd: todayUsd(), dailyCapUsd: dailyCapUsd(), news: newsStats(), dataAsOf: snapshot().fetchedAt }));
+app.get('/api/status', async (): Promise<Status> => ({ hasKey: ready(), backend: backend(), cli: { found: !!claudeBin(), ...cliAuth() }, todayPlanUsd: todayPlanUsd(), todayUsd: todayUsd(), dailyCapUsd: dailyCapUsd(), news: newsStats(), dataAsOf: snapshot().fetchedAt }));
 app.get('/api/countries', async () => summaries());
 app.get<{ Params: { iso3: string } }>('/api/countries/:iso3', async (req, reply) => {
   const c = country(req.params.iso3);
@@ -45,7 +46,7 @@ app.get<{ Params: { id: string } }>('/api/games/:id/news', async (req, reply) =>
 app.post<{ Body: { iso3: string; settings?: Partial<GameSettings> } }>('/api/games', async (req, reply) => {
   const iso3 = String(req.body?.iso3 ?? '').toUpperCase();
   if (!playable(iso3)) return reply.code(400).send({ error: 'That territory has no government of its own to lead. Pick a country.' });
-  if (!ready()) return reply.code(400).send({ error: backend() === 'cli' ? 'Claude Code CLI not found' : 'No ANTHROPIC_API_KEY in .env' });
+  if (!ready()) return reply.code(400).send({ error: backend() === 'api' ? 'No ANTHROPIC_API_KEY in .env' : claudeBin() ? 'Claude Code is not signed in. In Terminal run: claude auth login' : 'Claude Code is not installed. See the setup steps on the left.' });
   const s = req.body?.settings ?? {};
   const settings: GameSettings = { rule: s.rule === 'total' ? 'total' : 'constitutional', context: s.context === 'quick' ? 'quick' : DEFAULT_SETTINGS.context };
   const g = newGame(iso3, realToday());

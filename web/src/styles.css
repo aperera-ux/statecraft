@@ -189,3 +189,8 @@ h4 { font-size: 12px; margin: 12px 0 4px; text-transform: uppercase; letter-spac
 .issue-options button { text-align: left; padding: 8px 10px; border-radius: 8px; border: 1px solid var(--line); background: rgba(255,255,255,.03); color: inherit; cursor: pointer; font: inherit; font-size: 13px; }
 .issue-options button:hover { border-color: var(--gold); }
 .issue-options button.ghost { color: var(--muted); border-style: dashed; }
+
+.setup { border: 1px solid var(--gold); border-radius: 10px; padding: 10px 12px; margin: 8px 0 10px; background: rgba(242, 193, 78, .06); }
+.setup p, .setup ol { margin: 6px 0; }
+.setup ol { padding-left: 18px; }
+.setup code { font-size: 11px; background: rgba(255,255,255,.08); padding: 1px 4px; border-radius: 4px; word-break: break-all; }

@@ -3,6 +3,7 @@
 //   npm run briefings                 # the default set below, skipping ones already saved
 //   npm run briefings -- JPN BRA      # specific countries
 //   npm run briefings -- --refresh    # re-research even if saved
+import '../server/env.ts';
 import { buildDossier, cachedDossier } from '../server/dossier.ts';
 import { playable } from '../server/data.ts';
 import { backend } from '../server/claude.ts';

@@ -1,0 +1,484 @@
+{
+ "officialName": "Republic of Cuba",
+ "playerRole": {
+  "title": "President of the Republic (also First Secretary of the Communist Party of Cuba)",
+  "currentHolder": "Miguel Díaz-Canel",
+  "party": "Communist Party of Cuba (PCC)",
+  "inOfficeSince": "2019-10-10",
+  "howChosen": "Elected by the National Assembly of People's Power from among its deputies, for five-year terms with a two-term limit. He first led the state in April 2018, took the presidential title on 10 October 2019 and was re-elected on 19 April 2023. He became PCC First Secretary in April 2021."
+ },
+ "headOfState": "Miguel Díaz-Canel, President of the Republic",
+ "systemType": "One-party socialist republic: the Communist Party is the leading political force, the President is chosen by the legislature, and a separate Prime Minister manages the government",
+ "constitution": "Under the 2019 Constitution, the President is the top state office, must be a National Assembly deputy and is limited to two five-year terms, while Prime Minister Manuel Marrero manages the government. The President proposes the Prime Minister and ministers, directs foreign policy and heads the armed forces and National Defence Council. The National Assembly elects the President and can remove him, and it chooses the Council of State, which is chaired by the Assembly's president. The PCC is the only legal party and is constitutionally the leading political force, and the courts answer institutionally to the Assembly. In practice, analysts say Raúl Castro and the armed forces limit Díaz-Canel's authority, and Díaz-Canel has said Castro is leading the US negotiations, so the player is a constrained executive.",
+ "executivePowers": [
+  "Propose the Prime Minister and members of the Council of Ministers to the National Assembly (appointment is not unilateral)",
+  "Direct foreign policy and receive foreign officials",
+  "Act as supreme commander of the armed forces, subject in practice to the military leadership and Raúl Castro's influence",
+  "Chair the National Defence Council and direct defence preparations against a possible US attack",
+  "Declare states of emergency under constitutional procedures",
+  "Set the PCC's political agenda as First Secretary, working through the party's collective leadership",
+  "Direct the government's priorities, including implementation of the 176 economic reform measures, through the Prime Minister",
+  "Speak for the state in crisis communications and public mobilisation",
+  "Set the public line on talks with Washington, including rejecting negotiation over his own position"
+ ],
+ "checks": [
+  "Election and removal: the 470-seat National Assembly elects the President and can remove him; there is no separate impeachment or Western-style confidence system",
+  "Term limit: no more than two five-year terms, so Díaz-Canel cannot serve a third (the 60-year age ceiling for first election was removed in 2025)",
+  "National Assembly approval: it passes laws and major reforms, as with the 176 measures approved on 18-19 June 2026, and appoints the government on the President's proposal",
+  "Council of State: a 31-member body chosen by the Assembly and chaired by the Assembly's president, which acts for the Assembly between sessions",
+  "Communist Party leadership: the PCC is constitutionally the leading political force, and its collective bodies can constrain or withdraw backing from the leader",
+  "Raúl Castro and the armed forces: an informal but decisive limit on presidential authority, according to analysts",
+  "Military economic control: GAESA controls hotels, retail, ports and customs, restricting the civilian government's economic levers",
+  "Courts: they answer institutionally to the Assembly and are not an effective independent check"
+ ],
+ "legislature": {
+  "name": "National Assembly of People's Power",
+  "chambers": [
+   {
+    "name": "National Assembly of People's Power (unicameral)",
+    "seats": 470,
+    "governmentSeats": 470,
+    "notes": "Background figure, not verified in the research. In March 2023, 470 candidates ran for 470 seats, with about 76% turnout. The government-seat figure reflects the absence of organised opposition, not a party count: not all deputies need be PCC members, and no current member count or vacancy figure is available."
+   }
+  ],
+  "notes": "The PCC is the only legal party and opposition has no organised representation. The Assembly approved 176 economic measures on 18-19 June 2026. Its ordinary session is due in December 2026."
+ },
+ "nextElection": {
+  "kind": "Municipal assembly elections",
+  "date": "2027",
+  "notes": "Based on unverified background knowledge; the last municipal vote was in November 2022 and no exact date is confirmed. National Assembly elections are due in 2028, followed by presidential selection, and Díaz-Canel is term-limited. The 9th PCC Congress, planned for April 2026, was postponed with no new date found."
+ },
+ "factions": [
+  {
+   "name": "Raúl Castro and the Castro family circle",
+   "kind": "other",
+   "influence": 95,
+   "support": 25,
+   "notes": "The decisive bloc alongside the military. Díaz-Canel says Raúl Castro is leading the US negotiations. Grandson Raúl Guillermo Rodríguez Castro was named in March as a possible successor and reportedly as Washington's contact (May, unconfirmed). The US unsealed charges against Raúl Castro on 20 May. The support score is an estimate."
+  },
+  {
+   "name": "Revolutionary Armed Forces and GAESA",
+   "kind": "military",
+   "influence": 92,
+   "support": 40,
+   "notes": "Central politically and economically. GAESA controls hotels, retail, ports and customs; one unverified estimate puts it near 60% of the economy. Analysts say the military limits presidential authority. The support score is an estimate."
+  },
+  {
+   "name": "Communist Party of Cuba apparatus",
+   "kind": "party",
+   "influence": 75,
+   "support": 55,
+   "notes": "The sole legal and governing party. No open split was found. The 9th Congress has been postponed."
+  },
+  {
+   "name": "Interior Ministry and state security services",
+   "kind": "security",
+   "influence": 75,
+   "support": 55,
+   "notes": "Key to containing recurring protests and dissent. No open split was found. The support score is an estimate."
+  },
+  {
+   "name": "Council of Ministers and economic technocrats",
+   "kind": "other",
+   "influence": 50,
+   "support": 45,
+   "notes": "Prime Minister Marrero reported on 29 July that 110 reform measures had been implemented in June and July, and has indicated benefits will not show until 2027. Oscar Pérez-Oliva Fraga, described as a technocrat, was named in March as a possible successor; his current role is unverified."
+  },
+  {
+   "name": "National Assembly leadership and deputies",
+   "kind": "legislature",
+   "influence": 35,
+   "support": 65,
+   "notes": "Formally elects and can remove the President. It approved the June reforms and is reviewing their impact ahead of the December session."
+  },
+  {
+   "name": "General public and protesters",
+   "kind": "public",
+   "influence": 65,
+   "support": -45,
+   "notes": "Facing blackouts that sometimes exceed 24 hours, food shortages, restricted rations and crime. Protests recur, though no November count was found. No reliable approval poll was found, so the support score is an estimate."
+  },
+  {
+   "name": "Private business and prospective investors",
+   "kind": "business",
+   "influence": 35,
+   "support": 10,
+   "notes": "Beneficiaries of reforms on private property, market pricing, banking and foreign investment. The government is courting exile investors. The support score is an estimate."
+  },
+  {
+   "name": "Official trade unions (CTC)",
+   "kind": "labor",
+   "influence": 25,
+   "support": 60,
+   "notes": "Follows the PCC (background knowledge, not researched). The reforms include labour changes."
+  },
+  {
+   "name": "Domestic opposition, dissidents and independent press",
+   "kind": "other",
+   "influence": 25,
+   "support": -90,
+   "notes": "No organised representation. Prisoners Defenders counted a record 1,353 political prisoners at end-October; other counts are much lower. A monitor logged 141 press and expression violations that month."
+  },
+  {
+   "name": "Catholic Church",
+   "kind": "religious",
+   "influence": 25,
+   "support": 0,
+   "notes": "A cautious humanitarian and mediating actor (background knowledge, not researched). A headline reports Cardinal O'Malley voicing hope for better US-Cuba relations after a trip."
+  },
+  {
+   "name": "Cuban exiles and Miami activists",
+   "kind": "foreign",
+   "influence": 45,
+   "support": -70,
+   "notes": "The government is courting exile investors, and Miami activists reject the overture. The scores are estimates for a diverse community."
+  }
+ ],
+ "centralBank": {
+  "name": "Banco Central de Cuba",
+  "independent": false,
+  "policyRate": "unknown",
+  "notes": "Part of the government and not independent (background knowledge). No policy rate was found. A floating official exchange-rate segment began in December 2025, at about 507 CUP per US$ by mid-2026 (approximate; official-site snapshots conflict). The informal rate recently hit a record 964 CUP per US$."
+ },
+ "military": {
+  "notes": "The Revolutionary Armed Forces are politically decisive and economically powerful through GAESA. The data snapshot shows 76,000 armed forces personnel (2020) and military spending of 2.9% of GDP (2018), both dated. Díaz-Canel says Cuba is preparing for a possible US attack. Around 12 November, Trump said he would 'certainly consider' a short military campaign. No order has been announced, and officials have said action does not appear imminent.",
+  "nuclear": false
+ },
+ "memberships": [
+  "United Nations",
+  "ALBA-TCP",
+  "CELAC",
+  "Non-Aligned Movement",
+  "G77",
+  "BRICS (partner country)",
+  "Eurasian Economic Union (observer)",
+  "World Health Organization",
+  "World Trade Organization",
+  "Association of Caribbean States"
+ ],
+ "relations": [
+  {
+   "iso3": "USA",
+   "name": "United States",
+   "score": -80,
+   "note": "Main adversary: oil pressure, embargo, terrorism-sponsor designation, new sanctions on 5 November, charges against Raúl Castro, suspended talks and talk of possible military action."
+  },
+  {
+   "iso3": "RUS",
+   "name": "Russia",
+   "score": 70,
+   "note": "Irregular oil supplier that in November reportedly promised political and material support, with no oil commitment."
+  },
+  {
+   "iso3": "CHN",
+   "name": "China",
+   "score": 70,
+   "note": "Ally whose help was called largely symbolic in early 2026; two China-based firms were hit by the 5 November US sanctions."
+  },
+  {
+   "iso3": "VEN",
+   "name": "Venezuela",
+   "score": 35,
+   "note": "Formerly a key oil partner; its supply stopped in January 2026."
+  },
+  {
+   "iso3": "MEX",
+   "name": "Mexico",
+   "score": 55,
+   "note": "Oil supply stopped in January, but Mexico has sent humanitarian aid."
+  },
+  {
+   "iso3": "VNM",
+   "name": "Vietnam",
+   "score": 75,
+   "note": "Warm ties: Fidel Castro anniversary commemorations and an interparliamentary seminar were reported this week."
+  },
+  {
+   "iso3": "NIC",
+   "name": "Nicaragua",
+   "score": 65,
+   "note": "Political ally and ALBA-TCP partner; current developments were not researched."
+  },
+  {
+   "iso3": "BOL",
+   "name": "Bolivia",
+   "score": 0,
+   "note": "Current state of relations was not researched; the score is a neutral placeholder."
+  },
+  {
+   "iso3": "BRA",
+   "name": "Brazil",
+   "score": 40,
+   "note": "Important regional relationship; current developments were not researched and the score is an estimate."
+  },
+  {
+   "iso3": "COL",
+   "name": "Colombia",
+   "score": -15,
+   "note": "Switched to opposing the anti-embargo resolution at the UN on 28 October."
+  },
+  {
+   "iso3": "PAN",
+   "name": "Panama",
+   "score": 30,
+   "note": "Its foreign minister visited Havana on 25 November, reported as the second visit this year."
+  },
+  {
+   "iso3": "JAM",
+   "name": "Jamaica",
+   "score": 20,
+   "note": "Abstained on the UN embargo vote; its prime minister says the US asked for support but denies being pressured."
+  },
+  {
+   "iso3": "ESP",
+   "name": "Spain",
+   "score": 25,
+   "note": "Important European and economic relationship; current developments were not researched and the score is an estimate."
+  },
+  {
+   "iso3": "CAN",
+   "name": "Canada",
+   "score": 30,
+   "note": "Longstanding economic and tourism relationship; current developments were not researched and the score is an estimate."
+  },
+  {
+   "iso3": "IRN",
+   "name": "Iran",
+   "score": 40,
+   "note": "Longstanding political partner; current developments were not researched and the score is an estimate."
+  },
+  {
+   "iso3": "PRK",
+   "name": "North Korea",
+   "score": 45,
+   "note": "Longstanding political ties; current developments were not researched and the score is an estimate."
+  },
+  {
+   "iso3": "BLR",
+   "name": "Belarus",
+   "score": 45,
+   "note": "Friendly political ties; current developments were not researched and the score is an estimate."
+  },
+  {
+   "iso3": "VAT",
+   "name": "Holy See",
+   "score": 30,
+   "note": "Relevant to humanitarian and mediation channels; current diplomacy was not researched and the score is an estimate."
+  }
+ ],
+ "currentAgenda": [
+  "Implement the 176 reform measures approved in June (110 reported implemented in June-July; completion of the last three, due in November, is unconfirmed)",
+  "Prepare for the National Assembly's December ordinary session, including its review of the reforms' impact",
+  "Manage the power and fuel emergency and secure oil and humanitarian supplies",
+  "Prepare national defence against a possible US attack",
+  "Attract investment, including from Cubans in exile",
+  "Seek support from Russia, China and other partners",
+  "Build diplomatic and humanitarian pressure against the US fuel blockade and embargo",
+  "Handle suspended talks with the US while rejecting negotiation over the President's position"
+ ],
+ "keyIssues": [
+  "Severe fuel and power shortages: the grid collapsed on 16 March, the forecast peak shortfall was 1,860 MW on 15 November and some outages exceed 24 hours",
+  "Possible US military action: not ordered, and officials have said it does not appear imminent",
+  "US oil pressure and expanding sanctions, although some fuel still reaches the island",
+  "Deep economic contraction, high inflation and a record informal exchange rate of 964 CUP per US$",
+  "Food shortages, with a headline reporting rations restricted to the most vulnerable",
+  "Humanitarian and health decline: reported life expectancy fell from 78.8 (2020) to 74.4 (2025)",
+  "Recurring protests and rising concern about crime, which the government partly blames on foreign interference",
+  "Political prisoners and repression: counts vary widely, and two US House Democrats asked for 200+ releases to revive talks",
+  "Constrained presidential authority, US pressure to remove Díaz-Canel and speculation about successors",
+  "Weakening international backing: the UN anti-embargo vote was 130-17-25, against 165-7-12 in 2025"
+ ],
+ "approval": {
+  "value": null,
+  "source": "No reliable approval poll was found, and the research ran no dedicated polling search. There is no sound basis for a numerical estimate.",
+  "date": "unknown"
+ },
+ "economyEstimates": [
+  {
+   "indicator": "gdpGrowth",
+   "value": -10.3,
+   "source": "CEPAL, October 2026, via secondary reporting. Low confidence: one account applies it to 2026 and another to 2025-26 cumulatively. Other estimates: government +1%, CEPAL April -6.5%, EIU -7.2% (date not established), Monreal at least -15%."
+  },
+  {
+   "indicator": "inflation",
+   "value": 25.19,
+   "source": "Year on year, August 2026, from a secondary source (CubaHeadlines); may understate the prices people actually face."
+  },
+  {
+   "indicator": "debtGdp",
+   "value": 47.7,
+   "source": "CIA World Factbook, 2017 estimate, from background knowledge and not checked in the research. Very stale and low confidence; not a measured 2026 figure."
+  },
+  {
+   "indicator": "fiscalBalanceGdp",
+   "value": -8.7,
+   "source": "CIA World Factbook, 2017 estimate, from background knowledge and not checked in the research. Very stale and low confidence; not a measured 2026 figure."
+  }
+ ],
+ "iso3": "CUB",
+ "asOf": "2026-11-26T09:30:52.927Z",
+ "sources": [
+  {
+   "title": "2026 in Cuba",
+   "url": "https://en.wikipedia.org/wiki/2026_in_Cuba"
+  },
+  {
+   "title": "Cuban official says talks with U.S. are at standstill, announces U.N. debate on U.S. oil embargo",
+   "url": "https://www.washingtontimes.com/news/2026/jun/30/cuban-official-says-talks-us-standstill-announces-un-debate-us-oil/"
+  },
+  {
+   "title": "Top Democrats urge Cuba to free prisoners as US tensions rise",
+   "url": "https://yahoo.com/news/politics/articles/top-democrats-urge-cuba-free-210427439.html"
+  },
+  {
+   "title": "Cuban official says talks with the US are at a standstill, announces UN debate on US oil embargo - ABC News",
+   "url": "https://abcnews.com/International/wireStory/cuban-official-talks-us-standstill-announces-debate-us-134352521"
+  },
+  {
+   "title": "U.S. engineering the end of Cuba’s revolution",
+   "url": "https://www.gisreportsonline.com/r/end-of-cuban-revolution"
+  },
+  {
+   "title": "Trump says US, Cuba are talking in midst of oil blockade",
+   "url": "https://www.yahoo.com/news/articles/trump-says-us-cuba-talking-023747594.html"
+  },
+  {
+   "title": "Donald Trump Calls Cuba 'Failed Nation' Amid Oil Blockade, Says US Talks With Havana Humanitarian Priority",
+   "url": "https://www.yahoo.com/news/articles/donald-trump-calls-cuba-failed-120102750.html"
+  },
+  {
+   "title": "What is happening in Cuba? Economic struggles, US tensions explained",
+   "url": "https://www.yahoo.com/news/articles/happening-cuba-economic-struggles-us-212847137.html"
+  },
+  {
+   "title": "Cuban president says Raul Castro involved in US talks amid oil blockade",
+   "url": "https://www.aljazeera.com/where/cuba"
+  },
+  {
+   "title": "Miguel Diaz-Canel",
+   "url": "https://www.aljazeera.com/tag/miguel-diaz-canel/?gb=true"
+  },
+  {
+   "title": "Miguel Díaz-Canel news & latest pictures from latintimes.com",
+   "url": "https://www.latintimes.com/topics/miguel-diaz-canel"
+  },
+  {
+   "title": "Díaz-Canel expone al canciller de Panamá el interés de Cuba por ampliar las relaciones - Infobae",
+   "url": "https://infobae.com/america/agencias/2026/11/26/diaz-canel-expone-al-canciller-de-panama-el-interes-de-cuba-por-ampliar-las-relaciones"
+  },
+  {
+   "title": "WHO Chief Offers Cuba Aid for Health Crisis",
+   "url": "https://www.riotimesonline.com/who-chief-offers-cuba-aid-health-crisis/"
+  },
+  {
+   "title": "Recibió Díaz-Canel a Canciller panameño (+Audio)",
+   "url": "https://presidencia.gob.cu/es/noticias/recibio-diaz-canel-a-canciller-panameno-audio"
+  },
+  {
+   "title": "\"Cuba needs you\": The regime calls on Cubans in exile to invest in new businesses",
+   "url": "https://en.cibercuba.com/noticias/2026-11-25-u1-e199370-s27061-nid346617-cuba-necesita-regimen-pide-cubanos-exilio-inviertan"
+  },
+  {
+   "title": "Cuban Leader Díaz-Canel's Food Crisis Mantra: \"We Will Eat What We Can Produce\"",
+   "url": "https://www.cubaheadlines.com/articles/346545"
+  },
+  {
+   "title": "Cuban Leader Claims Crimes Are Fueled by Foreign Adversaries to Create Instability",
+   "url": "https://www.cubaheadlines.com/articles/346463"
+  },
+  {
+   "title": "Cuba’s Diaz-Canel receives Maduro in first act as president | Inquirer News",
+   "url": "https://newsinfo.inquirer.net/?p=984642"
+  },
+  {
+   "title": "Cuba's PM Says Most New Economic Changes are Implemented - Havana Times",
+   "url": "https://havanatimes.org/features/cubas-pm-says-most-new-economic-changes-are-implemented/"
+  },
+  {
+   "title": "Cuba Adopts Major Economic Reforms - Aaron Ruby",
+   "url": "https://aaronruby.substack.com/p/cuba-adopts-major-economic-reforms"
+  },
+  {
+   "title": "The Cuban Parliament reviews the impact of economic reforms amid the country's deep crisis",
+   "url": "https://en.cibercuba.com/noticias/2026-11-12-u1-e199894-s27061-nid345502-parlamento-cubano-revisa-impacto-reformas-economicas"
+  },
+  {
+   "title": "Marrero urges in Camagüey that \"nothing should stop us\" as economic reforms continue to fail to alleviate the crisis in Cuba",
+   "url": "https://en.cibercuba.com/noticias/2026-11-11-u1-e199894-s27061-nid345442-marrero-pide-camaguey-nada-nos-detenga-mientras"
+  },
+  {
+   "title": "History of Cuba (1959%E2%80%93present)",
+   "url": "https://en.wikipedia.org/wiki/History_of_Cuba_(1959%E2%80%93present)"
+  },
+  {
+   "title": "Manuel Marrero Cruz",
+   "url": "https://en.wikipedia.org/wiki/Manuel_Marrero_Cruz"
+  },
+  {
+   "title": "Cuba Approves Sweeping Market Reforms — Calls It Socialism",
+   "url": "https://www.sociedadmedia.com/cuba-economic-reforms-176-measures-national-assembly-2026/"
+  },
+  {
+   "title": "Marrero against bureaucratic obstacles in Santiago de Cuba: \"Handing out candies with a sedative\"",
+   "url": "https://en.cibercuba.com/noticias/2026-11-13-u1-e209395-s27061-nid345609-marrero-contra-trabas-burocraticas-santiago-cuba"
+  },
+  {
+   "title": "Cuba embarks on emergency reforms",
+   "url": "https://cpusa.org/article/cuba-embarks-on-emergency-reforms/"
+  },
+  {
+   "title": "2021 Cuban protests",
+   "url": "https://en.wikipedia.org/wiki/2021_Cuban_protests"
+  },
+  {
+   "title": "The Latest: US Indictment of Former President Raúl Castro Raises Pressure on Cuba",
+   "url": "https://www.usnews.com/news/us/articles/2026-05-21/the-latest-us-indictment-of-former-president-raul-castro-raises-pressure-on-cuba"
+  },
+  {
+   "title": "Trump administration indicts Cuba’s Raul Castro over 1996 plane shootdown",
+   "url": "https://www.aljazeera.com/news/2026/5/20/trump-administration-indicts-cubas-raul-castro-over-1996-plane-shootdown"
+  },
+  {
+   "title": "Marco Rubio Pitches ‘New Relationship’ to Cubans Amid Looming Castro Indictment, Takeover Threats - Newsweek",
+   "url": "https://www.newsweek.com/marco-rubio-offers-new-relationship-cuba-cubans-donald-trump-11972572"
+  },
+  {
+   "title": "WATCH: Rubio says Trump prefers Cuba diplomatic solution, but says likelihood 'is not high'",
+   "url": "https://www.pbs.org/newshour/world/watch-rubio-says-trump-prefers-cuba-diplomatic-solution-but-says-likelihood-is-not-high"
+  },
+  {
+   "title": "Rubio offers Cubans \"new path\" in video address",
+   "url": "https://www.yahoo.com/news/articles/rubio-offers-cubans-path-video-141037829.html"
+  },
+  {
+   "title": "U.S. indicts Cuba's Raúl Castro on murder and conspiracy charges for downing of planes in 1996 - CBS News",
+   "url": "https://www.cbsnews.com/news/raul-castro-indicted-us-cuba/"
+  },
+  {
+   "title": "Exclusive: Rubio's secret squeeze on Raul Castro's Cuba",
+   "url": "https://www.axios.com/2026/02/18/marco-rubio-cuba-secret-talks"
+  },
+  {
+   "title": "Scoop: Cuba hardliners ask Trump's DOJ to indict Raul Castro",
+   "url": "https://www.axios.com/2026/02/13/cuba-trump-raul-castro-indict"
+  },
+  {
+   "title": "Trump says he and Secretary of State Rubio negotiating with Cuba",
+   "url": "https://www.yahoo.com/news/articles/trump-says-secretary-state-rubio-212816297.html"
+  },
+  {
+   "title": "General Assembly LIVE: Debating US sanctions against Cuba",
+   "url": "https://news.un.org/en/story/2026/07/1167883"
+  },
+  {
+   "title": "General Assembly weighs US embargo against Cuba ahead of 34th vote",
+   "url": "https://news.un.org/en/story/2026/10/1168686"
+  },
+  {
+   "title": "UN votes to condemn embargo of Cuba despite US lobbying push",
+   "url": "https://www.aljazeera.com/news/2026/10/28/un-votes-to-condemn-embargo-of-cuba-despite-us-lobbying-push"
+  }
+ ],
+ "model": "claude-sonnet-5-5 (Claude plan)",
+ "costUsd": 0
+}
