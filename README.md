@@ -1,10 +1,34 @@
 # Statecraft
 
-A realistic political strategy simulator. Pick any country and become its real chief executive as of today, with its actual constitution, parliament arithmetic, factions, economy, wars and allies. Type what you want to do; Claude judges what realistically happens, how long it takes, and who reacts.
+A political strategy game on a 3D globe. Pick any country and take over as its leader as of today, with its real constitution, parliament, factions, economy, wars and allies — or seize **total rule** and see how long the generals let you keep it. Type what you want to do; Claude plays the rest of the world and tells you what realistically happens.
+
+## Play it (Mac)
+
+You need a **Claude Pro or Max plan**. The game runs on your own Claude account, so there is nothing to pay beyond your plan; moves count toward your plan's usage limits.
+
+1. **Install Node.js** (the LTS version) from <https://nodejs.org>.
+2. **Install Claude Code** by pasting this into Terminal:
+   ```
+   curl -fsSL https://claude.ai/install.sh | bash
+   ```
+3. **Download and start the game:**
+   ```
+   git clone https://github.com/aperera-ux/statecraft.git
+   cd statecraft
+   npm install
+   npm start
+   ```
+   The first time, `npm start` asks you to sign in to Claude in your browser. Then the game opens at <http://localhost:5190>.
+
+Next time, just open Terminal and run `cd statecraft && npm start`. Press Ctrl+C in Terminal to quit.
+
+**Tips:** start with **Quick** mode (about a minute per move). Countries with a saved briefing (USA, Germany, Iran, Saudi Arabia, Argentina, Cuba, Spain, Kazakhstan) start instantly; any other country is researched first, which takes 1–3 minutes. Ask your advisers questions any time; no game time passes.
+
+## For developers
 
 ```
-npm install
 npm run dev                             # server :8797, web http://localhost:5190
+npm run briefings -- JPN BRA            # pre-build country briefings (fixed scenarios)
 npm run data                            # refresh the World Bank / IMF / WGI snapshot (optional)
 npm test                                # engine unit tests
 ```

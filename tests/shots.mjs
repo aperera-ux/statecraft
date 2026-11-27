@@ -1,7 +1,8 @@
 // Screenshot helper: node tests/shots.mjs [gameId]
-// Uses Geo Pulse's Playwright install to avoid a second browser download.
+// Needs Playwright: `npm i -D playwright && npx playwright install chromium`, or point PLAYWRIGHT_FROM at another
+// project's package.json that already has it installed.
 import { createRequire } from 'node:module';
-const require = createRequire('/Users/alexperera/geo-pulse/package.json');
+const require = createRequire(process.env.PLAYWRIGHT_FROM ?? import.meta.url);
 const { chromium } = require('playwright');
 
 const gameId = process.argv[2];
